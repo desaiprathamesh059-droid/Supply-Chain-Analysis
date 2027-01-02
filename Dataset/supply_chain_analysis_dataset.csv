@@ -1,0 +1,1202 @@
+Order_ID,Order_Date,Promised_Delivery_Date,Actual_Delivery_Date,Product,Category,Warehouse,Region,Quantity,Unit_Cost,Shipping_Cost,Carrier,Shipping_Mode,Order_Status,Inventory_Available,Supplier,Lead_Time_Days
+ORD01001,2025-02-02,2025-02-05,2025-02-07,Mixer Grinder,Home Appliances,Delhi,East,14,139.95,81.91,India Post,Express,Delivered,110.0,Supplier D,9
+ORD01002,2025-10-10,2025-10-11,2025-10-11,Air Purifier,Home Appliances,Pune,West,15,152.57,110.02,DTDC,Same Day,Delivered,194.0,Supplier E,8
+ORD01003,2025-08-27,2025-09-04,2025-09-04,Mixer Grinder,Home Appliances,Pune,Central,15,104.77,215.46,DTDC,Standard,Delivered,205.0,Supplier B,2
+ORD01004,2025-06-10,2025-06-15,2025-06-16,Laptop,Electronics,Pune,Central,2,918.11,201.37,Delhivery,Standard,Delivered,12.0,Supplier E,5
+ORD01005,2025-06-08,2025-06-11,,Mobile Phone,Electronics,Bengaluru,East,1,368.64,319.3,Delhivery,Express,In Transit,59.0,Supplier C,13
+ORD01006,2025-11-10,2025-11-14,2025-11-14,Running Shoes,Apparel,Bengaluru,West,5,100.7,104.23,Ecom Express,Express,Delivered,85.0,Supplier C,11
+ORD01007,2025-02-01,2025-02-02,2025-02-02,Storage Rack,Furniture,Bengaluru,South,5,134.78,337.22,BlueDart,Same Day,Delivered,98.0,Supplier C,13
+ORD01008,2025-09-12,2025-09-18,,Headphones,Electronics,Hyderabad,North,6,55.09,177.77,DTDC,Standard,In Transit,105.0,Supplier E,14
+ORD01009,2025-03-15,2025-03-22,2025-03-26,Air Purifier,Home Appliances,Hyderabad,East,5,262.27,154.15,Delhivery,Standard,Delivered,147.0,Supplier D,10
+ORD01010,2025-02-04,2025-02-09,2025-02-09,Laptop,Electronics,Delhi,East,5,778.29,213.19,Ecom Express,Standard,Delivered,109.0,Supplier E,8
+ORD01011,2025-07-12,2025-07-14,2025-07-18,Air Purifier,Home Appliances,Delhi,East,13,194.62,78.2,Delhivery,Express,Delivered,238.0,Supplier D,8
+ORD01012,2025-12-23,2025-12-29,,Air Purifier,Home Appliances,Hyderabad,South,15,132.98,49.74,Delhivery,Standard,Cancelled,129.0,Supplier D,6
+ORD01013,2025-09-26,2025-09-30,2025-09-29,Laptop,Electronics,Pune,South,6,658.95,123.68,BlueDart,Standard,Delivered,0.0,Supplier B,3
+ORD01014,2025-10-05,2025-10-13,2025-10-13,Desk,Furniture,Delhi,North,8,222.7,224.27,Delhivery,Standard,Delivered,80.0,Supplier C,5
+ORD01015,2025-09-19,2025-09-22,2025-09-22,Mixer Grinder,Home Appliances,Mumbai,West,4,94.07,263.39,Ecom Express,Express,Delivered,11.0,Supplier B,3
+ORD01016,2025-10-14,2025-10-22,2025-10-20,Laptop,Electronics,Pune,South,3,631.15,163.07,Ecom Express,Standard,Delivered,212.0,Supplier C,2
+ORD01017,2025-07-07,2025-07-10,2025-07-12,Office Chair,Furniture,Hyderabad,East,3,179.85,185.29,India Post,Express,Delivered,246.0,Supplier A,6
+ORD01018,2025-02-16,2025-02-24,2025-02-24,Backpack,Apparel,Hyderabad,West,12,36.11,52.57,Ecom Express,Standard,Delivered,86.0,Supplier B,2
+ORD01019,2025-11-03,2025-11-07,2025-11-09,Backpack,Apparel,Bengaluru,West,11,51.85,85.53,Ecom Express,Express,Delivered,173.0,Supplier A,4
+ORD01020,2025-06-14,2025-06-15,2025-06-13,Coffee Maker,Home Appliances,Mumbai,Central,1,42.06,414.56,DTDC,Same Day,Delivered,134.0,Supplier A,10
+ORD01021,2025-07-02,2025-07-07,2025-07-07,Headphones,Electronics,Mumbai,North,9,23.33,169.04,India Post,Standard,Delivered,218.0,Supplier E,5
+ORD01022,2025-05-16,2025-05-23,2025-05-24,Jacket,Apparel,Mumbai,South,6,118.43,256.27,India Post,Standard,Delivered,128.0,Supplier E,2
+ORD01023,2025-03-08,2025-03-15,2025-03-14,Laptop,Electronics,Pune,Central,7,833.99,68.61,Delhivery,Standard,Delivered,44.0,Supplier D,4
+ORD01024,2025-12-05,2025-12-07,2025-12-07,Air Purifier,Home Appliances,Mumbai,East,4,158.92,204.29,Ecom Express,Express,Delivered,182.0,Supplier C,12
+ORD01025,2025-10-13,2025-10-19,2025-10-22,Air Purifier,Home Appliances,Delhi,West,14,124.86,202.31,Delhivery,Standard,Delivered,244.0,Supplier E,6
+ORD01026,2025-08-24,2025-08-27,2025-08-27,Coffee Maker,Home Appliances,Delhi,Central,6,68.87,230.04,DTDC,Express,Delivered,116.0,Supplier A,4
+ORD01027,2025-05-27,2025-06-01,2025-06-01,Desk,Furniture,Mumbai,West,2,252.33,89.81,DTDC,Standard,Delivered,188.0,Supplier C,13
+ORD01028,2025-10-28,2025-11-02,2025-11-02,Desk,Furniture,Mumbai,Central,3,97.68,143.34,Delhivery,Standard,Delivered,163.0,Supplier D,8
+ORD01029,2025-07-19,2025-07-23,2025-07-25,Mixer Grinder,Home Appliances,Pune,Central,5,153.26,256.03,DTDC,Standard,Delivered,17.0,Supplier C,3
+ORD01030,2025-06-11,2025-06-16,2025-06-19,Air Purifier,Home Appliances,Delhi,West,2,117.24,91.98,BlueDart,Standard,Delivered,212.0,Supplier B,9
+ORD01031,2025-06-14,2025-06-21,2025-06-21,Running Shoes,Apparel,Delhi,West,6,44.96,246.85,Delhivery,Standard,Delivered,224.0,Supplier D,3
+ORD01032,2025-03-24,2025-03-27,2025-03-27,Desk,Furniture,Delhi,Central,3,210.74,305.84,Ecom Express,Express,Delivered,84.0,Supplier C,8
+ORD01033,2025-02-03,2025-02-08,2025-02-13,Backpack,Apparel,Delhi,South,3,47.51,145.39,Delhivery,Standard,Delivered,134.0,Supplier E,7
+ORD01034,2025-07-22,2025-07-26,2025-07-26,Desk,Furniture,Mumbai,North,15,184.25,81.74,India Post,Standard,Delivered,7.0,Supplier B,3
+ORD01035,2025-11-21,2025-11-29,2025-11-29,Mobile Phone,Electronics,Mumbai,Central,10,268.0,257.44,India Post,Standard,Delivered,185.0,Supplier B,8
+ORD01036,2025-01-24,2025-01-25,2025-01-24,Mixer Grinder,Home Appliances,Bengaluru,East,6,112.37,356.89,India Post,Same Day,Delivered,52.0,Supplier B,14
+ORD01037,2025-11-10,2025-11-14,2025-11-21,Running Shoes,Apparel,Delhi,West,1,65.58,86.44,Ecom Express,Express,Delivered,158.0,Supplier C,7
+ORD01038,2025-10-30,2025-11-07,2025-11-07,Mobile Phone,Electronics,Delhi,North,11,402.21,248.76,DTDC,Standard,Delivered,44.0,Supplier A,10
+ORD01039,2025-04-12,2025-04-20,2025-04-24,Air Purifier,Home Appliances,Mumbai,North,7,188.63,183.5,Delhivery,Standard,Delivered,236.0,Supplier D,6
+ORD01040,2025-08-19,2025-08-26,2025-08-27,Backpack,Apparel,Delhi,North,9,41.9,180.59,Ecom Express,Standard,Delivered,102.0,Supplier C,7
+ORD01041,2025-03-02,2025-03-06,,Office Chair,Furniture,Mumbai,East,11,105.82,79.51,India Post,Standard,In Transit,215.0,Supplier D,5
+ORD01042,2025-10-04,2025-10-11,2025-10-11,Mixer Grinder,Home Appliances,Hyderabad,South,5,144.87,80.57,DTDC,Standard,Delivered,175.0,Supplier D,14
+ORD01043,2025-09-13,2025-09-20,2025-09-20,Running Shoes,Apparel,Delhi,South,10,84.21,40.23,Ecom Express,Standard,Delivered,218.0,Supplier E,9
+ORD01044,2025-05-10,2025-05-11,2025-05-11,Desk,Furniture,Hyderabad,North,13,197.47,192.81,DTDC,Same Day,Delivered,228.0,Supplier E,14
+ORD01045,2025-01-25,2025-01-26,2025-01-28,Office Chair,Furniture,Bengaluru,East,12,122.06,155.84,Ecom Express,Same Day,Delivered,72.0,Supplier B,5
+ORD01046,2025-12-21,2025-12-27,2025-12-30,Storage Rack,Furniture,Delhi,East,4,45.68,110.63,BlueDart,Standard,Delivered,209.0,Supplier B,3
+ORD01047,2025-06-12,2025-06-19,2025-06-26,Backpack,Apparel,Hyderabad,Central,6,42.1,174.43,Delhivery,Standard,Delivered,245.0,Supplier D,2
+ORD01048,2025-11-22,2025-11-24,2025-11-28,Air Purifier,Home Appliances,Mumbai,South,5,247.34,100.82,DTDC,Express,Delivered,138.0,Supplier B,8
+ORD01049,2025-09-05,2025-09-07,2025-09-14,Office Chair,Furniture,Pune,North,15,155.98,343.91,Delhivery,Express,Delivered,115.0,Supplier A,7
+ORD01050,2025-10-12,2025-10-16,2025-10-18,Headphones,Electronics,Pune,East,6,52.42,144.92,Ecom Express,Express,Delivered,200.0,Supplier A,8
+ORD01051,2025-10-05,2025-10-13,2025-10-12,Headphones,Electronics,Pune,West,14,26.93,46.88,BlueDart,Standard,Delivered,109.0,Supplier E,12
+ORD01052,2025-03-13,2025-03-17,2025-03-17,Mobile Phone,Electronics,Delhi,Central,13,566.87,210.95,BlueDart,Express,Delivered,23.0,Supplier C,7
+ORD01053,2025-05-13,2025-05-20,2025-05-20,Running Shoes,Apparel,Bengaluru,North,12,58.17,84.32,Ecom Express,Standard,Delivered,187.0,Supplier E,3
+ORD01054,2025-06-20,2025-06-24,2025-06-27,Coffee Maker,Home Appliances,Mumbai,South,3,43.04,182.05,India Post,Standard,Delivered,98.0,Supplier A,13
+ORD01055,2025-07-01,2025-07-04,2025-07-04,Air Purifier,Home Appliances,Bengaluru,South,3,228.27,219.3,Delhivery,Express,Delivered,207.0,Supplier B,11
+ORD01056,2025-01-16,2025-01-20,2025-01-20,Storage Rack,Furniture,Pune,South,10,113.21,220.99,BlueDart,Standard,Delivered,96.0,Supplier D,5
+ORD01057,2025-07-19,2025-07-25,,Mobile Phone,Electronics,Bengaluru,East,9,279.77,236.27,Ecom Express,Standard,In Transit,42.0,Supplier E,13
+ORD01058,2025-02-26,2025-03-04,2025-03-03,Mobile Phone,Electronics,Mumbai,North,15,271.88,187.89,India Post,Standard,Delivered,24.0,Supplier C,4
+ORD01059,2025-09-29,2025-10-05,2025-10-08,Mobile Phone,Electronics,Pune,North,3,205.98,115.41,India Post,Standard,Delivered,152.0,Supplier C,4
+ORD01060,2025-09-07,2025-09-08,2025-09-08,Coffee Maker,Home Appliances,Hyderabad,East,2,41.59,396.88,BlueDart,Same Day,Delivered,204.0,Supplier D,8
+ORD01061,2025-12-03,2025-12-11,2025-12-11,Mobile Phone,Electronics,Hyderabad,Central,7,558.91,73.33,Delhivery,Standard,Delivered,124.0,Supplier C,8
+ORD01062,2025-09-29,2025-10-07,2025-10-07,Office Chair,Furniture,Bengaluru,Central,6,89.15,58.24,BlueDart,Standard,Delivered,147.0,Supplier C,6
+ORD01063,2025-05-14,2025-05-20,2025-05-25,Backpack,Apparel,Hyderabad,South,10,36.77,136.49,Delhivery,Standard,Delivered,115.0,Supplier B,10
+ORD01064,2025-12-20,2025-12-26,2025-12-26,Desk,Furniture,Hyderabad,North,6,212.93,122.55,Ecom Express,Standard,Delivered,140.0,Supplier D,11
+ORD01065,2025-05-30,2025-06-03,2025-06-03,Running Shoes,Apparel,Mumbai,Central,14,105.53,166.47,India Post,Express,Delivered,144.0,Supplier E,2
+ORD01066,2025-04-29,2025-05-03,2025-05-01,Jacket,Apparel,Delhi,West,9,89.61,188.72,DTDC,Express,Delivered,196.0,Supplier E,6
+ORD01067,2025-11-27,2025-12-05,2025-12-05,Mixer Grinder,Home Appliances,Pune,Central,9,98.11,155.71,BlueDart,Standard,Delivered,240.0,Supplier D,13
+ORD01068,2025-05-16,2025-05-20,2025-05-20,Mixer Grinder,Home Appliances,Bengaluru,Central,14,96.44,218.68,Ecom Express,Express,Delivered,151.0,Supplier E,7
+ORD01069,2025-01-28,2025-02-02,2025-02-04,Air Purifier,Home Appliances,Mumbai,West,2,144.24,231.73,India Post,Standard,Delivered,130.0,Supplier C,8
+ORD01070,2025-06-21,2025-06-28,2025-06-28,Storage Rack,Furniture,Hyderabad,North,11,86.56,152.51,DTDC,Standard,Delivered,34.0,Supplier C,4
+ORD01071,2025-10-18,2025-10-23,2025-10-23,Storage Rack,Furniture,Hyderabad,Central,15,52.27,181.63,India Post,Standard,Delivered,158.0,Supplier B,7
+ORD01072,2025-03-11,2025-03-17,2025-03-24,Mobile Phone,Electronics,Delhi,Central,9,511.72,102.9,Delhivery,Standard,Delivered,11.0,Supplier B,14
+ORD01073,2025-06-18,2025-06-26,2025-06-29,Coffee Maker,Home Appliances,Bengaluru,North,1,117.0,162.68,Ecom Express,Standard,Delivered,111.0,Supplier E,2
+ORD01074,2025-02-17,2025-02-25,2025-02-25,Headphones,Electronics,Delhi,Central,3,85.31,194.26,BlueDart,Standard,Delivered,243.0,Supplier D,12
+ORD01075,2025-09-08,2025-09-16,2025-09-16,Desk,Furniture,Bengaluru,South,12,255.21,193.59,DTDC,Standard,Delivered,114.0,Supplier E,7
+ORD01076,2025-06-23,2025-06-28,2025-06-27,Office Chair,Furniture,Mumbai,West,2,181.34,172.75,Delhivery,Standard,Delivered,39.0,Supplier E,4
+ORD01077,2025-05-01,2025-05-09,2025-05-14,Office Chair,Furniture,Hyderabad,West,8,71.14,69.56,BlueDart,Standard,Delivered,48.0,Supplier A,9
+ORD01078,2025-03-24,2025-04-01,2025-04-01,Desk,Furniture,Mumbai,North,10,236.9,248.49,BlueDart,Standard,Delivered,22.0,Supplier C,4
+ORD01079,2025-07-26,2025-07-27,2025-07-29,Desk,Furniture,Mumbai,East,6,144.52,318.44,BlueDart,Same Day,Delivered,108.0,Supplier E,4
+ORD01080,2025-09-02,2025-09-09,2025-09-09,Coffee Maker,Home Appliances,Hyderabad,South,15,79.36,149.34,Delhivery,Standard,Delivered,248.0,Supplier A,8
+ORD01081,2025-12-10,2025-12-16,2025-12-16,Running Shoes,Apparel,Mumbai,South,2,32.17,255.81,DTDC,Standard,Delivered,224.0,Supplier B,8
+ORD01082,2025-06-09,2025-06-13,2025-06-15,Backpack,Apparel,Pune,North,10,66.81,238.94,DTDC,Express,Delivered,165.0,Supplier D,10
+ORD01083,2025-02-28,2025-03-08,2025-03-11,Air Purifier,Home Appliances,Delhi,East,7,174.64,83.49,Delhivery,Standard,Delivered,32.0,Supplier B,4
+ORD01084,2025-10-31,2025-11-02,2025-11-02,Desk,Furniture,Pune,North,14,116.25,107.29,Delhivery,Express,Delivered,132.0,Supplier A,13
+ORD01085,2025-08-18,2025-08-22,2025-08-22,Backpack,Apparel,Pune,West,3,33.59,140.91,Ecom Express,Express,Delivered,137.0,Supplier E,11
+ORD01086,2025-09-13,2025-09-17,2025-09-19,Mobile Phone,Electronics,Pune,North,12,565.66,89.17,BlueDart,Standard,Delivered,44.0,Supplier B,8
+ORD01087,2025-02-05,2025-02-10,2025-02-10,Desk,Furniture,Hyderabad,North,12,164.6,103.17,India Post,Standard,Delivered,58.0,Supplier C,11
+ORD01088,2025-04-25,2025-05-03,2025-05-06,Laptop,Electronics,Delhi,East,10,929.3,239.44,Delhivery,Standard,Delivered,115.0,Supplier D,3
+ORD01089,2025-10-08,2025-10-12,2025-10-12,Backpack,Apparel,Bengaluru,North,8,65.69,59.45,BlueDart,Standard,Delivered,198.0,Supplier A,13
+ORD01090,2025-10-31,2025-11-02,2025-11-02,Coffee Maker,Home Appliances,Delhi,North,14,87.6,332.41,India Post,Express,Delivered,139.0,Supplier D,5
+ORD01091,2025-06-08,2025-06-12,2025-06-17,Headphones,Electronics,Bengaluru,West,1,71.74,78.18,Delhivery,Standard,Delivered,202.0,Supplier E,5
+ORD01092,2025-10-21,2025-10-29,2025-11-01,Air Purifier,Home Appliances,Mumbai,South,11,273.08,94.53,India Post,Standard,Delivered,108.0,Supplier D,5
+ORD01093,2025-11-04,2025-11-07,,Coffee Maker,Home Appliances,Hyderabad,West,6,84.26,349.2,Delhivery,Express,In Transit,51.0,Supplier E,8
+ORD01094,2025-05-22,2025-05-30,2025-06-01,Backpack,Apparel,Delhi,South,6,29.14,127.26,Ecom Express,Standard,Delivered,215.0,Supplier C,10
+ORD01095,2025-11-24,2025-11-25,2025-11-25,Backpack,Apparel,Hyderabad,West,7,59.6,358.36,DTDC,Same Day,Delivered,117.0,Supplier A,4
+ORD01096,2025-04-16,2025-04-20,2025-04-22,Headphones,Electronics,Mumbai,North,5,41.42,96.68,Delhivery,Standard,Delivered,33.0,Supplier A,14
+ORD01097,2025-03-29,2025-04-04,,Running Shoes,Apparel,Delhi,East,13,41.28,178.83,BlueDart,Standard,Cancelled,52.0,Supplier B,13
+ORD01098,2025-09-07,2025-09-09,2025-09-08,Jacket,Apparel,Bengaluru,West,4,103.08,278.09,BlueDart,Express,Delivered,195.0,Supplier A,14
+ORD01099,2025-08-21,2025-08-28,2025-08-28,Mobile Phone,Electronics,Delhi,West,14,532.2,99.77,India Post,Standard,Delivered,59.0,Supplier B,8
+ORD01100,2025-02-21,2025-02-25,2025-02-27,Backpack,Apparel,Pune,South,6,59.98,253.18,Ecom Express,Express,Delivered,47.0,Supplier B,12
+ORD01101,2025-10-31,2025-11-04,2025-11-11,Storage Rack,Furniture,Pune,West,14,87.65,346.94,DTDC,Express,Delivered,103.0,Supplier D,13
+ORD01102,2025-03-14,2025-03-17,2025-03-24,Mobile Phone,Electronics,Pune,East,6,541.99,149.57,Delhivery,Express,Delivered,164.0,Supplier E,12
+ORD01103,2025-10-21,2025-10-25,2025-10-25,Air Purifier,Home Appliances,Bengaluru,West,11,152.91,229.65,India Post,Standard,Delivered,99.0,Supplier C,14
+ORD01104,2025-01-03,2025-01-06,2025-01-09,Mixer Grinder,Home Appliances,Delhi,East,4,66.4,208.63,Ecom Express,Express,Delivered,61.0,Supplier D,4
+ORD01105,2025-10-18,2025-10-19,2025-10-20,Desk,Furniture,Mumbai,East,11,170.94,238.25,Delhivery,Same Day,Delivered,50.0,Supplier A,13
+ORD01106,2025-10-15,2025-10-23,2025-10-23,Mixer Grinder,Home Appliances,Hyderabad,West,9,146.17,109.74,Delhivery,Standard,Delivered,52.0,Supplier A,3
+ORD01107,2025-10-12,2025-10-16,2025-10-15,Headphones,Electronics,Mumbai,East,15,64.36,209.24,DTDC,Standard,Delivered,220.0,Supplier B,10
+ORD01108,2025-08-31,2025-09-03,2025-09-03,Storage Rack,Furniture,Delhi,West,7,116.69,126.44,Ecom Express,Express,Delivered,61.0,Supplier D,12
+ORD01109,2025-06-22,2025-06-25,2025-06-24,Backpack,Apparel,Bengaluru,Central,13,30.35,256.5,BlueDart,Express,Delivered,73.0,Supplier E,9
+ORD01110,2025-09-15,2025-09-20,2025-09-20,Headphones,Electronics,Delhi,East,10,72.63,186.82,Ecom Express,Standard,Delivered,18.0,Supplier D,7
+ORD01111,2025-04-12,2025-04-18,2025-04-18,Laptop,Electronics,Mumbai,East,4,901.68,157.8,India Post,Standard,Delivered,118.0,Supplier C,8
+ORD01112,2025-10-12,2025-10-13,2025-10-13,Laptop,Electronics,Bengaluru,South,8,553.05,264.3,DTDC,Same Day,Delivered,230.0,Supplier B,8
+ORD01113,2025-07-22,2025-07-23,2025-07-23,Running Shoes,Apparel,Pune,East,7,28.05,231.33,DTDC,Same Day,Delivered,183.0,Supplier D,2
+ORD01114,2025-06-17,2025-06-23,2025-06-23,Headphones,Electronics,Pune,East,15,68.83,127.76,BlueDart,Standard,Delivered,57.0,Supplier B,13
+ORD01115,2025-07-04,2025-07-07,2025-07-14,Air Purifier,Home Appliances,Bengaluru,South,13,133.83,127.1,Ecom Express,Express,Delivered,248.0,Supplier A,14
+ORD01116,2025-07-27,2025-07-31,2025-08-05,Mobile Phone,Electronics,Hyderabad,South,13,571.43,139.35,Delhivery,Express,Delivered,246.0,Supplier C,14
+ORD01117,2025-01-14,2025-01-18,2025-01-18,Air Purifier,Home Appliances,Delhi,South,5,183.57,240.64,Ecom Express,Express,Delivered,187.0,Supplier E,6
+ORD01118,2025-02-21,2025-02-26,2025-03-01,Storage Rack,Furniture,Mumbai,West,3,113.34,159.65,India Post,Standard,Delivered,79.0,Supplier A,4
+ORD01119,2025-03-31,2025-04-07,,Office Chair,Furniture,Delhi,East,1,171.1,69.96,Delhivery,Standard,In Transit,111.0,Supplier D,7
+ORD01120,2025-02-11,2025-02-14,2025-02-12,Desk,Furniture,Hyderabad,North,14,183.41,92.82,India Post,Express,Delivered,164.0,Supplier A,11
+ORD01121,2025-06-10,2025-06-11,2025-06-11,Headphones,Electronics,Mumbai,North,8,38.38,79.35,DTDC,Same Day,Delivered,177.0,Supplier B,2
+ORD01122,2025-09-01,2025-09-03,2025-09-05,Office Chair,Furniture,Bengaluru,East,10,77.85,191.54,Ecom Express,Express,Delivered,61.0,Supplier A,2
+ORD01123,2025-08-27,2025-09-01,2025-09-01,Mixer Grinder,Home Appliances,Delhi,West,7,64.75,244.15,Delhivery,Standard,Delivered,231.0,Supplier C,14
+ORD01124,2025-06-21,2025-06-25,2025-06-29,Running Shoes,Apparel,Mumbai,East,15,34.41,305.37,India Post,Express,Delivered,153.0,Supplier C,7
+ORD01125,2025-11-09,2025-11-15,2025-11-14,Jacket,Apparel,Delhi,North,12,86.97,149.71,India Post,Standard,Delivered,242.0,Supplier A,11
+ORD01126,2025-07-26,2025-07-31,2025-07-31,Laptop,Electronics,Bengaluru,North,4,619.01,228.4,BlueDart,Standard,Delivered,212.0,Supplier D,5
+ORD01127,2025-01-29,2025-01-30,2025-01-31,Jacket,Apparel,Hyderabad,North,4,44.72,326.71,Delhivery,Same Day,Delivered,,Supplier C,8
+ORD01128,2025-10-07,2025-10-14,2025-10-17,Coffee Maker,Home Appliances,Pune,East,6,72.41,249.42,BlueDart,Standard,Delivered,28.0,Supplier B,13
+ORD01129,2025-07-29,2025-08-04,2025-08-05,Backpack,Apparel,Bengaluru,South,3,25.97,134.24,DTDC,Standard,Delivered,130.0,Supplier B,5
+ORD01130,2025-08-20,2025-08-22,,Storage Rack,Furniture,Pune,North,6,67.35,185.93,Ecom Express,Express,In Transit,202.0,Supplier A,6
+ORD01131,2025-07-26,2025-07-28,2025-07-28,Mixer Grinder,Home Appliances,Hyderabad,Central,1,53.33,285.03,Delhivery,Express,Delivered,5.0,Supplier E,9
+ORD01132,2025-07-22,2025-07-29,2025-07-30,Headphones,Electronics,Hyderabad,South,12,25.09,135.11,DTDC,Standard,Delivered,36.0,Supplier D,6
+ORD01133,2025-02-03,2025-02-11,2025-02-14,Mobile Phone,Electronics,Mumbai,West,7,639.68,141.85,Delhivery,Standard,Delivered,12.0,Supplier D,14
+ORD01134,2025-07-24,2025-07-29,2025-07-29,Air Purifier,Home Appliances,Hyderabad,South,2,274.37,93.24,Ecom Express,Standard,Delivered,214.0,Supplier A,7
+ORD01135,2025-10-18,2025-10-22,2025-10-22,Mobile Phone,Electronics,Delhi,North,6,321.66,56.69,DTDC,Express,Delivered,50.0,Supplier D,10
+ORD01136,2025-04-21,2025-04-24,2025-04-24,Storage Rack,Furniture,Mumbai,Central,4,86.99,156.99,BlueDart,Express,Delivered,142.0,Supplier B,4
+ORD01137,2025-08-09,2025-08-17,2025-08-17,Laptop,Electronics,Pune,Central,1,863.67,64.42,India Post,Standard,Delivered,234.0,Supplier B,9
+ORD01138,2025-01-12,2025-01-16,2025-01-16,Mobile Phone,Electronics,Delhi,East,15,430.63,101.29,Delhivery,Express,Delivered,3.0,Supplier A,14
+ORD01139,2025-05-07,2025-05-12,,Jacket,Apparel,Hyderabad,North,2,65.73,78.41,DTDC,Standard,In Transit,96.0,Supplier E,6
+ORD01140,2025-06-09,2025-06-14,2025-06-14,Desk,Furniture,Bengaluru,South,1,247.85,148.45,India Post,Standard,Delivered,78.0,Supplier A,12
+ORD01141,2025-12-25,2025-12-28,2025-12-28,Laptop,Electronics,Delhi,West,14,661.89,329.51,India Post,Express,Delivered,248.0,Supplier C,12
+ORD01142,2025-03-20,2025-03-22,2025-03-24,Laptop,Electronics,Bengaluru,North,1,914.16,76.98,India Post,Express,Delivered,103.0,Supplier E,2
+ORD01143,2025-04-11,2025-04-17,2025-04-17,Jacket,Apparel,Bengaluru,North,6,133.31,130.84,Ecom Express,Standard,Delivered,125.0,Supplier A,7
+ORD01144,2025-05-30,2025-06-04,2025-06-04,Storage Rack,Furniture,Bengaluru,Central,3,119.15,92.76,BlueDart,Standard,Delivered,196.0,Supplier C,14
+ORD01145,2025-12-29,2026-01-06,2026-01-06,Running Shoes,Apparel,Hyderabad,West,8,49.6,244.16,Delhivery,Standard,Delivered,140.0,Supplier B,11
+ORD01146,2025-11-08,2025-11-10,2025-11-09,Office Chair,Furniture,Pune,Central,13,147.87,83.3,Delhivery,Express,Delivered,223.0,Supplier B,4
+ORD01147,2025-01-13,2025-01-16,2025-01-16,Office Chair,Furniture,Pune,Central,11,189.97,185.56,Delhivery,Express,Delivered,120.0,Supplier D,13
+ORD01148,2025-03-27,2025-03-31,2025-04-05,Air Purifier,Home Appliances,Pune,West,14,173.23,128.64,DTDC,Standard,Delivered,224.0,Supplier E,5
+ORD01149,2025-10-27,2025-11-03,2025-11-04,Storage Rack,Furniture,Hyderabad,East,1,53.46,248.72,DTDC,Standard,Delivered,219.0,Supplier C,3
+ORD01150,2025-01-22,2025-01-27,2025-01-27,Mixer Grinder,Home Appliances,Mumbai,West,9,70.76,121.83,Ecom Express,Standard,Delivered,65.0,Supplier B,10
+ORD01151,2025-11-09,2025-11-14,2025-11-16,Office Chair,Furniture,Mumbai,Central,9,185.78,152.45,India Post,Standard,Delivered,198.0,Supplier B,2
+ORD01152,2025-04-13,2025-04-16,2025-04-16,Backpack,Apparel,Mumbai,South,15,25.21,275.52,BlueDart,Express,Delivered,180.0,Supplier E,13
+ORD01153,2025-12-01,2025-12-04,2025-12-07,Jacket,Apparel,Mumbai,Central,12,96.18,112.94,Ecom Express,Express,Delivered,162.0,Supplier C,7
+ORD01154,2025-04-18,2025-04-22,2025-04-22,Laptop,Electronics,Pune,North,11,871.54,79.95,BlueDart,Standard,Delivered,243.0,Supplier A,11
+ORD01155,2025-06-08,2025-06-15,2025-06-13,Jacket,Apparel,Hyderabad,Central,5,35.53,199.14,Delhivery,Standard,Delivered,189.0,Supplier B,8
+ORD01156,2025-08-30,2025-09-05,2025-09-05,Headphones,Electronics,Hyderabad,West,5,87.56,258.88,Delhivery,Standard,Delivered,96.0,Supplier A,4
+ORD01157,2025-02-16,2025-02-21,2025-02-23,Coffee Maker,Home Appliances,Mumbai,South,3,33.1,50.07,Ecom Express,Standard,Delivered,20.0,Supplier B,5
+ORD01158,2025-07-23,2025-07-31,2025-07-31,Desk,Furniture,Pune,West,3,154.04,221.02,Ecom Express,Standard,Delivered,107.0,Supplier A,10
+ORD01159,2025-07-04,2025-07-12,2025-07-11,Headphones,Electronics,Mumbai,East,9,75.14,99.81,BlueDart,Standard,Delivered,16.0,Supplier E,13
+ORD01160,2025-10-14,2025-10-22,2025-10-21,Backpack,Apparel,Pune,East,1,49.25,130.9,India Post,Standard,Delivered,122.0,Supplier A,8
+ORD01161,2025-12-30,2026-01-07,2026-01-06,Mixer Grinder,Home Appliances,Bengaluru,North,13,117.17,189.17,India Post,Standard,Delivered,104.0,Supplier A,6
+ORD01162,2025-08-31,2025-09-06,2025-09-06,Desk,Furniture,Pune,East,5,115.49,231.22,DTDC,Standard,Delivered,33.0,Supplier C,11
+ORD01163,2025-05-30,2025-06-07,2025-06-05,Air Purifier,Home Appliances,Pune,East,3,277.5,45.1,BlueDart,Standard,Delivered,17.0,Supplier E,9
+ORD01164,2025-05-29,2025-06-05,2025-06-05,Desk,Furniture,Pune,South,1,122.21,62.88,Ecom Express,Standard,Delivered,149.0,Supplier B,12
+ORD01165,2025-06-02,2025-06-05,2025-06-05,Backpack,Apparel,Delhi,East,13,36.8,330.33,India Post,Express,Delivered,243.0,Supplier C,7
+ORD01166,2025-10-25,2025-10-31,2025-10-31,Headphones,Electronics,Mumbai,West,2,90.0,62.86,Ecom Express,Standard,Delivered,191.0,Supplier E,3
+ORD01167,2025-04-28,2025-04-30,2025-05-01,Mobile Phone,Electronics,Hyderabad,South,2,569.25,265.45,DTDC,Express,Delivered,80.0,Supplier E,11
+ORD01168,2025-03-02,2025-03-04,2025-03-04,Headphones,Electronics,Bengaluru,South,10,33.71,108.73,Delhivery,Express,Delivered,120.0,Supplier E,9
+ORD01169,2025-05-03,2025-05-07,2025-05-07,Laptop,Electronics,Bengaluru,East,9,815.11,212.8,India Post,Standard,Delivered,134.0,Supplier A,9
+ORD01170,2025-01-09,2025-01-13,2025-01-17,Coffee Maker,Home Appliances,Mumbai,East,8,86.27,84.89,India Post,Standard,Delivered,206.0,Supplier B,9
+ORD01171,2025-02-08,2025-02-14,2025-02-17,Air Purifier,Home Appliances,Bengaluru,West,7,156.81,46.34,Delhivery,Standard,Delivered,48.0,Supplier A,6
+ORD01172,2025-02-02,2025-02-10,2025-02-10,Air Purifier,Home Appliances,Hyderabad,Central,4,159.75,208.81,DTDC,Standard,Delivered,27.0,Supplier E,9
+ORD01173,2025-10-09,2025-10-17,2025-10-22,Mixer Grinder,Home Appliances,Bengaluru,Central,1,104.4,82.64,Ecom Express,Standard,Delivered,124.0,Supplier A,2
+ORD01174,2025-09-21,2025-09-22,2025-09-22,Jacket,Apparel,Bengaluru,East,13,138.08,270.89,India Post,Same Day,Delivered,115.0,Supplier D,7
+ORD01175,2025-09-12,2025-09-16,2025-09-19,Mixer Grinder,Home Appliances,Pune,West,4,103.99,83.4,Delhivery,Standard,Delivered,140.0,Supplier E,6
+ORD01176,2025-06-18,2025-06-21,2025-06-25,Coffee Maker,Home Appliances,Bengaluru,East,3,89.97,235.62,DTDC,Express,Delivered,172.0,Supplier C,2
+ORD01177,2025-09-19,2025-09-21,,Laptop,Electronics,Mumbai,South,12,754.48,201.31,DTDC,Express,Cancelled,84.0,Supplier E,5
+ORD01178,2025-02-28,2025-03-06,2025-03-06,Mobile Phone,Electronics,Mumbai,East,15,435.36,147.34,Ecom Express,Standard,Delivered,237.0,Supplier B,5
+ORD01179,2025-11-25,2025-12-02,,Running Shoes,Apparel,Mumbai,East,4,78.65,187.62,Delhivery,Standard,Cancelled,129.0,Supplier D,9
+ORD01180,2025-07-02,2025-07-07,,Office Chair,Furniture,Delhi,Central,2,134.7,203.98,Delhivery,Standard,In Transit,136.0,Supplier A,10
+ORD01181,2025-12-09,2025-12-13,,Office Chair,Furniture,Bengaluru,West,2,169.52,70.56,Delhivery,Express,Cancelled,0.0,Supplier D,7
+ORD01182,2025-02-25,2025-03-02,2025-03-02,Mixer Grinder,Home Appliances,Hyderabad,North,7,115.74,62.99,Ecom Express,Standard,Delivered,228.0,Supplier C,3
+ORD01183,2025-07-01,2025-07-02,2025-07-02,Desk,Furniture,Mumbai,West,15,218.09,73.69,DTDC,Same Day,Delivered,153.0,Supplier E,5
+ORD01184,2025-09-12,2025-09-19,2025-09-22,Coffee Maker,Home Appliances,Pune,West,14,55.76,146.21,Delhivery,Standard,Delivered,215.0,Supplier C,12
+ORD01185,2025-06-30,2025-07-04,2025-07-04,Mixer Grinder,Home Appliances,Pune,North,15,89.74,217.46,BlueDart,Express,Delivered,72.0,Supplier D,5
+ORD01186,2025-06-12,2025-06-16,2025-06-17,Air Purifier,Home Appliances,Pune,Central,14,175.56,82.09,Delhivery,Standard,Delivered,49.0,Supplier D,11
+ORD01187,2025-03-02,2025-03-09,2025-03-09,Coffee Maker,Home Appliances,Mumbai,Central,13,105.88,184.53,BlueDart,Standard,Delivered,248.0,Supplier A,7
+ORD01188,2025-05-20,2025-05-22,2025-05-27,Headphones,Electronics,Pune,Central,7,29.73,115.83,Ecom Express,Express,Delivered,99.0,Supplier E,7
+ORD01189,2025-03-29,2025-04-03,2025-04-07,Running Shoes,Apparel,Delhi,South,13,66.32,173.21,Delhivery,Standard,Delivered,99.0,Supplier C,8
+ORD01190,2025-04-21,2025-04-27,2025-04-30,Office Chair,Furniture,Pune,West,8,165.07,227.07,BlueDart,Standard,Delivered,145.0,Supplier D,5
+ORD01191,2025-09-07,2025-09-14,2025-09-14,Coffee Maker,Home Appliances,Pune,Central,11,66.22,232.04,DTDC,Standard,Delivered,218.0,Supplier A,4
+ORD01192,2025-08-19,2025-08-27,2025-08-31,Coffee Maker,Home Appliances,Delhi,East,6,66.85,217.77,BlueDart,Standard,Delivered,117.0,Supplier C,13
+ORD01193,2025-08-10,2025-08-15,2025-08-22,Office Chair,Furniture,Hyderabad,North,10,82.44,228.63,Delhivery,Standard,Delivered,125.0,Supplier C,14
+ORD01194,2025-05-13,2025-05-17,2025-05-20,Desk,Furniture,Hyderabad,East,8,118.55,201.68,Delhivery,Standard,Delivered,34.0,Supplier A,7
+ORD01195,2025-12-17,2025-12-25,2025-12-25,Running Shoes,Apparel,Mumbai,South,5,65.72,75.84,Delhivery,Standard,Delivered,176.0,Supplier A,9
+ORD01196,2025-02-01,2025-02-04,2025-02-06,Air Purifier,Home Appliances,Bengaluru,South,3,125.22,103.95,India Post,Express,Delivered,8.0,Supplier E,4
+ORD01197,2025-05-06,2025-05-08,2025-05-12,Laptop,Electronics,Delhi,South,2,841.28,252.02,,Express,Delivered,163.0,Supplier D,13
+ORD01198,2025-02-13,2025-02-17,2025-02-22,Jacket,Apparel,Pune,West,2,127.52,257.98,Delhivery,Standard,Delivered,199.0,Supplier B,13
+ORD01199,2025-05-04,2025-05-07,2025-05-08,Mobile Phone,Electronics,Bengaluru,West,6,243.55,82.77,BlueDart,Express,Delivered,159.0,Supplier B,6
+ORD01200,2025-12-18,2025-12-20,2025-12-20,Office Chair,Furniture,Delhi,East,11,169.48,70.07,Delhivery,Express,Delivered,247.0,Supplier E,13
+ORD01201,2025-05-14,2025-05-18,2025-05-19,Laptop,Electronics,Delhi,South,6,746.53,65.87,Ecom Express,Express,Delivered,29.0,Supplier B,5
+ORD01202,2025-11-28,2025-12-02,,Jacket,Apparel,Delhi,West,3,131.06,257.9,DTDC,Express,Cancelled,7.0,Supplier C,9
+ORD01203,2025-06-30,2025-07-02,2025-07-07,Running Shoes,Apparel,Hyderabad,Central,7,32.43,337.59,India Post,Express,Delivered,184.0,Supplier A,8
+ORD01204,2025-09-13,2025-09-16,2025-09-16,Headphones,Electronics,Pune,East,12,82.33,254.97,India Post,Express,Delivered,162.0,Supplier C,5
+ORD01205,2025-06-16,2025-06-21,2025-06-21,Running Shoes,Apparel,Hyderabad,North,12,45.17,167.26,DTDC,Standard,Delivered,16.0,Supplier A,11
+ORD01206,2025-04-08,2025-04-13,2025-04-16,Backpack,Apparel,Hyderabad,South,7,71.55,183.7,BlueDart,Standard,Delivered,186.0,Supplier A,7
+ORD01207,2025-10-06,2025-10-12,2025-10-12,Air Purifier,Home Appliances,Pune,Central,5,165.04,160.31,Delhivery,Standard,Delivered,9.0,Supplier D,10
+ORD01208,2025-12-20,2025-12-26,2025-12-26,Mixer Grinder,Home Appliances,Delhi,West,4,87.35,154.03,BlueDart,Standard,Delivered,40.0,Supplier A,3
+ORD01209,2025-04-07,2025-04-13,,Office Chair,Furniture,Bengaluru,West,9,182.67,59.37,BlueDart,Standard,Cancelled,36.0,Supplier E,14
+ORD01210,2025-10-12,2025-10-15,2025-10-14,Running Shoes,Apparel,Mumbai,North,15,79.09,174.85,DTDC,Express,Delivered,232.0,Supplier B,3
+ORD01211,2025-04-06,2025-04-14,2025-04-21,Storage Rack,Furniture,Hyderabad,West,10,96.1,193.49,DTDC,Standard,Delivered,133.0,Supplier A,10
+ORD01212,2025-09-19,2025-09-25,,Mobile Phone,Electronics,Delhi,West,4,513.17,259.86,India Post,Standard,Cancelled,40.0,Supplier A,10
+ORD01213,2025-10-15,2025-10-17,2025-10-17,Jacket,Apparel,Hyderabad,South,11,100.37,110.32,Ecom Express,Express,Delivered,220.0,Supplier E,10
+ORD01214,2025-06-14,2025-06-20,,Coffee Maker,Home Appliances,Mumbai,Central,2,123.73,85.06,India Post,Standard,Cancelled,42.0,Supplier D,5
+ORD01215,2025-09-26,2025-10-02,2025-10-07,Backpack,Apparel,Delhi,Central,12,62.27,68.29,Ecom Express,Standard,Delivered,129.0,Supplier A,6
+ORD01216,2025-04-10,2025-04-14,2025-04-18,Backpack,Apparel,Mumbai,North,4,23.74,168.24,India Post,Standard,Delivered,135.0,Supplier B,6
+ORD01217,2025-01-29,2025-02-03,2025-02-03,Mixer Grinder,Home Appliances,Delhi,Central,3,147.16,148.79,BlueDart,Standard,Delivered,163.0,Supplier D,11
+ORD01218,2025-02-05,2025-02-07,2025-02-07,Headphones,Electronics,Delhi,West,10,26.84,120.54,India Post,Express,Delivered,137.0,Supplier E,4
+ORD01219,2025-06-13,2025-06-17,2025-06-17,Headphones,Electronics,Mumbai,North,13,56.52,246.24,India Post,Express,Delivered,244.0,Supplier D,3
+ORD01220,2025-11-26,2025-11-29,2025-12-01,Jacket,Apparel,Pune,West,4,99.9,80.89,Ecom Express,Express,Delivered,187.0,Supplier B,5
+ORD01221,2025-02-16,2025-02-19,2025-02-19,Office Chair,Furniture,Delhi,North,11,76.44,146.32,Delhivery,Express,Delivered,98.0,Supplier B,11
+ORD01222,2025-06-16,2025-06-22,2025-06-22,Jacket,Apparel,Delhi,East,5,101.27,120.05,Delhivery,Standard,Delivered,16.0,Supplier B,5
+ORD01223,2025-09-14,2025-09-15,,Desk,Furniture,Hyderabad,North,11,121.33,311.49,Delhivery,Same Day,Cancelled,231.0,Supplier D,11
+ORD01224,2025-03-15,2025-03-17,2025-03-17,Storage Rack,Furniture,Delhi,West,15,67.38,316.54,India Post,Express,Delivered,162.0,Supplier A,12
+ORD01225,2025-09-21,2025-09-28,2025-09-28,Jacket,Apparel,Mumbai,North,10,100.76,134.43,BlueDart,Standard,Delivered,220.0,Supplier B,6
+ORD01226,2025-04-22,2025-04-28,,Laptop,Electronics,Delhi,East,3,963.45,218.55,BlueDart,Standard,In Transit,217.0,Supplier A,13
+ORD01227,2025-10-23,2025-10-25,2025-10-25,Jacket,Apparel,Hyderabad,East,10,107.52,284.45,DTDC,Express,Delivered,79.0,Supplier E,4
+ORD01228,2025-07-31,2025-08-06,2025-08-10,Storage Rack,Furniture,Hyderabad,West,14,131.81,139.74,Delhivery,Standard,Delivered,20.0,Supplier B,7
+ORD01229,2025-07-19,2025-07-24,2025-07-24,Jacket,Apparel,Delhi,North,15,105.5,187.1,Ecom Express,Standard,Delivered,161.0,Supplier C,4
+ORD01230,2025-03-06,2025-03-14,2025-03-15,Laptop,Electronics,Bengaluru,East,4,810.93,70.89,India Post,Standard,Delivered,67.0,Supplier E,5
+ORD01231,2025-06-19,2025-06-23,2025-06-23,Jacket,Apparel,Bengaluru,East,5,94.59,64.0,Ecom Express,Standard,Delivered,235.0,Supplier A,7
+ORD01232,2025-11-09,2025-11-17,2025-11-19,Headphones,Electronics,Mumbai,North,1,26.15,209.8,BlueDart,Standard,Delivered,75.0,Supplier C,4
+ORD01233,2025-01-08,2025-01-16,2025-01-17,Storage Rack,Furniture,Pune,West,13,122.26,76.35,BlueDart,Standard,Delivered,149.0,Supplier B,6
+ORD01234,2025-10-04,2025-10-08,2025-10-07,Coffee Maker,Home Appliances,Mumbai,Central,5,59.65,256.0,India Post,Standard,Delivered,35.0,Supplier A,11
+ORD01235,2025-06-29,2025-07-01,2025-07-01,Laptop,Electronics,Mumbai,East,2,973.83,251.37,DTDC,Express,Delivered,246.0,Supplier C,10
+ORD01236,2025-09-20,2025-09-24,2025-09-22,Desk,Furniture,Hyderabad,West,6,133.75,196.55,BlueDart,Express,Delivered,14.0,Supplier E,3
+ORD01237,2025-08-31,2025-09-02,,Air Purifier,Home Appliances,Pune,East,3,192.92,259.85,Ecom Express,Express,In Transit,97.0,Supplier B,9
+ORD01238,2025-06-07,2025-06-11,2025-06-13,Running Shoes,Apparel,Hyderabad,South,14,81.25,243.85,BlueDart,Standard,Delivered,0.0,Supplier B,2
+ORD01239,2025-04-23,2025-04-27,2025-04-28,Headphones,Electronics,Pune,North,6,32.69,203.28,Ecom Express,Standard,Delivered,3.0,Supplier E,5
+ORD01240,2025-08-17,2025-08-22,2025-08-24,Laptop,Electronics,Delhi,West,13,891.6,187.36,Delhivery,Standard,Delivered,162.0,Supplier B,8
+ORD01241,2025-02-21,2025-02-27,2025-02-26,Headphones,Electronics,Pune,North,8,91.65,99.09,Ecom Express,Standard,Delivered,80.0,Supplier D,13
+ORD01242,2025-08-02,2025-08-06,2025-08-06,Air Purifier,Home Appliances,Pune,South,5,241.37,314.37,BlueDart,Express,Delivered,242.0,Supplier C,9
+ORD01243,2025-02-04,2025-02-09,2025-02-12,Desk,Furniture,Mumbai,West,1,186.1,44.67,BlueDart,Standard,Delivered,174.0,Supplier B,2
+ORD01244,2025-08-26,2025-09-01,2025-09-01,Laptop,Electronics,Pune,South,4,584.48,250.93,BlueDart,Standard,Delivered,160.0,Supplier D,11
+ORD01245,2025-08-18,2025-08-20,2025-08-20,Running Shoes,Apparel,Mumbai,North,8,82.5,57.46,BlueDart,Express,Delivered,23.0,Supplier A,4
+ORD01246,2025-01-31,2025-02-02,2025-02-01,Mixer Grinder,Home Appliances,Delhi,South,7,123.41,223.13,Delhivery,Express,Delivered,121.0,Supplier A,14
+ORD01247,2025-10-04,2025-10-11,2025-10-09,Desk,Furniture,Mumbai,East,8,133.51,259.87,Delhivery,Standard,Delivered,11.0,Supplier E,2
+ORD01248,2025-06-01,2025-06-03,2025-06-08,Headphones,Electronics,Delhi,West,2,67.01,135.91,BlueDart,Express,Delivered,184.0,Supplier E,3
+ORD01249,2025-10-15,2025-10-19,2025-10-19,Mobile Phone,Electronics,Hyderabad,South,1,464.02,225.55,BlueDart,Standard,Delivered,212.0,Supplier E,8
+ORD01250,2025-01-16,2025-01-17,2025-01-15,Running Shoes,Apparel,Delhi,Central,5,56.81,267.84,India Post,Same Day,Delivered,73.0,Supplier E,8
+ORD01251,2025-03-07,2025-03-10,2025-03-10,Headphones,Electronics,Hyderabad,East,3,80.07,226.35,Delhivery,Express,Delivered,98.0,Supplier E,2
+ORD01252,2025-06-30,2025-07-04,2025-07-04,Running Shoes,Apparel,Mumbai,East,5,67.41,187.54,India Post,Standard,Delivered,79.0,Supplier A,6
+ORD01253,2025-03-10,2025-03-12,2025-03-12,Office Chair,Furniture,Mumbai,Central,5,81.88,181.22,DTDC,Express,Delivered,9.0,Supplier E,13
+ORD01254,2025-05-01,2025-05-05,2025-05-03,Laptop,Electronics,Mumbai,Central,7,958.96,99.52,DTDC,Standard,Delivered,230.0,Supplier D,9
+ORD01255,2025-08-30,2025-09-03,2025-09-08,Running Shoes,Apparel,Pune,Central,9,39.34,259.46,Ecom Express,Express,Delivered,7.0,Supplier B,11
+ORD01256,2025-02-22,2025-03-02,2025-03-03,Mixer Grinder,Home Appliances,Delhi,Central,2,136.29,152.77,BlueDart,Standard,Delivered,219.0,Supplier E,12
+ORD01257,2025-09-05,2025-09-11,2025-09-11,Desk,Furniture,Delhi,North,8,176.9,47.24,Ecom Express,Standard,Delivered,58.0,Supplier C,10
+ORD01258,2025-02-07,2025-02-14,2025-02-17,Laptop,Electronics,Pune,South,13,705.2,69.69,Ecom Express,Standard,Delivered,21.0,Supplier E,13
+ORD01259,2025-03-05,2025-03-09,2025-03-09,Backpack,Apparel,Hyderabad,North,9,22.33,217.94,DTDC,Express,Delivered,80.0,Supplier C,2
+ORD01260,2025-08-03,2025-08-09,2025-08-08,Jacket,Apparel,Bengaluru,East,3,72.03,187.79,Delhivery,Standard,Delivered,82.0,Supplier E,12
+ORD01261,2025-10-17,2025-10-24,2025-10-22,Laptop,Electronics,Mumbai,West,1,951.28,238.02,BlueDart,Standard,Delivered,197.0,Supplier B,7
+ORD01262,2025-03-04,2025-03-11,2025-03-13,Storage Rack,Furniture,Bengaluru,Central,5,72.11,104.83,India Post,Standard,Delivered,109.0,Supplier C,7
+ORD01263,2025-04-20,2025-04-26,2025-04-26,Coffee Maker,Home Appliances,Pune,South,9,118.55,161.97,Delhivery,Standard,Delivered,176.0,Supplier A,12
+ORD01264,2025-12-04,2025-12-06,2025-12-07,Mixer Grinder,Home Appliances,Hyderabad,West,12,98.32,225.94,India Post,Express,Delivered,213.0,Supplier C,9
+ORD01265,2025-12-28,2025-12-30,2026-01-01,Desk,Furniture,Pune,West,11,160.38,220.54,Ecom Express,Express,Delivered,161.0,Supplier E,11
+ORD01266,2025-08-01,2025-08-07,2025-08-08,Laptop,Electronics,Pune,Central,13,845.34,257.29,DTDC,Standard,Delivered,229.0,Supplier E,11
+ORD01267,2025-06-13,2025-06-20,2025-06-22,Mixer Grinder,Home Appliances,Bengaluru,South,9,54.39,120.71,India Post,Standard,Delivered,108.0,Supplier D,3
+ORD01268,2025-05-07,2025-05-11,,Air Purifier,Home Appliances,Bengaluru,East,8,177.33,97.18,Delhivery,Express,Cancelled,198.0,Supplier D,4
+ORD01269,2025-08-12,2025-08-18,2025-08-22,Backpack,Apparel,Bengaluru,South,5,30.84,109.26,DTDC,Standard,Delivered,120.0,Supplier E,14
+ORD01270,2025-08-04,2025-08-07,2025-08-07,Mobile Phone,Electronics,Hyderabad,South,13,317.46,289.98,DTDC,Express,Delivered,231.0,Supplier C,10
+ORD01271,2025-04-18,2025-04-21,2025-04-25,Storage Rack,Furniture,Mumbai,South,8,118.1,308.7,DTDC,Express,Delivered,209.0,Supplier B,5
+ORD01272,2025-01-09,2025-01-16,2025-01-16,Headphones,Electronics,Bengaluru,East,5,81.87,92.75,BlueDart,Standard,Delivered,18.0,Supplier A,11
+ORD01273,2025-02-25,2025-03-04,2025-03-08,Jacket,Apparel,Pune,North,11,88.26,210.36,DTDC,Standard,Delivered,200.0,Supplier A,6
+ORD01274,2025-12-16,2025-12-24,2025-12-31,Headphones,Electronics,Bengaluru,North,1,91.44,133.62,Delhivery,Standard,Delivered,32.0,Supplier A,8
+ORD01275,2025-06-02,2025-06-03,2025-06-03,Air Purifier,Home Appliances,Pune,North,1,129.03,319.57,DTDC,Same Day,Delivered,153.0,Supplier A,13
+ORD01276,2025-06-26,2025-06-29,2025-06-29,Mixer Grinder,Home Appliances,Bengaluru,South,6,112.26,131.54,BlueDart,Express,Delivered,208.0,Supplier C,10
+ORD01277,2025-06-20,2025-06-22,2025-06-23,Desk,Furniture,Bengaluru,South,11,254.07,229.15,DTDC,Express,Delivered,147.0,Supplier B,2
+ORD01278,2025-10-13,2025-10-21,,Running Shoes,Apparel,Delhi,West,13,94.9,74.7,Ecom Express,Standard,In Transit,188.0,Supplier B,6
+ORD01279,2025-01-24,2025-01-29,2025-01-29,Headphones,Electronics,Hyderabad,West,13,36.83,106.47,DTDC,Standard,Delivered,39.0,Supplier E,7
+ORD01280,2025-01-31,2025-02-08,2025-02-12,Backpack,Apparel,Pune,North,4,31.71,129.46,Delhivery,Standard,Delivered,32.0,Supplier E,6
+ORD01281,2025-04-11,2025-04-17,2025-04-17,Mobile Phone,Electronics,Hyderabad,South,10,592.81,107.46,Delhivery,Standard,Delivered,69.0,Supplier E,2
+ORD01282,2025-06-27,2025-07-04,2025-07-04,Laptop,Electronics,Bengaluru,East,7,680.09,249.26,Delhivery,Standard,Delivered,95.0,Supplier D,2
+ORD01283,2025-09-02,2025-09-09,2025-09-11,Headphones,Electronics,Mumbai,South,9,25.46,40.58,Ecom Express,Standard,Delivered,220.0,Supplier A,5
+ORD01284,2025-06-29,2025-07-02,2025-07-02,Storage Rack,Furniture,Bengaluru,Central,1,84.51,270.26,BlueDart,Express,Delivered,189.0,Supplier E,14
+ORD01285,2025-06-11,2025-06-15,2025-06-17,Running Shoes,Apparel,Delhi,South,13,66.97,241.13,Ecom Express,Express,Delivered,212.0,Supplier A,7
+ORD01286,2025-12-09,2025-12-13,2025-12-13,Backpack,Apparel,Delhi,South,15,71.37,322.72,Ecom Express,Express,Delivered,144.0,Supplier E,4
+ORD01287,2025-02-28,2025-03-08,2025-03-10,Backpack,Apparel,Hyderabad,South,11,28.77,227.71,BlueDart,Standard,Delivered,22.0,Supplier A,11
+ORD01288,2025-07-28,2025-08-01,2025-08-01,Headphones,Electronics,Bengaluru,South,5,54.9,275.46,Delhivery,Express,Delivered,85.0,Supplier C,5
+ORD01289,2025-07-17,2025-07-18,2025-07-25,Office Chair,Furniture,Delhi,East,3,96.09,84.25,India Post,Same Day,Delivered,128.0,Supplier B,6
+ORD01290,2025-06-22,2025-06-25,2025-07-02,Headphones,Electronics,Delhi,East,15,79.85,196.48,Ecom Express,Express,Delivered,19.0,Supplier E,11
+ORD01291,2025-10-22,2025-10-30,2025-11-04,Mobile Phone,Electronics,Delhi,West,13,616.09,251.05,India Post,Standard,Delivered,87.0,Supplier D,11
+ORD01292,2025-04-08,2025-04-13,2025-04-13,Laptop,Electronics,Bengaluru,South,1,818.5,210.13,BlueDart,Standard,Delivered,68.0,Supplier A,2
+ORD01293,2025-12-15,2025-12-20,2025-12-18,Office Chair,Furniture,Pune,East,3,143.7,245.53,India Post,Standard,Delivered,141.0,Supplier E,3
+ORD01294,2025-05-02,2025-05-08,2025-05-08,Mixer Grinder,Home Appliances,Bengaluru,East,7,119.5,224.21,DTDC,Standard,Delivered,156.0,Supplier A,8
+ORD01295,2025-07-18,2025-07-21,2025-07-21,Running Shoes,Apparel,Delhi,East,9,79.2,191.81,Ecom Express,Express,Delivered,103.0,Supplier C,8
+ORD01296,2025-07-10,2025-07-15,2025-07-13,Office Chair,Furniture,Delhi,East,11,150.32,179.61,BlueDart,Standard,Delivered,152.0,Supplier A,14
+ORD01297,2025-11-07,2025-11-10,2025-11-10,Mixer Grinder,Home Appliances,Hyderabad,North,11,73.38,158.65,DTDC,Express,Delivered,150.0,Supplier B,4
+ORD01298,2025-06-10,2025-06-18,,Desk,Furniture,Pune,Central,11,204.9,112.33,DTDC,Standard,In Transit,81.0,Supplier B,9
+ORD01299,2025-04-14,2025-04-18,2025-04-18,Laptop,Electronics,Bengaluru,South,8,575.14,350.71,Delhivery,Express,Delivered,0.0,Supplier A,14
+ORD01300,2025-01-08,2025-01-12,2025-01-16,Mobile Phone,Electronics,delhi ,Central,11,637.99,43.85,BlueDart,Standard,Delivered,212.0,Supplier E,14
+ORD01301,2025-05-13,2025-05-18,2025-05-18,Storage Rack,Furniture,Mumbai,South,10,100.81,104.99,India Post,Standard,Delivered,33.0,Supplier C,4
+ORD01302,2025-10-29,2025-11-02,2025-11-02,Storage Rack,Furniture,Delhi,South,11,118.16,314.92,Ecom Express,Express,Delivered,204.0,Supplier A,8
+ORD01303,2025-01-04,2025-01-06,2025-01-06,Laptop,Electronics,Bengaluru,South,6,770.63,247.87,DTDC,Express,Delivered,54.0,Supplier E,13
+ORD01304,2025-11-24,2025-11-25,2025-11-25,Headphones,Electronics,Bengaluru,South,4,32.14,419.54,Ecom Express,Same Day,Delivered,146.0,Supplier B,8
+ORD01305,2025-07-18,2025-07-22,2025-07-22,Backpack,Apparel,Hyderabad,West,4,23.31,51.43,India Post,Standard,Delivered,47.0,Supplier B,9
+ORD01306,2025-02-21,2025-02-23,2025-02-22,Coffee Maker,Home Appliances,Bengaluru,Central,4,70.42,338.55,Ecom Express,Express,Delivered,178.0,Supplier A,2
+ORD01307,2025-04-21,2025-04-22,2025-04-22,Laptop,Electronics,Hyderabad,North,15,579.67,334.83,India Post,Same Day,Delivered,86.0,Supplier B,3
+ORD01308,2025-07-22,2025-07-28,2025-07-28,Storage Rack,Furniture,Delhi,West,7,91.97,79.32,Ecom Express,Standard,Delivered,50.0,Supplier E,2
+ORD01309,2025-04-26,2025-04-30,2025-04-29,Jacket,Apparel,Pune,West,10,60.76,118.72,DTDC,Standard,Delivered,55.0,Supplier A,8
+ORD01310,2025-02-09,2025-02-10,2025-02-10,Laptop,Electronics,Bengaluru,West,15,629.35,66.81,India Post,Same Day,Delivered,113.0,Supplier D,6
+ORD01311,2025-09-01,2025-09-03,2025-09-06,Mobile Phone,Electronics,Bengaluru,West,6,266.55,197.7,DTDC,Express,Delivered,40.0,Supplier B,9
+ORD01312,2025-09-03,2025-09-08,2025-09-07,Office Chair,Furniture,Hyderabad,West,14,96.33,136.87,Delhivery,Standard,Delivered,180.0,Supplier E,4
+ORD01313,2025-02-13,2025-02-17,2025-02-19,Air Purifier,Home Appliances,Bengaluru,Central,14,214.27,143.01,Delhivery,Standard,Delivered,127.0,Supplier A,6
+ORD01314,2025-04-13,2025-04-20,2025-04-20,Coffee Maker,Home Appliances,Hyderabad,South,2,65.99,219.85,DTDC,Standard,Delivered,188.0,Supplier D,3
+ORD01315,2025-03-31,2025-04-08,2025-04-08,Backpack,Apparel,Mumbai,East,4,58.9,248.66,BlueDart,Standard,Delivered,136.0,Supplier C,7
+ORD01316,2025-08-29,2025-08-31,2025-09-05,Jacket,Apparel,Bengaluru,West,5,141.35,260.99,DTDC,Express,Delivered,146.0,Supplier B,3
+ORD01317,2025-09-24,2025-10-01,2025-10-05,Mobile Phone,Electronics,Hyderabad,West,11,484.15,129.42,BlueDart,Standard,Delivered,7.0,Supplier E,7
+ORD01318,2025-09-23,2025-09-30,2025-09-30,Storage Rack,Furniture,Delhi,South,3,110.63,104.67,India Post,Standard,Delivered,230.0,Supplier B,9
+ORD01319,2025-12-09,2025-12-16,2025-12-16,Laptop,Electronics,Pune,North,3,605.77,84.34,Delhivery,Standard,Delivered,147.0,Supplier A,10
+ORD01320,2025-10-08,2025-10-11,2025-10-12,Desk,Furniture,Hyderabad,East,5,244.26,76.25,BlueDart,Express,Delivered,181.0,Supplier C,13
+ORD01321,2025-04-28,2025-05-04,2025-05-06,Storage Rack,Furniture,Pune,Central,13,69.11,167.64,India Post,Standard,Delivered,79.0,Supplier C,8
+ORD01322,2025-02-09,2025-02-12,2025-02-12,Backpack,Apparel,Delhi,East,14,47.57,192.83,DTDC,Express,Delivered,227.0,Supplier D,11
+ORD01323,2025-08-13,2025-08-20,,Coffee Maker,Home Appliances,Bengaluru,East,8,77.79,227.59,BlueDart,Standard,Cancelled,198.0,Supplier D,7
+ORD01324,2025-12-01,2025-12-07,,Laptop,Electronics,Mumbai,South,6,837.59,132.89,India Post,Standard,In Transit,62.0,Supplier C,8
+ORD01325,2025-12-22,2025-12-28,2025-12-26,Office Chair,Furniture,Bengaluru,South,9,121.37,81.66,Ecom Express,Standard,Delivered,70.0,Supplier C,13
+ORD01326,2025-03-26,2025-03-28,2025-03-26,Office Chair,Furniture,Pune,East,4,122.44,339.46,Delhivery,Express,Delivered,248.0,Supplier B,5
+ORD01327,2025-03-28,2025-04-04,2025-04-11,Backpack,Apparel,Hyderabad,East,10,59.37,63.66,Delhivery,Standard,Delivered,121.0,Supplier C,13
+ORD01328,2025-01-14,2025-01-22,2025-01-21,Air Purifier,Home Appliances,Bengaluru,Central,3,226.12,159.28,India Post,Standard,Delivered,69.0,Supplier E,8
+ORD01329,2025-02-21,2025-02-25,2025-02-25,Air Purifier,Home Appliances,Mumbai,East,3,105.63,233.88,India Post,Express,Delivered,187.0,,4
+ORD01330,2025-07-22,2025-07-26,2025-07-27,Backpack,Apparel,Mumbai,West,4,24.47,162.7,BlueDart,Standard,Delivered,169.0,Supplier B,2
+ORD01331,2025-07-19,2025-07-22,2025-07-20,Headphones,Electronics,Bengaluru,East,3,37.94,312.35,India Post,Express,Delivered,44.0,Supplier E,9
+ORD01332,2025-05-16,2025-05-17,2025-05-19,Desk,Furniture,Hyderabad,Central,1,119.22,212.57,DTDC,Same Day,Delivered,134.0,Supplier D,10
+ORD01333,2025-04-24,2025-04-26,2025-04-26,Jacket,Apparel,Hyderabad,West,8,128.99,53.56,Ecom Express,Express,Delivered,200.0,Supplier B,6
+ORD01334,2025-10-30,2025-11-03,,Office Chair,Furniture,Hyderabad,North,8,123.15,250.14,DTDC,Standard,In Transit,239.0,Supplier D,13
+ORD01335,2025-06-17,2025-06-21,2025-06-21,Storage Rack,Furniture,Delhi,Central,11,116.38,277.17,DTDC,Express,Delivered,119.0,Supplier A,12
+ORD01336,2025-10-23,2025-10-31,2025-10-31,Backpack,Apparel,Hyderabad,North,1,57.9,36.65,BlueDart,Standard,Delivered,153.0,Supplier D,3
+ORD01337,2025-12-18,2025-12-26,2025-12-26,Laptop,Electronics,Mumbai,West,14,558.8,49.69,Ecom Express,Standard,Delivered,147.0,Supplier C,12
+ORD01338,2025-04-26,2025-05-02,2025-05-02,Desk,Furniture,Pune,North,9,211.36,259.39,Ecom Express,Standard,Delivered,3.0,Supplier B,3
+ORD01339,2025-03-15,2025-03-21,2025-03-22,Desk,Furniture,Pune,West,15,133.96,219.44,DTDC,Standard,Delivered,154.0,Supplier C,14
+ORD01340,2025-12-14,2025-12-18,2025-12-21,Coffee Maker,Home Appliances,Hyderabad,South,6,35.6,108.47,Delhivery,Express,Delivered,14.0,Supplier A,11
+ORD01341,2025-08-20,2025-08-21,2025-08-26,Desk,Furniture,Pune,West,2,232.84,88.94,India Post,Same Day,Delivered,6.0,Supplier D,8
+ORD01342,2025-04-17,2025-04-25,2025-04-25,Running Shoes,Apparel,Delhi,Central,2,105.87,207.36,Ecom Express,Standard,Delivered,129.0,Supplier C,12
+ORD01343,2025-08-15,2025-08-19,2025-08-18,Running Shoes,Apparel,Bengaluru,South,10,106.08,105.62,Ecom Express,Standard,Delivered,185.0,Supplier D,5
+ORD01344,2025-07-07,2025-07-11,2025-07-13,Coffee Maker,Home Appliances,Bengaluru,South,15,85.93,91.79,,Express,Delivered,71.0,Supplier E,3
+ORD01345,2025-11-27,2025-12-03,2025-12-03,Desk,Furniture,Hyderabad,South,9,242.37,40.9,Ecom Express,Standard,Delivered,80.0,Supplier B,4
+ORD01346,2025-04-04,2025-04-07,2025-04-07,Headphones,Electronics,Mumbai,East,14,64.49,108.31,Delhivery,Express,Delivered,129.0,Supplier B,10
+ORD01347,2025-12-28,2026-01-02,2026-01-04,Laptop,Electronics,Delhi,West,3,887.08,202.99,DTDC,Standard,Delivered,68.0,Supplier D,8
+ORD01348,2025-12-08,2025-12-11,2025-12-15,Mixer Grinder,Home Appliances,Pune,West,6,47.91,272.78,Ecom Express,Express,Delivered,64.0,Supplier E,12
+ORD01349,2025-03-07,2025-03-13,2025-03-13,Air Purifier,Home Appliances,Pune,South,1,204.65,86.4,Delhivery,Standard,Delivered,94.0,Supplier C,4
+ORD01350,2025-03-02,2025-03-06,2025-03-06,Running Shoes,Apparel,Mumbai,South,1,58.5,164.56,India Post,Standard,Delivered,207.0,Supplier B,5
+ORD01351,2025-07-14,2025-07-19,2025-07-19,Office Chair,Furniture,Bengaluru,North,1,78.7,138.06,DTDC,Standard,Delivered,122.0,Supplier B,9
+ORD01352,2025-01-17,2025-01-20,2025-01-21,Backpack,Apparel,Bengaluru,South,15,37.05,92.5,Delhivery,Express,Delivered,11.0,Supplier D,12
+ORD01353,2025-04-20,2025-04-26,2025-05-03,Backpack,Apparel,Hyderabad,Central,5,27.44,183.17,India Post,Standard,Delivered,58.0,,13
+ORD01354,2025-06-08,2025-06-10,2025-06-10,Air Purifier,Home Appliances,Delhi,Central,1,131.38,298.91,DTDC,Express,Delivered,114.0,Supplier E,10
+ORD01355,2025-12-20,2025-12-27,2025-12-27,Mixer Grinder,Home Appliances,Hyderabad,South,13,74.59,155.06,India Post,Standard,Delivered,212.0,Supplier B,14
+ORD01356,2025-12-29,2026-01-02,2026-01-02,Backpack,Apparel,Bengaluru,South,6,61.92,39.24,Ecom Express,Standard,Delivered,154.0,Supplier D,7
+ORD01357,2025-02-25,2025-03-01,2025-03-01,Laptop,Electronics,Hyderabad,Central,7,790.93,151.04,India Post,Standard,Delivered,30.0,Supplier C,3
+ORD01358,2025-11-22,2025-11-27,2025-11-29,Headphones,Electronics,Hyderabad,Central,5,52.21,209.01,DTDC,Standard,Delivered,183.0,Supplier A,9
+ORD01359,2025-02-03,2025-02-07,2025-02-07,Laptop,Electronics,Delhi,South,4,820.83,193.5,BlueDart,Express,Delivered,22.0,Supplier A,10
+ORD01360,2025-10-01,2025-10-09,,Storage Rack,Furniture,Mumbai,North,6,134.07,146.03,DTDC,Standard,Cancelled,68.0,Supplier D,14
+ORD01361,2025-11-05,2025-11-08,,Headphones,Electronics,Mumbai,East,5,71.33,123.3,India Post,Express,In Transit,192.0,Supplier C,11
+ORD01362,2025-11-22,2025-11-25,2025-11-25,Desk,Furniture,Hyderabad,East,15,117.27,247.9,Delhivery,Express,Delivered,9.0,Supplier D,9
+ORD01363,2025-03-23,2025-03-29,2025-03-29,Air Purifier,Home Appliances,Hyderabad,West,14,122.18,219.81,India Post,Standard,Delivered,122.0,Supplier C,2
+ORD01364,2025-11-23,2025-11-27,2025-12-04,Backpack,Apparel,Mumbai,East,13,46.83,324.49,BlueDart,Express,Delivered,220.0,Supplier E,5
+ORD01365,2025-02-12,2025-02-14,2025-02-14,Mixer Grinder,Home Appliances,Mumbai,North,4,62.55,147.93,DTDC,Express,Delivered,155.0,Supplier B,13
+ORD01366,2025-07-09,2025-07-12,2025-07-12,Jacket,Apparel,Mumbai,Central,11,46.7,342.88,DTDC,Express,Delivered,75.0,Supplier A,10
+ORD01367,2025-06-21,2025-06-27,2025-06-27,Backpack,Apparel,Bengaluru,Central,5,47.19,83.46,Ecom Express,Standard,Delivered,159.0,Supplier E,13
+ORD01368,2025-04-26,2025-04-28,2025-04-28,Running Shoes,Apparel,Bengaluru,North,13,50.38,183.09,DTDC,Express,Delivered,67.0,Supplier D,10
+ORD01369,2025-01-09,2025-01-13,2025-01-13,Air Purifier,Home Appliances,Delhi,West,11,85.18,141.6,Delhivery,Standard,Delivered,68.0,Supplier C,14
+ORD01370,2025-10-09,2025-10-17,2025-10-17,Backpack,Apparel,Bengaluru,South,5,25.2,63.0,Ecom Express,Standard,Delivered,217.0,Supplier C,13
+ORD01371,2025-05-03,2025-05-07,2025-05-08,Mobile Phone,Electronics,Mumbai,South,3,219.05,165.33,Ecom Express,Standard,Delivered,202.0,Supplier E,6
+ORD01372,2025-08-30,2025-09-07,,Desk,Furniture,Bengaluru,West,3,137.81,183.53,BlueDart,Standard,Cancelled,27.0,Supplier C,3
+ORD01373,2025-05-30,2025-06-03,2025-06-02,Backpack,Apparel,Mumbai,North,15,74.82,152.92,Delhivery,Express,Delivered,113.0,Supplier C,13
+ORD01374,2025-05-17,2025-05-24,2025-05-26,Coffee Maker,Home Appliances,Mumbai,South,4,93.52,125.05,Delhivery,Standard,Delivered,131.0,Supplier E,12
+ORD01375,2025-11-20,2025-11-28,2025-11-28,Storage Rack,Furniture,Delhi,West,6,52.78,131.28,BlueDart,Standard,Delivered,86.0,,12
+ORD01376,2025-02-04,2025-02-07,2025-02-07,Storage Rack,Furniture,Pune,West,14,98.13,201.13,DTDC,Express,Delivered,111.0,Supplier A,9
+ORD01377,2025-09-26,2025-09-30,2025-09-30,Backpack,Apparel,Mumbai,North,2,52.5,171.8,DTDC,Express,Delivered,229.0,Supplier A,6
+ORD01378,2025-09-30,2025-10-03,2025-10-04,Jacket,Apparel,Mumbai,North,12,105.22,110.87,DTDC,Express,Delivered,194.0,Supplier B,5
+ORD01379,2025-05-19,2025-05-23,2025-05-23,Running Shoes,Apparel,mumbai ,North,7,44.13,154.21,BlueDart,Standard,Delivered,120.0,Supplier E,14
+ORD01380,2025-04-06,2025-04-12,2025-04-11,Headphones,Electronics,Hyderabad,South,15,58.77,242.44,BlueDart,Standard,Delivered,109.0,Supplier D,5
+ORD01381,2025-01-02,2025-01-09,2025-01-10,Running Shoes,Apparel,Hyderabad,West,4,28.36,135.48,Ecom Express,Standard,Delivered,18.0,Supplier C,7
+ORD01382,2025-12-08,2025-12-12,2025-12-12,Storage Rack,Furniture,Hyderabad,Central,10,97.68,252.56,BlueDart,Standard,Delivered,79.0,Supplier D,11
+ORD01383,2025-12-12,2025-12-15,2025-12-13,Desk,Furniture,Hyderabad,West,8,143.69,102.37,DTDC,Express,Delivered,119.0,Supplier D,12
+ORD01384,2025-03-29,2025-04-05,2025-04-04,Running Shoes,Apparel,Bengaluru,South,4,87.83,126.94,DTDC,Standard,Delivered,109.0,Supplier C,9
+ORD01385,2025-01-12,2025-01-16,,Headphones,Electronics,Hyderabad,South,8,39.26,199.31,India Post,Express,In Transit,138.0,Supplier B,11
+ORD01386,2025-02-14,2025-02-17,2025-02-17,Storage Rack,Furniture,Bengaluru,Central,11,82.26,286.25,BlueDart,Express,Delivered,148.0,Supplier A,5
+ORD01387,2025-01-25,2025-01-27,,Laptop,Electronics,Mumbai,Central,5,576.57,94.64,DTDC,Express,In Transit,106.0,Supplier D,5
+ORD01388,2025-10-31,2025-11-06,2025-11-06,Backpack,Apparel,Pune,East,5,62.2,80.38,BlueDart,Standard,Delivered,201.0,Supplier B,3
+ORD01389,2025-11-22,2025-11-23,,Mixer Grinder,Home Appliances,Mumbai,Central,7,73.49,260.25,Delhivery,Same Day,Cancelled,67.0,Supplier E,12
+ORD01390,2025-02-25,2025-03-04,2025-03-04,Mixer Grinder,Home Appliances,Delhi,East,5,90.98,90.02,Delhivery,Standard,Delivered,146.0,Supplier D,8
+ORD01391,2025-09-30,2025-10-06,2025-10-06,Office Chair,Furniture,Pune,North,11,139.6,170.6,Ecom Express,Standard,Delivered,214.0,Supplier A,12
+ORD01392,2025-03-07,2025-03-11,2025-03-18,Coffee Maker,Home Appliances,Bengaluru,East,6,72.0,128.87,Delhivery,Express,Delivered,120.0,Supplier A,4
+ORD01393,2025-05-15,2025-05-19,2025-05-19,Air Purifier,Home Appliances,Hyderabad,South,12,256.28,262.96,Delhivery,Express,Delivered,219.0,Supplier C,3
+ORD01394,2025-08-07,2025-08-14,2025-08-14,Headphones,Electronics,Pune,East,2,45.65,218.35,BlueDart,Standard,Delivered,166.0,Supplier C,13
+ORD01395,2025-09-20,2025-09-26,2025-09-26,Mobile Phone,Electronics,Bengaluru,South,3,340.44,83.63,Delhivery,Standard,Delivered,179.0,Supplier B,5
+ORD01396,2025-11-16,2025-11-19,2025-11-19,Running Shoes,Apparel,Hyderabad,East,12,57.83,267.27,DTDC,Express,Delivered,46.0,Supplier B,13
+ORD01397,2025-01-17,2025-01-20,2025-01-20,Desk,Furniture,Bengaluru,East,15,223.13,246.39,DTDC,Express,Delivered,56.0,Supplier B,11
+ORD01398,2025-03-13,2025-03-14,2025-03-14,Jacket,Apparel,Pune,West,4,74.7,342.64,Ecom Express,Same Day,Delivered,39.0,Supplier A,8
+ORD01399,2025-04-13,2025-04-18,,Running Shoes,Apparel,Hyderabad,West,1,78.94,176.0,BlueDart,Standard,In Transit,79.0,Supplier D,13
+ORD01400,2025-04-24,2025-04-30,2025-04-30,Air Purifier,Home Appliances,Bengaluru,North,7,262.58,85.39,Ecom Express,Standard,Delivered,40.0,Supplier B,5
+ORD01401,2025-12-31,2026-01-03,,Headphones,Electronics,Delhi,North,3,84.41,261.02,Ecom Express,Express,In Transit,148.0,Supplier B,4
+ORD01402,2025-10-11,2025-10-15,2025-10-15,Air Purifier,Home Appliances,Hyderabad,West,6,234.54,72.49,Ecom Express,Standard,Delivered,109.0,Supplier D,12
+ORD01403,2025-04-27,2025-05-01,2025-05-01,Backpack,Apparel,Mumbai,North,7,59.4,107.08,India Post,Express,Delivered,126.0,Supplier D,8
+ORD01404,2025-12-21,2025-12-28,2025-12-31,Storage Rack,Furniture,Bengaluru,South,14,102.15,172.07,DTDC,Standard,Delivered,,Supplier D,9
+ORD01405,2025-07-02,2025-07-06,2025-07-05,Running Shoes,Apparel,Bengaluru,West,13,44.25,236.54,DTDC,Standard,Delivered,221.0,Supplier E,11
+ORD01406,2025-07-02,2025-07-07,2025-07-07,Mobile Phone,Electronics,Hyderabad,West,5,287.94,221.89,Ecom Express,Standard,Delivered,245.0,Supplier E,4
+ORD01407,2025-06-08,2025-06-14,2025-06-17,Mixer Grinder,Home Appliances,Delhi,West,2,104.11,170.59,DTDC,Standard,Delivered,42.0,Supplier D,4
+ORD01408,2025-02-22,2025-02-27,2025-02-27,Mixer Grinder,Home Appliances,Pune,North,14,73.22,148.21,DTDC,Standard,Delivered,85.0,Supplier B,7
+ORD01409,2025-12-08,2025-12-09,2025-12-09,Air Purifier,Home Appliances,Delhi,South,4,224.88,129.94,DTDC,Same Day,Delivered,104.0,Supplier B,2
+ORD01410,2025-01-06,2025-01-14,2025-01-14,Mixer Grinder,Home Appliances,Hyderabad,North,12,88.58,205.74,DTDC,Standard,Delivered,91.0,Supplier A,14
+ORD01411,2025-03-05,2025-03-09,2025-03-12,Laptop,Electronics,Hyderabad,East,10,655.5,54.18,Ecom Express,Express,Delivered,206.0,Supplier B,7
+ORD01412,2025-03-25,2025-03-29,2025-04-01,Mixer Grinder,Home Appliances,Mumbai,West,8,127.13,245.61,BlueDart,Standard,Delivered,231.0,Supplier A,9
+ORD01413,2025-04-12,2025-04-19,2025-04-20,Coffee Maker,Home Appliances,Delhi,West,8,82.66,159.32,Ecom Express,Standard,Delivered,109.0,Supplier A,4
+ORD01414,2025-02-18,2025-02-19,2025-02-19,Coffee Maker,Home Appliances,Delhi,West,5,113.08,258.14,Delhivery,Same Day,Delivered,9.0,Supplier E,4
+ORD01415,2025-01-07,2025-01-09,2025-01-09,Desk,Furniture,Bengaluru,South,9,231.94,319.38,DTDC,Express,Delivered,223.0,Supplier D,5
+ORD01416,2025-09-05,2025-09-12,,Laptop,Electronics,Pune,South,8,669.39,167.64,BlueDart,Standard,In Transit,75.0,Supplier E,14
+ORD01417,2025-12-20,2025-12-28,2025-12-29,Storage Rack,Furniture,Hyderabad,North,7,112.17,62.93,Ecom Express,Standard,Delivered,179.0,Supplier E,10
+ORD01418,2025-02-14,2025-02-22,,Backpack,Apparel,Delhi,East,3,46.74,153.87,DTDC,Standard,In Transit,96.0,Supplier C,2
+ORD01419,2025-04-19,2025-04-26,2025-04-24,Headphones,Electronics,Pune,East,13,63.79,171.89,Ecom Express,Standard,Delivered,30.0,Supplier A,10
+ORD01420,2025-07-04,2025-07-05,2025-07-05,Mobile Phone,Electronics,Hyderabad,West,7,300.93,129.04,Delhivery,Same Day,Delivered,114.0,Supplier B,4
+ORD01421,2025-12-05,2025-12-09,2025-12-08,Jacket,Apparel,Bengaluru,Central,14,61.96,251.61,Delhivery,Standard,Delivered,101.0,Supplier C,7
+ORD01422,2025-09-11,2025-09-16,2025-09-16,Headphones,Electronics,Delhi,South,5,29.21,58.16,Ecom Express,Standard,Delivered,110.0,Supplier E,3
+ORD01423,2025-10-07,2025-10-11,2025-10-14,Laptop,Electronics,Delhi,East,4,706.31,195.31,Ecom Express,Standard,Delivered,46.0,Supplier B,3
+ORD01424,2025-08-01,2025-08-07,2025-08-07,Backpack,Apparel,Mumbai,South,3,44.26,181.94,DTDC,Standard,Delivered,50.0,Supplier C,3
+ORD01425,2025-06-02,2025-06-10,2025-06-10,Backpack,Apparel,Pune,South,1,67.92,170.47,India Post,Standard,Delivered,106.0,Supplier C,4
+ORD01426,2025-03-14,2025-03-17,2025-03-21,Air Purifier,Home Appliances,Mumbai,Central,3,148.94,311.47,BlueDart,Express,Delivered,122.0,Supplier C,14
+ORD01427,2025-11-12,2025-11-16,2025-11-16,Jacket,Apparel,Delhi,East,13,114.17,101.25,Ecom Express,Express,Delivered,239.0,Supplier B,5
+ORD01428,2025-10-21,2025-10-29,2025-10-29,Air Purifier,Home Appliances,Bengaluru,North,3,144.89,171.9,Ecom Express,Standard,Delivered,112.0,Supplier C,13
+ORD01429,2025-01-10,2025-01-14,2025-01-21,Desk,Furniture,Mumbai,East,9,105.74,215.53,Ecom Express,Express,Delivered,181.0,Supplier C,6
+ORD01430,2025-09-19,2025-09-21,2025-09-21,Mobile Phone,Electronics,Hyderabad,North,15,379.95,123.46,Delhivery,Express,Delivered,159.0,Supplier D,6
+ORD01431,2025-01-31,2025-02-05,2025-02-05,Mobile Phone,Electronics,Pune,West,14,478.07,229.36,Delhivery,Standard,Delivered,36.0,Supplier C,3
+ORD01432,2025-09-27,2025-09-28,2025-09-28,Air Purifier,Home Appliances,Delhi,North,7,133.12,124.58,Delhivery,Same Day,Delivered,193.0,Supplier B,11
+ORD01433,2025-10-29,2025-10-31,,Backpack,Apparel,Hyderabad,North,5,67.52,224.16,Delhivery,Express,Cancelled,17.0,Supplier D,11
+ORD01434,2025-02-17,2025-02-21,2025-02-25,Coffee Maker,Home Appliances,Pune,Central,4,91.84,321.95,Ecom Express,Express,Delivered,148.0,Supplier B,7
+ORD01435,2025-06-08,2025-06-11,2025-06-10,Jacket,Apparel,Pune,South,10,132.29,336.37,Delhivery,Express,Delivered,196.0,Supplier A,12
+ORD01436,2025-02-15,2025-02-20,2025-02-18,Laptop,Electronics,Bengaluru,East,15,833.62,92.52,BlueDart,Standard,Delivered,54.0,Supplier C,12
+ORD01437,2025-07-27,2025-07-31,2025-07-31,Headphones,Electronics,Delhi,South,12,28.28,105.19,Delhivery,Express,Delivered,232.0,Supplier B,9
+ORD01438,2025-12-05,2025-12-06,2025-12-06,Storage Rack,Furniture,Mumbai,West,7,74.31,332.09,DTDC,Same Day,Delivered,170.0,Supplier B,4
+ORD01439,2025-01-30,2025-02-04,2025-02-06,Jacket,Apparel,Hyderabad,North,9,59.92,219.08,BlueDart,Standard,Delivered,193.0,Supplier D,6
+ORD01440,2025-05-26,2025-05-28,2025-05-26,Jacket,Apparel,Hyderabad,South,8,73.87,164.13,Ecom Express,Express,Delivered,196.0,Supplier A,2
+ORD01441,2025-12-22,2025-12-26,2025-12-29,Air Purifier,Home Appliances,Hyderabad,East,15,154.68,181.79,Delhivery,Express,Delivered,106.0,Supplier B,11
+ORD01442,2025-04-20,2025-04-23,2025-04-28,Office Chair,Furniture,Mumbai,East,4,166.48,295.93,Delhivery,Express,Delivered,240.0,Supplier C,5
+ORD01443,2025-02-18,2025-02-26,,Headphones,Electronics,hyderabad ,West,9,63.94,203.19,India Post,Standard,Cancelled,232.0,Supplier D,8
+ORD01444,2025-06-28,2025-07-01,2025-06-30,Headphones,Electronics,Pune,West,3,29.75,272.01,Delhivery,Express,Delivered,202.0,Supplier A,12
+ORD01445,2025-07-05,2025-07-09,2025-07-10,Storage Rack,Furniture,Mumbai,West,2,63.7,188.65,India Post,Standard,Delivered,52.0,Supplier A,7
+ORD01446,2025-08-30,2025-08-31,2025-08-29,Running Shoes,Apparel,Bengaluru,Central,1,100.47,420.58,India Post,Same Day,Delivered,35.0,Supplier D,7
+ORD01447,2025-04-25,2025-05-02,2025-05-02,Jacket,Apparel,Pune,North,10,62.56,251.97,Delhivery,Standard,Delivered,5.0,Supplier C,5
+ORD01448,2025-12-15,2025-12-19,2025-12-20,Mixer Grinder,Home Appliances,Hyderabad,East,2,61.04,125.01,BlueDart,Standard,Delivered,147.0,Supplier C,3
+ORD01449,2025-07-10,2025-07-16,2025-07-16,Jacket,Apparel,Bengaluru,South,5,56.2,67.76,Ecom Express,Standard,Delivered,110.0,Supplier B,5
+ORD01450,2025-04-15,2025-04-17,2025-04-21,Headphones,Electronics,Bengaluru,North,5,91.68,293.46,DTDC,Express,Delivered,210.0,Supplier E,8
+ORD01451,2025-12-17,2025-12-20,2025-12-20,Mixer Grinder,Home Appliances,Bengaluru,South,12,42.12,339.4,BlueDart,Express,Delivered,149.0,Supplier C,9
+ORD01452,2025-12-04,2025-12-10,2025-12-11,Laptop,Electronics,Pune,North,15,652.42,49.48,Ecom Express,Standard,Delivered,,Supplier B,10
+ORD01453,2025-07-02,2025-07-10,2025-07-11,Office Chair,Furniture,Pune,West,5,110.48,57.77,India Post,Standard,Delivered,233.0,Supplier D,5
+ORD01454,2025-01-10,2025-01-17,,Jacket,Apparel,Hyderabad,North,3,90.14,229.11,BlueDart,Standard,In Transit,32.0,Supplier A,14
+ORD01455,2025-08-06,2025-08-10,2025-08-11,Jacket,Apparel,Delhi,Central,12,113.87,264.95,Delhivery,Express,Delivered,142.0,Supplier A,5
+ORD01456,2025-07-22,2025-07-25,,Running Shoes,Apparel,Bengaluru,Central,7,74.73,239.71,BlueDart,Express,In Transit,103.0,Supplier A,9
+ORD01457,2025-02-24,2025-03-02,2025-03-06,Running Shoes,Apparel,Delhi,South,2,73.64,47.95,DTDC,Standard,Delivered,107.0,Supplier B,11
+ORD01458,2025-08-20,2025-08-24,2025-08-25,Jacket,Apparel,Hyderabad,East,5,83.45,301.07,India Post,Express,Delivered,17.0,Supplier D,7
+ORD01459,2025-11-03,2025-11-05,2025-11-03,Office Chair,Furniture,Bengaluru,North,10,161.09,65.16,Delhivery,Express,Delivered,105.0,Supplier D,4
+ORD01460,2025-02-08,2025-02-14,2025-02-15,Air Purifier,Home Appliances,Mumbai,North,2,94.38,161.61,BlueDart,Standard,Delivered,199.0,Supplier D,12
+ORD01461,2025-09-22,2025-09-26,2025-09-26,Laptop,Electronics,Mumbai,South,4,604.05,315.58,Ecom Express,Express,Delivered,147.0,Supplier A,6
+ORD01462,2025-02-21,2025-02-26,2025-02-28,Desk,Furniture,Pune,South,14,161.15,38.46,BlueDart,Standard,Delivered,32.0,Supplier A,4
+ORD01463,2025-10-01,2025-10-08,2025-10-09,Air Purifier,Home Appliances,Bengaluru,South,14,254.43,116.38,Delhivery,Standard,Delivered,128.0,Supplier D,13
+ORD01464,2025-06-02,2025-06-06,2025-06-06,Running Shoes,Apparel,Hyderabad,South,12,42.21,166.41,India Post,Standard,Delivered,3.0,Supplier D,2
+ORD01465,2025-01-03,2025-01-05,2025-01-05,Jacket,Apparel,Mumbai,North,14,129.12,274.9,BlueDart,Express,Delivered,30.0,Supplier C,13
+ORD01466,2025-12-19,2025-12-27,2025-12-26,Backpack,Apparel,Hyderabad,Central,13,48.57,128.27,DTDC,Standard,Delivered,209.0,Supplier D,2
+ORD01467,2025-03-02,2025-03-06,2025-03-13,Jacket,Apparel,Pune,Central,9,56.81,298.22,BlueDart,Express,Delivered,24.0,Supplier E,3
+ORD01468,2025-08-06,2025-08-13,2025-08-17,Backpack,Apparel,Delhi,Central,2,55.08,107.57,Delhivery,Standard,Delivered,74.0,Supplier A,5
+ORD01469,2025-03-08,2025-03-12,2025-03-12,Jacket,Apparel,Mumbai,North,14,108.48,324.9,Delhivery,Express,Delivered,179.0,Supplier A,10
+ORD01470,2025-12-07,2025-12-10,2025-12-09,Mixer Grinder,Home Appliances,Pune,West,11,151.46,341.1,Ecom Express,Express,Delivered,95.0,Supplier B,11
+ORD01471,2025-09-27,2025-10-04,2025-10-04,Office Chair,Furniture,pune ,Central,10,71.65,53.0,Delhivery,Standard,Delivered,186.0,Supplier B,14
+ORD01472,2025-10-21,2025-10-27,2025-10-27,Coffee Maker,Home Appliances,Hyderabad,North,6,106.13,232.07,India Post,Standard,Delivered,131.0,Supplier B,4
+ORD01473,2025-06-07,2025-06-11,2025-06-13,Desk,Furniture,Mumbai,Central,9,259.04,188.49,,Express,Delivered,60.0,Supplier A,11
+ORD01474,2025-06-20,2025-06-24,2025-06-24,Coffee Maker,Home Appliances,Hyderabad,East,13,42.58,81.93,BlueDart,Express,Delivered,156.0,Supplier D,8
+ORD01475,2025-08-20,2025-08-23,2025-08-23,Jacket,Apparel,Pune,East,6,97.08,201.79,India Post,Express,Delivered,176.0,Supplier D,12
+ORD01476,2025-10-14,2025-10-18,2025-10-17,Desk,Furniture,Pune,North,8,179.02,288.37,DTDC,Express,Delivered,50.0,Supplier B,6
+ORD01477,2025-11-06,2025-11-08,2025-11-10,Office Chair,Furniture,Bengaluru,North,13,84.8,255.84,Delhivery,Express,Delivered,131.0,Supplier C,12
+ORD01478,2025-01-07,2025-01-14,2025-01-15,Desk,Furniture,Hyderabad,South,5,238.58,150.34,BlueDart,Standard,Delivered,49.0,Supplier B,6
+ORD01479,2025-08-31,2025-09-05,2025-09-05,Air Purifier,Home Appliances,Hyderabad,East,9,127.8,57.52,Ecom Express,Standard,Delivered,248.0,Supplier E,13
+ORD01480,2025-02-09,2025-02-13,2025-02-16,Mobile Phone,Electronics,Delhi,East,1,440.59,91.8,DTDC,Standard,Delivered,7.0,,10
+ORD01481,2025-04-16,2025-04-19,2025-04-22,Backpack,Apparel,Delhi,North,5,29.12,240.77,DTDC,Express,Delivered,29.0,Supplier C,4
+ORD01482,2025-10-30,2025-11-03,2025-11-03,Laptop,Electronics,Delhi,East,10,663.32,85.29,Ecom Express,Standard,Delivered,239.0,Supplier B,8
+ORD01483,2025-04-02,2025-04-06,2025-04-09,Desk,Furniture,Delhi,Central,3,190.05,151.49,DTDC,Standard,Delivered,6.0,Supplier D,12
+ORD01484,2025-10-18,2025-10-21,,Office Chair,Furniture,Hyderabad,South,8,82.3,289.59,Delhivery,Express,In Transit,220.0,Supplier C,10
+ORD01485,2025-06-18,2025-06-25,2025-07-02,Mobile Phone,Electronics,Delhi,South,3,308.11,94.43,Ecom Express,Standard,Delivered,199.0,Supplier E,12
+ORD01486,2025-03-26,2025-04-03,2025-04-01,Coffee Maker,Home Appliances,Delhi,Central,7,83.34,73.09,Ecom Express,Standard,Delivered,204.0,Supplier D,13
+ORD01487,2025-05-02,2025-05-03,2025-05-03,Headphones,Electronics,Delhi,North,4,62.34,155.68,Ecom Express,Same Day,Delivered,163.0,Supplier E,12
+ORD01488,2025-07-13,2025-07-17,,Headphones,Electronics,Delhi,East,3,41.29,64.58,DTDC,Express,Cancelled,92.0,Supplier D,10
+ORD01489,2025-10-07,2025-10-12,2025-10-11,Mixer Grinder,Home Appliances,Delhi,East,7,103.7,51.94,Delhivery,Standard,Delivered,77.0,Supplier E,2
+ORD01490,2025-08-10,2025-08-14,2025-08-15,Laptop,Electronics,Bengaluru,East,5,651.78,174.69,Delhivery,Standard,Delivered,96.0,Supplier B,2
+ORD01491,2025-12-07,2025-12-08,2025-12-08,Backpack,Apparel,Hyderabad,South,15,27.14,323.45,BlueDart,Same Day,Delivered,134.0,Supplier B,12
+ORD01492,2025-11-13,2025-11-17,2025-11-16,Jacket,Apparel,Delhi,East,6,88.16,80.12,Ecom Express,Express,Delivered,240.0,Supplier C,13
+ORD01493,2025-10-02,2025-10-08,2025-10-11,Air Purifier,Home Appliances,Delhi,South,9,173.82,61.74,DTDC,Standard,Delivered,39.0,Supplier C,2
+ORD01494,2025-08-09,2025-08-13,2025-08-15,Mobile Phone,Electronics,Mumbai,East,13,510.52,50.33,DTDC,Express,Delivered,30.0,Supplier D,2
+ORD01495,2025-04-16,2025-04-19,2025-04-24,Air Purifier,Home Appliances,Mumbai,Central,12,110.92,314.06,BlueDart,Express,Delivered,217.0,Supplier D,3
+ORD01496,2025-05-31,2025-06-01,2025-06-01,Backpack,Apparel,Pune,Central,3,19.18,452.67,DTDC,Same Day,Delivered,228.0,Supplier A,5
+ORD01497,2025-02-13,2025-02-18,2025-02-16,Backpack,Apparel,Hyderabad,North,7,48.14,122.36,DTDC,Standard,Delivered,24.0,Supplier B,5
+ORD01498,2025-05-17,2025-05-23,,Storage Rack,Furniture,Bengaluru,South,9,48.44,65.19,Delhivery,Standard,In Transit,202.0,Supplier A,13
+ORD01499,2025-12-05,2025-12-12,2025-12-12,Backpack,Apparel,Mumbai,North,3,45.74,85.89,DTDC,Standard,Delivered,34.0,Supplier B,13
+ORD01500,2025-06-05,2025-06-09,2025-06-12,Laptop,Electronics,Mumbai,Central,3,684.56,50.45,BlueDart,Standard,Delivered,47.0,Supplier A,2
+ORD01501,2025-02-11,2025-02-17,2025-02-20,Mobile Phone,Electronics,Bengaluru,West,2,343.85,199.08,BlueDart,Standard,Delivered,29.0,Supplier A,10
+ORD01502,2025-08-26,2025-08-27,2025-08-26,Mobile Phone,Electronics,Bengaluru,West,6,245.61,278.94,DTDC,Same Day,Delivered,211.0,Supplier B,12
+ORD01503,2025-12-18,2025-12-19,2025-12-19,Backpack,Apparel,Delhi,North,15,22.84,211.92,Delhivery,Same Day,Delivered,238.0,Supplier C,7
+ORD01504,2025-11-13,2025-11-20,,Laptop,Electronics,Mumbai,East,2,545.73,116.99,BlueDart,Standard,Cancelled,85.0,Supplier E,2
+ORD01505,2025-04-11,2025-04-16,2025-04-16,Headphones,Electronics,Pune,North,1,68.81,198.15,Delhivery,Standard,Delivered,82.0,Supplier E,5
+ORD01506,2025-06-15,2025-06-23,2025-06-23,Office Chair,Furniture,Pune,East,3,76.98,179.04,Ecom Express,Standard,Delivered,162.0,Supplier B,12
+ORD01507,2025-07-13,2025-07-17,2025-07-20,Backpack,Apparel,Pune,West,11,34.13,175.59,DTDC,Express,Delivered,112.0,Supplier C,2
+ORD01508,2025-04-01,2025-04-02,2025-04-02,Office Chair,Furniture,Bengaluru,East,11,176.45,318.12,Ecom Express,Same Day,Delivered,115.0,Supplier E,6
+ORD01509,2025-04-09,2025-04-10,2025-04-10,Laptop,Electronics,Delhi,North,7,975.69,339.54,India Post,Same Day,Delivered,92.0,Supplier E,7
+ORD01510,2025-03-28,2025-04-01,2025-04-02,Laptop,Electronics,Bengaluru,East,13,850.95,94.07,Ecom Express,Standard,Delivered,152.0,Supplier A,12
+ORD01511,2025-12-30,2026-01-03,2026-01-02,Headphones,Electronics,Hyderabad,Central,8,32.86,138.49,BlueDart,Standard,Delivered,126.0,Supplier C,8
+ORD01512,2025-09-30,2025-10-06,2025-10-07,Office Chair,Furniture,Delhi,West,3,68.92,225.36,,Standard,Delivered,187.0,Supplier B,6
+ORD01513,2025-11-03,2025-11-09,2025-11-09,Jacket,Apparel,Hyderabad,North,3,83.0,135.05,Delhivery,Standard,Delivered,141.0,Supplier A,3
+ORD01514,2025-10-26,2025-11-01,2025-11-01,Running Shoes,Apparel,Hyderabad,Central,8,102.45,145.24,India Post,Standard,Delivered,56.0,Supplier C,6
+ORD01515,2025-12-17,2025-12-21,2025-12-24,Mobile Phone,Electronics,Mumbai,East,11,263.32,43.37,BlueDart,Standard,Delivered,41.0,Supplier C,3
+ORD01516,2025-02-08,2025-02-09,2025-02-09,Office Chair,Furniture,Pune,Central,10,118.67,201.83,DTDC,Same Day,Delivered,229.0,Supplier E,10
+ORD01517,2025-11-18,2025-11-22,2025-11-26,Coffee Maker,Home Appliances,Pune,Central,4,96.92,136.99,BlueDart,Standard,Delivered,18.0,Supplier A,12
+ORD01518,2025-01-25,2025-01-29,,Storage Rack,Furniture,Bengaluru,North,7,48.19,198.61,Ecom Express,Standard,In Transit,164.0,Supplier A,11
+ORD01519,2025-06-23,2025-06-27,2025-06-27,Storage Rack,Furniture,Pune,Central,5,95.47,200.54,Delhivery,Express,Delivered,83.0,Supplier B,13
+ORD01520,2025-08-05,2025-08-06,2025-08-13,Running Shoes,Apparel,Bengaluru,North,14,93.97,314.97,DTDC,Same Day,Delivered,241.0,Supplier E,4
+ORD01521,2025-05-11,2025-05-17,2025-05-19,Air Purifier,Home Appliances,Mumbai,East,3,250.48,113.61,India Post,Standard,Delivered,39.0,Supplier B,12
+ORD01522,2025-02-23,2025-03-03,2025-03-03,Laptop,Electronics,Hyderabad,North,11,744.82,170.07,Delhivery,Standard,Delivered,94.0,Supplier D,13
+ORD01523,2025-03-12,2025-03-15,2025-03-18,Office Chair,Furniture,Mumbai,Central,3,96.23,179.94,Delhivery,Express,Delivered,127.0,Supplier C,8
+ORD01524,2025-10-29,2025-11-05,2025-11-05,Mixer Grinder,Home Appliances,Mumbai,Central,7,140.65,238.76,Delhivery,Standard,Delivered,112.0,Supplier C,5
+ORD01525,2025-04-27,2025-04-28,2025-04-28,Mixer Grinder,Home Appliances,Pune,South,11,145.88,361.77,Ecom Express,Same Day,Delivered,68.0,Supplier E,8
+ORD01526,2025-04-24,2025-04-25,2025-04-25,Desk,Furniture,Hyderabad,Central,8,178.41,112.06,India Post,Same Day,Delivered,89.0,Supplier D,7
+ORD01527,2025-12-04,2025-12-09,2025-12-13,Headphones,Electronics,Bengaluru,North,11,73.38,98.97,Delhivery,Standard,Delivered,74.0,Supplier D,13
+ORD01528,2025-02-22,2025-02-27,2025-03-03,Office Chair,Furniture,Delhi,North,11,86.67,232.42,BlueDart,Standard,Delivered,32.0,Supplier E,14
+ORD01529,2025-12-01,2025-12-06,2025-12-06,Desk,Furniture,Delhi,West,10,219.03,213.47,BlueDart,Standard,Delivered,139.0,Supplier C,12
+ORD01530,2025-12-03,2025-12-07,2025-12-07,Mixer Grinder,Home Appliances,Delhi,East,1,150.73,81.97,BlueDart,Standard,Delivered,52.0,Supplier C,2
+ORD01531,2025-08-07,2025-08-14,2025-08-14,Desk,Furniture,Bengaluru,East,15,124.49,232.56,BlueDart,Standard,Delivered,85.0,Supplier D,8
+ORD01532,2025-03-02,2025-03-04,2025-03-02,Backpack,Apparel,Hyderabad,South,2,44.6,88.7,DTDC,Express,Delivered,110.0,Supplier B,3
+ORD01533,2025-02-26,2025-03-01,2025-03-01,Jacket,Apparel,Bengaluru,Central,6,98.25,197.57,Ecom Express,Express,Delivered,209.0,Supplier E,12
+ORD01534,2025-04-14,2025-04-19,2025-04-19,Mixer Grinder,Home Appliances,Hyderabad,South,11,75.37,99.05,DTDC,Standard,Delivered,68.0,Supplier B,10
+ORD01535,2025-07-30,2025-08-06,2025-08-06,Air Purifier,Home Appliances,Bengaluru,North,11,229.07,195.9,BlueDart,Standard,Delivered,138.0,Supplier C,13
+ORD01536,2025-02-26,2025-03-01,2025-03-04,Desk,Furniture,Delhi,West,15,258.6,219.91,BlueDart,Express,Delivered,11.0,Supplier E,12
+ORD01537,2025-06-16,2025-06-22,2025-06-24,Office Chair,Furniture,Bengaluru,Central,6,156.87,254.15,India Post,Standard,Delivered,63.0,Supplier A,10
+ORD01538,2025-02-12,2025-02-13,2025-02-14,Storage Rack,Furniture,Bengaluru,South,4,121.31,66.07,Delhivery,Same Day,Delivered,118.0,Supplier A,6
+ORD01539,2025-07-17,2025-07-19,2025-07-19,Headphones,Electronics,Pune,West,5,24.97,333.62,Ecom Express,Express,Delivered,147.0,Supplier E,9
+ORD01540,2025-01-08,2025-01-15,2025-01-17,Coffee Maker,Home Appliances,Bengaluru,North,3,99.51,181.53,Delhivery,Standard,Delivered,75.0,Supplier A,14
+ORD01541,2025-09-16,2025-09-22,2025-09-22,Headphones,Electronics,Pune,West,4,23.93,150.41,Delhivery,Standard,Delivered,68.0,Supplier C,14
+ORD01542,2025-01-21,2025-01-28,2025-01-28,Office Chair,Furniture,Pune,Central,7,128.21,202.14,BlueDart,Standard,Delivered,61.0,Supplier A,13
+ORD01543,2025-03-13,2025-03-19,2025-03-17,Backpack,Apparel,Pune,North,13,33.96,229.29,BlueDart,Standard,Delivered,209.0,Supplier E,3
+ORD01544,2025-03-05,2025-03-09,2025-03-09,Coffee Maker,Home Appliances,Mumbai,West,13,72.99,114.37,DTDC,Standard,Delivered,236.0,Supplier C,7
+ORD01545,2025-10-31,2025-11-07,2025-11-07,Air Purifier,Home Appliances,Pune,East,8,188.83,180.17,Delhivery,Standard,Delivered,108.0,Supplier B,10
+ORD01546,2025-01-20,2025-01-23,2025-01-28,Headphones,Electronics,Pune,South,15,76.7,101.33,Ecom Express,Express,Delivered,64.0,Supplier C,2
+ORD01547,2025-06-06,2025-06-08,2025-06-08,Laptop,Electronics,Bengaluru,North,8,889.54,350.85,Ecom Express,Express,Delivered,61.0,Supplier E,5
+ORD01548,2025-08-04,2025-08-08,2025-08-08,Desk,Furniture,Bengaluru,Central,1,214.47,58.76,BlueDart,Standard,Delivered,55.0,Supplier C,3
+ORD01549,2025-07-08,2025-07-11,2025-07-11,Office Chair,Furniture,Mumbai,Central,4,80.67,172.37,India Post,Express,Delivered,61.0,Supplier A,5
+ORD01550,2025-09-06,2025-09-14,,Running Shoes,Apparel,Delhi,South,1,102.6,179.41,Delhivery,Standard,Cancelled,50.0,Supplier B,11
+ORD01551,2025-10-21,2025-10-28,2025-10-28,Jacket,Apparel,Pune,East,14,48.43,193.05,BlueDart,Standard,Delivered,96.0,Supplier D,2
+ORD01552,2025-05-24,2025-06-01,2025-06-02,Backpack,Apparel,Mumbai,North,6,19.47,241.24,Ecom Express,Standard,Delivered,165.0,Supplier C,14
+ORD01553,2025-10-30,2025-11-06,2025-11-06,Jacket,Apparel,Delhi,North,8,121.68,130.45,Ecom Express,Standard,Delivered,220.0,Supplier B,3
+ORD01554,2025-04-27,2025-05-05,2025-05-08,Coffee Maker,Home Appliances,Pune,North,11,110.25,117.69,Ecom Express,Standard,Delivered,127.0,Supplier C,7
+ORD01555,2025-12-26,2026-01-02,,Jacket,Apparel,Mumbai,Central,7,85.31,183.62,DTDC,Standard,Cancelled,148.0,Supplier A,12
+ORD01556,2025-07-04,2025-07-09,2025-07-13,Running Shoes,Apparel,Mumbai,Central,15,64.99,48.23,India Post,Standard,Delivered,204.0,Supplier B,7
+ORD01557,2025-09-26,2025-10-01,2025-10-03,Laptop,Electronics,Mumbai,West,2,806.58,255.33,Delhivery,Standard,Delivered,114.0,Supplier E,8
+ORD01558,2025-11-16,2025-11-20,2025-11-20,Storage Rack,Furniture,Mumbai,East,10,73.02,176.83,Delhivery,Standard,Delivered,209.0,Supplier D,11
+ORD01559,2025-10-17,2025-10-20,2025-10-20,Desk,Furniture,Mumbai,North,7,111.98,176.03,Delhivery,Express,Delivered,8.0,Supplier B,5
+ORD01560,2025-11-07,2025-11-14,2025-11-14,Mobile Phone,Electronics,Mumbai,West,13,226.19,254.83,India Post,Standard,Delivered,149.0,Supplier B,12
+ORD01561,2025-07-15,2025-07-17,,Desk,Furniture,Pune,East,6,106.13,77.14,BlueDart,Express,Cancelled,131.0,Supplier D,7
+ORD01562,2025-01-16,2025-01-23,2025-01-25,Mobile Phone,Electronics,Pune,Central,5,218.3,214.71,Delhivery,Standard,Delivered,103.0,Supplier E,5
+ORD01563,2025-06-29,2025-07-02,2025-07-03,Air Purifier,Home Appliances,Delhi,Central,14,247.25,191.78,Delhivery,Express,Delivered,97.0,Supplier A,6
+ORD01564,2025-03-08,2025-03-14,2025-03-14,Mobile Phone,Electronics,Delhi,East,15,437.53,114.86,Delhivery,Standard,Delivered,95.0,Supplier A,6
+ORD01565,2025-11-21,2025-11-28,2025-11-28,Running Shoes,Apparel,Pune,North,10,90.18,225.41,Ecom Express,Standard,Delivered,81.0,Supplier A,11
+ORD01566,2025-03-28,2025-03-30,2025-04-01,Jacket,Apparel,Pune,East,9,52.39,170.95,Delhivery,Express,Delivered,123.0,Supplier E,6
+ORD01567,2025-03-25,2025-03-29,2025-04-03,Laptop,Electronics,Mumbai,North,8,597.25,134.06,BlueDart,Express,Delivered,26.0,Supplier D,8
+ORD01568,2025-04-02,2025-04-05,2025-04-05,Desk,Furniture,Delhi,West,3,249.2,196.05,Ecom Express,Express,Delivered,143.0,Supplier B,9
+ORD01569,2025-08-23,2025-08-27,2025-08-29,Backpack,Apparel,Pune,South,10,32.68,343.03,India Post,Express,Delivered,40.0,Supplier B,2
+ORD01570,2025-07-28,2025-07-29,2025-07-30,Headphones,Electronics,Bengaluru,West,14,46.77,297.98,Ecom Express,Same Day,Delivered,55.0,Supplier A,7
+ORD01571,2025-12-13,2025-12-14,2025-12-14,Running Shoes,Apparel,Bengaluru,North,15,39.44,193.91,BlueDart,Same Day,Delivered,82.0,Supplier C,4
+ORD01572,2025-06-01,2025-06-05,2025-06-04,Headphones,Electronics,Bengaluru,West,14,47.88,151.46,DTDC,Standard,Delivered,162.0,Supplier D,9
+ORD01573,2025-04-14,2025-04-21,2025-04-21,Running Shoes,Apparel,Bengaluru,East,7,30.14,108.85,India Post,Standard,Delivered,27.0,Supplier E,2
+ORD01574,2025-01-18,2025-01-25,2025-01-30,Mixer Grinder,Home Appliances,Delhi,East,13,71.87,171.94,Delhivery,Standard,Delivered,155.0,Supplier C,6
+ORD01575,2025-01-03,2025-01-07,,Air Purifier,Home Appliances,Delhi,North,3,202.36,248.18,Ecom Express,Standard,In Transit,131.0,Supplier D,11
+ORD01576,2025-05-17,2025-05-22,2025-05-24,Mixer Grinder,Home Appliances,Pune,East,13,83.85,203.1,DTDC,Standard,Delivered,166.0,Supplier C,11
+ORD01577,2025-12-04,2025-12-08,2025-12-09,Laptop,Electronics,Delhi,South,6,865.54,287.52,DTDC,Express,Delivered,127.0,Supplier C,6
+ORD01578,2025-07-11,2025-07-15,2025-07-15,Headphones,Electronics,Pune,East,14,74.78,164.13,Ecom Express,Standard,Delivered,160.0,Supplier A,11
+ORD01579,2025-11-23,2025-12-01,2025-12-01,Laptop,Electronics,Hyderabad,North,2,772.33,169.23,Ecom Express,Standard,Delivered,193.0,Supplier E,11
+ORD01580,2025-02-07,2025-02-11,2025-02-11,Air Purifier,Home Appliances,Mumbai,South,14,208.23,265.02,Delhivery,Express,Delivered,72.0,Supplier E,9
+ORD01581,2025-02-04,2025-02-06,2025-02-06,Mobile Phone,Electronics,Pune,South,6,225.07,218.82,India Post,Express,Delivered,43.0,Supplier C,9
+ORD01582,2025-11-01,2025-11-05,2025-11-05,Coffee Maker,Home Appliances,Hyderabad,West,6,32.58,296.54,Ecom Express,Express,Delivered,196.0,Supplier A,11
+ORD01583,2025-02-08,2025-02-09,2025-02-11,Jacket,Apparel,Mumbai,West,5,100.75,82.73,DTDC,Same Day,Delivered,14.0,Supplier E,3
+ORD01584,2025-01-19,2025-01-21,2025-01-23,Laptop,Electronics,Delhi,East,8,700.04,309.65,Delhivery,Express,Delivered,185.0,Supplier A,13
+ORD01585,2025-05-28,2025-06-03,2025-06-03,Running Shoes,Apparel,Delhi,West,14,28.11,153.87,India Post,Standard,Delivered,244.0,Supplier C,2
+ORD01586,2025-12-04,2025-12-11,,Desk,Furniture,Delhi,Central,15,94.58,159.51,DTDC,Standard,Cancelled,244.0,Supplier E,6
+ORD01587,2025-09-09,2025-09-15,2025-09-15,Air Purifier,Home Appliances,Bengaluru,North,8,260.44,35.21,Delhivery,Standard,Delivered,52.0,Supplier C,3
+ORD01588,2025-02-06,2025-02-08,2025-02-10,Running Shoes,Apparel,Delhi,West,2,82.13,107.21,DTDC,Express,Delivered,58.0,Supplier A,14
+ORD01589,2025-11-02,2025-11-10,2025-11-10,Air Purifier,Home Appliances,Hyderabad,South,5,128.14,118.06,BlueDart,Standard,Delivered,31.0,Supplier A,6
+ORD01590,2025-11-04,2025-11-12,,Office Chair,Furniture,Pune,North,9,99.17,48.91,BlueDart,Standard,In Transit,202.0,Supplier E,11
+ORD01591,2025-10-20,2025-10-28,2025-10-29,Running Shoes,Apparel,Pune,South,11,71.45,214.25,India Post,Standard,Delivered,56.0,Supplier C,14
+ORD01592,2025-11-26,2025-11-27,2025-11-30,Desk,Furniture,Mumbai,East,13,197.54,359.22,Delhivery,Same Day,Delivered,67.0,Supplier A,4
+ORD01593,2025-03-29,2025-04-03,2025-04-06,Air Purifier,Home Appliances,Pune,North,9,136.38,142.75,BlueDart,Standard,Delivered,58.0,Supplier D,2
+ORD01594,2025-12-24,2025-12-29,2025-12-28,Mixer Grinder,Home Appliances,Mumbai,North,9,114.48,162.84,DTDC,Standard,Delivered,36.0,Supplier E,14
+ORD01595,2025-04-28,2025-04-30,2025-05-03,Running Shoes,Apparel,Pune,East,8,84.58,117.08,Ecom Express,Express,Delivered,99.0,Supplier D,2
+ORD01596,2025-10-20,2025-10-22,2025-10-29,Office Chair,Furniture,Hyderabad,South,5,171.41,139.77,DTDC,Express,Delivered,166.0,Supplier E,3
+ORD01597,2025-07-31,2025-08-06,2025-08-06,Air Purifier,Home Appliances,Pune,East,11,115.46,129.95,Delhivery,Standard,Delivered,191.0,Supplier C,3
+ORD01598,2025-10-12,2025-10-14,2025-10-16,Coffee Maker,Home Appliances,Mumbai,Central,6,83.06,270.42,India Post,Express,Delivered,144.0,Supplier E,12
+ORD01599,2025-08-18,2025-08-22,2025-08-22,Mobile Phone,Electronics,Delhi,East,15,391.17,220.61,BlueDart,Express,Delivered,232.0,Supplier A,7
+ORD01600,2025-08-23,2025-08-30,2025-08-28,Desk,Furniture,Hyderabad,North,9,215.03,181.13,BlueDart,Standard,Delivered,1.0,Supplier B,3
+ORD01601,2025-08-13,2025-08-14,2025-08-14,Mixer Grinder,Home Appliances,Mumbai,South,5,82.32,87.75,India Post,Same Day,Delivered,65.0,Supplier D,6
+ORD01602,2025-10-12,2025-10-15,2025-10-15,Office Chair,Furniture,Bengaluru,West,8,164.5,337.63,DTDC,Express,Delivered,220.0,Supplier B,11
+ORD01603,2025-09-27,2025-10-04,2025-10-02,Coffee Maker,Home Appliances,Mumbai,West,6,68.22,157.35,India Post,Standard,Delivered,43.0,Supplier B,10
+ORD01604,2025-02-19,2025-02-23,2025-02-23,Running Shoes,Apparel,Hyderabad,North,10,84.65,264.61,BlueDart,Express,Delivered,48.0,Supplier B,4
+ORD01605,2025-10-29,2025-11-02,,Storage Rack,Furniture,Bengaluru,Central,3,73.74,78.17,India Post,Standard,In Transit,75.0,Supplier A,4
+ORD01606,2025-07-15,2025-07-19,2025-07-21,Coffee Maker,Home Appliances,Hyderabad,South,10,75.8,225.46,BlueDart,Standard,Delivered,72.0,Supplier C,11
+ORD01607,2025-04-28,2025-05-06,2025-05-10,Backpack,Apparel,Delhi,South,15,52.25,155.33,Delhivery,Standard,Delivered,213.0,Supplier B,9
+ORD01608,2025-07-07,2025-07-13,2025-07-17,Backpack,Apparel,Hyderabad,South,7,68.39,221.0,Delhivery,Standard,Delivered,5.0,Supplier D,9
+ORD01609,2025-12-19,2025-12-23,2025-12-27,Mobile Phone,Electronics,Hyderabad,North,10,611.63,39.73,India Post,Standard,Delivered,177.0,Supplier B,11
+ORD01610,2025-11-10,2025-11-13,2025-11-15,Laptop,Electronics,Mumbai,Central,10,592.8,87.57,BlueDart,Express,Delivered,228.0,Supplier B,12
+ORD01611,2025-11-01,2025-11-05,2025-11-05,Air Purifier,Home Appliances,Bengaluru,Central,3,113.17,180.39,Ecom Express,Standard,Delivered,171.0,Supplier A,3
+ORD01612,2025-06-18,2025-06-20,2025-06-21,Jacket,Apparel,Mumbai,West,7,93.45,184.68,India Post,Express,Delivered,196.0,Supplier D,3
+ORD01613,2025-10-14,2025-10-19,2025-10-19,Headphones,Electronics,Mumbai,Central,5,34.59,230.61,BlueDart,Standard,Delivered,114.0,Supplier D,6
+ORD01614,2025-05-21,2025-05-25,2025-05-30,Headphones,Electronics,Mumbai,North,6,92.67,131.47,Ecom Express,Standard,Delivered,106.0,Supplier C,4
+ORD01615,2025-09-08,2025-09-16,2025-09-16,Laptop,Electronics,Bengaluru,Central,10,744.6,64.73,BlueDart,Standard,Delivered,136.0,Supplier C,5
+ORD01616,2025-08-22,2025-08-30,2025-08-30,Jacket,Apparel,Mumbai,West,5,64.07,64.27,Ecom Express,Standard,Delivered,39.0,Supplier C,14
+ORD01617,2025-04-02,2025-04-08,2025-04-09,Backpack,Apparel,Bengaluru,East,6,55.39,142.79,Ecom Express,Standard,Delivered,224.0,Supplier B,12
+ORD01618,2025-04-08,2025-04-12,2025-04-14,Storage Rack,Furniture,Hyderabad,South,3,71.84,224.08,BlueDart,Standard,Delivered,205.0,Supplier B,9
+ORD01619,2025-01-23,2025-01-27,2025-01-27,Jacket,Apparel,Pune,West,15,76.68,247.62,DTDC,Standard,Delivered,29.0,Supplier B,12
+ORD01620,2025-02-21,2025-02-27,,Storage Rack,Furniture,Hyderabad,Central,1,64.45,201.12,India Post,Standard,In Transit,224.0,Supplier C,7
+ORD01621,2025-06-08,2025-06-09,2025-06-09,Jacket,Apparel,Hyderabad,West,12,91.69,274.7,BlueDart,Same Day,Delivered,239.0,,9
+ORD01622,2025-06-24,2025-06-30,2025-07-02,Mixer Grinder,Home Appliances,Delhi,North,12,116.38,223.0,BlueDart,Standard,Delivered,219.0,Supplier D,7
+ORD01623,2025-03-02,2025-03-06,2025-03-06,Headphones,Electronics,Delhi,West,3,35.63,258.35,Delhivery,Standard,Delivered,149.0,Supplier E,14
+ORD01624,2025-06-02,2025-06-06,,Air Purifier,Home Appliances,Delhi,North,11,169.66,74.44,BlueDart,Express,Cancelled,55.0,Supplier C,13
+ORD01625,2025-08-09,2025-08-13,2025-08-13,Desk,Furniture,delhi ,South,11,199.18,159.46,Delhivery,Express,Delivered,122.0,Supplier C,5
+ORD01626,2025-03-26,2025-03-31,2025-04-05,Jacket,Apparel,Pune,East,10,123.77,60.54,DTDC,Standard,Delivered,120.0,Supplier A,9
+ORD01627,2025-05-04,2025-05-07,2025-05-05,Backpack,Apparel,Pune,West,15,62.53,228.92,India Post,Express,Delivered,203.0,Supplier B,6
+ORD01628,2025-05-15,2025-05-21,2025-05-21,Coffee Maker,Home Appliances,Pune,Central,8,116.29,148.15,BlueDart,Standard,Delivered,137.0,Supplier A,11
+ORD01629,2025-07-04,2025-07-07,,Desk,Furniture,Pune,East,4,251.0,350.99,BlueDart,Express,In Transit,27.0,Supplier A,13
+ORD01630,2025-05-14,2025-05-21,,Backpack,Apparel,Delhi,West,8,46.59,199.79,Delhivery,Standard,Cancelled,110.0,Supplier E,8
+ORD01631,2025-09-26,2025-09-27,2025-09-28,Jacket,Apparel,Bengaluru,East,13,94.97,84.62,DTDC,Same Day,Delivered,179.0,Supplier D,8
+ORD01632,2025-04-30,2025-05-04,2025-05-02,Laptop,Electronics,Pune,West,6,732.57,97.94,BlueDart,Express,Delivered,57.0,Supplier C,12
+ORD01633,2025-06-08,2025-06-15,2025-06-15,Backpack,Apparel,Bengaluru,Central,3,20.6,110.07,Ecom Express,Standard,Delivered,126.0,Supplier B,12
+ORD01634,2025-05-19,2025-05-23,2025-05-23,Mobile Phone,Electronics,Delhi,South,15,438.87,103.7,Delhivery,Standard,Delivered,13.0,Supplier B,3
+ORD01635,2025-03-08,2025-03-11,2025-03-11,Backpack,Apparel,Delhi,North,11,70.41,138.11,Ecom Express,Express,Delivered,213.0,Supplier B,13
+ORD01636,2025-09-08,2025-09-16,2025-09-16,Mixer Grinder,Home Appliances,Mumbai,Central,2,46.14,177.62,,Standard,Delivered,244.0,Supplier A,10
+ORD01637,2025-03-27,2025-04-04,2025-04-02,Mobile Phone,Electronics,Hyderabad,North,6,193.18,39.08,BlueDart,Standard,Delivered,64.0,Supplier D,13
+ORD01638,2025-04-19,2025-04-22,2025-04-22,Running Shoes,Apparel,Mumbai,North,9,78.67,180.71,Ecom Express,Express,Delivered,226.0,Supplier E,12
+ORD01639,2025-10-17,2025-10-21,2025-10-21,Laptop,Electronics,Mumbai,Central,14,796.0,350.44,BlueDart,Express,Delivered,128.0,Supplier C,9
+ORD01640,2025-12-13,2025-12-14,2025-12-13,Storage Rack,Furniture,Mumbai,East,12,114.15,353.5,Delhivery,Same Day,Delivered,103.0,Supplier B,7
+ORD01641,2025-09-02,2025-09-10,2025-09-12,Mixer Grinder,Home Appliances,Bengaluru,West,11,125.83,58.96,India Post,Standard,Delivered,104.0,Supplier B,2
+ORD01642,2025-12-01,2025-12-05,2025-12-08,Headphones,Electronics,Pune,West,1,86.75,222.51,Ecom Express,Express,Delivered,0.0,Supplier D,8
+ORD01643,2025-11-08,2025-11-16,2025-11-14,Coffee Maker,Home Appliances,Mumbai,North,6,96.95,191.2,DTDC,Standard,Delivered,15.0,Supplier B,7
+ORD01644,2025-06-25,2025-06-29,2025-06-29,Air Purifier,Home Appliances,Pune,East,13,126.78,278.64,India Post,Express,Delivered,194.0,Supplier A,3
+ORD01645,2025-10-09,2025-10-15,2025-10-16,Storage Rack,Furniture,Delhi,North,15,85.58,208.61,DTDC,Standard,Delivered,158.0,Supplier D,8
+ORD01646,2025-04-30,2025-05-08,2025-05-08,Running Shoes,Apparel,Pune,Central,15,49.76,251.82,DTDC,Standard,Delivered,243.0,Supplier B,14
+ORD01647,2025-06-18,2025-06-25,2025-06-23,Jacket,Apparel,Delhi,North,13,109.05,119.16,BlueDart,Standard,Delivered,7.0,Supplier A,7
+ORD01648,2025-07-15,2025-07-21,2025-07-21,Running Shoes,Apparel,Hyderabad,West,4,37.13,164.97,BlueDart,Standard,Delivered,132.0,Supplier E,9
+ORD01649,2025-12-17,2025-12-24,2025-12-24,Air Purifier,Home Appliances,Pune,East,8,214.9,132.83,Ecom Express,Standard,Delivered,106.0,Supplier B,5
+ORD01650,2025-11-06,2025-11-11,2025-11-14,Headphones,Electronics,Pune,West,9,36.32,229.28,DTDC,Standard,Delivered,99.0,Supplier D,13
+ORD01651,2025-06-28,2025-07-03,2025-07-03,Air Purifier,Home Appliances,Bengaluru,North,4,170.44,110.24,BlueDart,Standard,Delivered,205.0,Supplier C,7
+ORD01652,2025-08-27,2025-09-03,2025-09-03,Running Shoes,Apparel,Pune,East,2,94.93,239.94,Ecom Express,Standard,Delivered,145.0,Supplier A,9
+ORD01653,2025-03-15,2025-03-22,2025-03-25,Mixer Grinder,Home Appliances,Mumbai,Central,13,137.91,130.51,DTDC,Standard,Delivered,30.0,Supplier C,2
+ORD01654,2025-10-21,2025-10-26,2025-10-31,Office Chair,Furniture,Hyderabad,East,6,144.35,35.87,BlueDart,Standard,Delivered,94.0,Supplier B,14
+ORD01655,2025-07-21,2025-07-28,2025-07-27,Air Purifier,Home Appliances,Delhi,Central,2,168.38,80.11,Ecom Express,Standard,Delivered,50.0,Supplier C,11
+ORD01656,2025-07-14,2025-07-21,2025-07-21,Laptop,Electronics,Bengaluru,South,8,838.84,225.49,India Post,Standard,Delivered,59.0,Supplier B,11
+ORD01657,2025-10-07,2025-10-13,2025-10-14,Laptop,Electronics,Mumbai,North,7,922.96,120.4,India Post,Standard,Delivered,48.0,Supplier D,12
+ORD01658,2025-08-20,2025-08-25,2025-08-26,Mixer Grinder,Home Appliances,Bengaluru,West,4,148.79,41.89,India Post,Standard,Delivered,147.0,Supplier D,11
+ORD01659,2025-01-27,2025-02-01,2025-02-01,Jacket,Apparel,Bengaluru,South,5,85.13,180.85,India Post,Standard,Delivered,79.0,Supplier C,5
+ORD01660,2025-04-16,2025-04-24,2025-04-24,Running Shoes,Apparel,Pune,West,12,107.31,189.35,DTDC,Standard,Delivered,173.0,Supplier B,9
+ORD01661,2025-03-06,2025-03-11,2025-03-13,Storage Rack,Furniture,Delhi,South,11,69.19,50.72,Ecom Express,Standard,Delivered,26.0,Supplier A,5
+ORD01662,2025-09-26,2025-10-02,2025-10-03,Mobile Phone,Electronics,Mumbai,North,4,453.18,143.78,Ecom Express,Standard,Delivered,198.0,Supplier B,4
+ORD01663,2025-01-13,2025-01-15,,Office Chair,Furniture,Mumbai,East,12,80.91,199.11,Ecom Express,Express,Cancelled,116.0,Supplier B,2
+ORD01664,2025-03-15,2025-03-19,,Mixer Grinder,Home Appliances,Delhi,South,11,71.53,72.61,India Post,Express,Cancelled,30.0,Supplier A,10
+ORD01665,2025-08-07,2025-08-08,,Laptop,Electronics,Mumbai,West,15,671.53,340.21,Ecom Express,Same Day,Cancelled,89.0,Supplier D,5
+ORD01666,2025-09-11,2025-09-14,2025-09-14,Desk,Furniture,Bengaluru,East,10,115.45,163.72,DTDC,Express,Delivered,146.0,Supplier A,2
+ORD01667,2025-07-03,2025-07-11,2025-07-12,Coffee Maker,Home Appliances,Pune,East,6,120.7,77.21,India Post,Standard,Delivered,207.0,Supplier A,8
+ORD01668,2025-11-11,2025-11-12,2025-11-12,Mobile Phone,Electronics,Delhi,West,3,640.78,409.66,India Post,Same Day,Delivered,232.0,Supplier B,7
+ORD01669,2025-12-02,2025-12-09,2025-12-09,Running Shoes,Apparel,Pune,West,13,43.17,134.08,Delhivery,Standard,Delivered,173.0,Supplier D,5
+ORD01670,2025-02-18,2025-02-24,2025-02-25,Laptop,Electronics,Mumbai,East,3,625.27,83.33,India Post,Standard,Delivered,41.0,Supplier D,6
+ORD01671,2025-12-14,2025-12-21,2025-12-21,Laptop,Electronics,Hyderabad,East,9,652.0,238.47,Ecom Express,Standard,Delivered,153.0,Supplier B,13
+ORD01672,2025-08-13,2025-08-17,2025-08-17,Laptop,Electronics,Pune,North,11,952.89,90.36,Delhivery,Express,Delivered,172.0,Supplier E,11
+ORD01673,2025-08-21,2025-08-25,2025-08-28,Storage Rack,Furniture,Delhi,South,8,102.33,92.82,Ecom Express,Express,Delivered,3.0,Supplier B,12
+ORD01674,2025-02-04,2025-02-07,2025-02-11,Backpack,Apparel,Pune,Central,15,69.08,328.81,Ecom Express,Express,Delivered,192.0,Supplier D,4
+ORD01675,2025-08-15,2025-08-16,2025-08-19,Coffee Maker,Home Appliances,Delhi,West,10,38.92,401.44,BlueDart,Same Day,Delivered,84.0,Supplier B,3
+ORD01676,2025-09-22,2025-09-28,2025-09-28,Storage Rack,Furniture,Mumbai,East,15,47.34,209.52,DTDC,Standard,Delivered,136.0,Supplier B,12
+ORD01677,2025-07-31,2025-08-02,2025-08-03,Desk,Furniture,Delhi,East,15,90.38,120.44,BlueDart,Express,Delivered,177.0,Supplier B,6
+ORD01678,2025-01-31,2025-02-07,2025-02-12,Running Shoes,Apparel,Hyderabad,East,4,67.94,122.08,Delhivery,Standard,Delivered,240.0,Supplier E,9
+ORD01679,2025-07-10,2025-07-16,,Laptop,Electronics,Mumbai,South,9,918.4,131.62,India Post,Standard,Cancelled,20.0,Supplier B,12
+ORD01680,2025-12-08,2025-12-12,2025-12-12,Running Shoes,Apparel,Pune,South,13,86.65,255.05,DTDC,Standard,Delivered,173.0,Supplier E,7
+ORD01681,2025-09-22,2025-09-26,2025-10-01,Desk,Furniture,Delhi,Central,11,141.79,262.8,BlueDart,Express,Delivered,161.0,Supplier A,5
+ORD01682,2025-02-20,2025-02-23,2025-02-23,Headphones,Electronics,Mumbai,South,15,31.17,345.06,BlueDart,Express,Delivered,133.0,Supplier E,4
+ORD01683,2025-12-17,2025-12-18,2025-12-16,Desk,Furniture,Bengaluru,East,8,258.14,144.13,Delhivery,Same Day,Delivered,19.0,Supplier D,9
+ORD01684,2025-12-16,2025-12-20,2025-12-20,Coffee Maker,Home Appliances,Mumbai,North,15,62.22,67.02,India Post,Express,Delivered,247.0,Supplier C,2
+ORD01685,2025-03-03,2025-03-11,2025-03-11,Laptop,Electronics,Mumbai,East,8,602.65,203.46,Delhivery,Standard,Delivered,174.0,Supplier C,2
+ORD01686,2025-10-20,2025-10-22,2025-10-22,Coffee Maker,Home Appliances,Hyderabad,West,10,119.92,268.31,Ecom Express,Express,Delivered,234.0,Supplier B,9
+ORD01687,2025-05-29,2025-06-03,2025-06-03,Coffee Maker,Home Appliances,Mumbai,North,11,48.56,247.45,DTDC,Standard,Delivered,104.0,Supplier D,11
+ORD01688,2025-08-05,2025-08-12,2025-08-16,Headphones,Electronics,Pune,South,10,40.86,129.37,BlueDart,Standard,Delivered,11.0,Supplier C,12
+ORD01689,2025-06-12,2025-06-17,2025-06-17,Office Chair,Furniture,Hyderabad,North,4,137.95,92.54,BlueDart,Standard,Delivered,206.0,Supplier E,3
+ORD01690,2025-10-13,2025-10-19,2025-10-23,Jacket,Apparel,Bengaluru,North,9,130.85,83.32,Delhivery,Standard,Delivered,86.0,Supplier D,7
+ORD01691,2025-12-30,2026-01-05,2026-01-05,Running Shoes,Apparel,Mumbai,North,4,108.04,80.54,India Post,Standard,Delivered,241.0,Supplier D,10
+ORD01692,2025-10-18,2025-10-24,2025-10-28,Headphones,Electronics,Hyderabad,North,2,61.38,123.18,India Post,Standard,Delivered,188.0,Supplier E,8
+ORD01693,2025-12-06,2025-12-10,2025-12-10,Headphones,Electronics,Hyderabad,Central,14,80.52,185.4,BlueDart,Standard,Delivered,28.0,Supplier D,14
+ORD01694,2025-12-12,2025-12-20,2025-12-20,Mixer Grinder,Home Appliances,Hyderabad,North,10,44.48,255.7,Ecom Express,Standard,Delivered,148.0,Supplier E,5
+ORD01695,2025-02-02,2025-02-07,2025-02-08,Air Purifier,Home Appliances,Hyderabad,East,6,274.8,185.25,Delhivery,Standard,Delivered,59.0,Supplier A,2
+ORD01696,2025-04-03,2025-04-11,2025-04-14,Backpack,Apparel,Pune,North,7,36.69,242.2,DTDC,Standard,Delivered,34.0,Supplier E,11
+ORD01697,2025-09-21,2025-09-22,2025-09-22,Mobile Phone,Electronics,Mumbai,West,10,465.69,413.16,India Post,Same Day,Delivered,231.0,Supplier B,8
+ORD01698,2025-08-04,2025-08-11,2025-08-16,Running Shoes,Apparel,Delhi,West,1,105.4,72.74,Ecom Express,Standard,Delivered,18.0,Supplier C,7
+ORD01699,2025-01-19,2025-01-23,2025-01-25,Laptop,Electronics,Bengaluru,North,3,612.23,207.54,Ecom Express,Standard,Delivered,189.0,Supplier A,9
+ORD01700,2025-02-04,2025-02-09,2025-02-14,Running Shoes,Apparel,Bengaluru,East,13,104.6,78.79,India Post,Standard,Delivered,87.0,Supplier E,8
+ORD01701,2025-07-09,2025-07-10,2025-07-10,Desk,Furniture,Bengaluru,North,11,217.08,425.74,DTDC,Same Day,Delivered,118.0,Supplier A,9
+ORD01702,2025-08-13,2025-08-18,2025-08-18,Storage Rack,Furniture,Hyderabad,East,2,76.44,91.2,India Post,Standard,Delivered,237.0,Supplier A,7
+ORD01703,2025-03-03,2025-03-07,,Backpack,Apparel,Mumbai,North,7,37.64,261.33,India Post,Express,In Transit,54.0,Supplier C,8
+ORD01704,2025-03-04,2025-03-11,2025-03-12,Coffee Maker,Home Appliances,Pune,West,11,115.0,106.14,BlueDart,Standard,Delivered,77.0,Supplier E,4
+ORD01705,2025-02-17,2025-02-19,2025-02-19,Running Shoes,Apparel,Bengaluru,Central,14,72.62,66.5,DTDC,Express,Delivered,216.0,Supplier D,4
+ORD01706,2025-07-26,2025-08-02,2025-08-02,Mixer Grinder,Home Appliances,Mumbai,North,13,51.07,166.53,Delhivery,Standard,Delivered,171.0,Supplier B,12
+ORD01707,2025-01-03,2025-01-07,2025-01-07,Desk,Furniture,Pune,South,12,150.31,222.2,Delhivery,Standard,Delivered,156.0,Supplier D,3
+ORD01708,2025-07-28,2025-08-01,2025-08-05,Headphones,Electronics,Mumbai,East,14,60.36,214.13,India Post,Standard,Delivered,28.0,Supplier C,13
+ORD01709,2025-06-23,2025-06-27,2025-06-27,Laptop,Electronics,Pune,East,14,971.44,61.92,DTDC,Standard,Delivered,83.0,Supplier B,3
+ORD01710,2025-06-20,2025-06-26,2025-06-26,Office Chair,Furniture,Delhi,South,4,155.4,223.19,Delhivery,Standard,Delivered,105.0,Supplier D,8
+ORD01711,2025-09-05,2025-09-11,2025-09-11,Mobile Phone,Electronics,Delhi,South,5,453.88,131.61,BlueDart,Standard,Delivered,167.0,Supplier A,7
+ORD01712,2025-07-10,2025-07-13,2025-07-13,Desk,Furniture,Delhi,South,1,257.05,288.96,Ecom Express,Express,Delivered,42.0,Supplier D,9
+ORD01713,2025-09-23,2025-09-24,2025-09-24,Running Shoes,Apparel,Mumbai,South,13,83.84,331.26,Delhivery,Same Day,Delivered,159.0,Supplier D,5
+ORD01714,2025-10-06,2025-10-09,2025-10-12,Office Chair,Furniture,Delhi,East,15,100.02,303.26,Ecom Express,Express,Delivered,241.0,Supplier A,6
+ORD01715,2025-12-02,2025-12-05,,Office Chair,Furniture,Delhi,East,4,68.14,315.22,India Post,Express,In Transit,190.0,Supplier D,12
+ORD01716,2025-10-19,2025-10-22,2025-10-22,Office Chair,Furniture,Hyderabad,Central,15,105.19,172.62,Ecom Express,Express,Delivered,5.0,Supplier A,7
+ORD01717,2025-07-08,2025-07-15,2025-07-20,Jacket,Apparel,Delhi,West,12,142.15,79.52,Delhivery,Standard,Delivered,238.0,Supplier B,13
+ORD01718,2025-06-29,2025-07-06,2025-07-07,Running Shoes,Apparel,Mumbai,North,14,81.57,148.33,BlueDart,Standard,Delivered,125.0,Supplier D,8
+ORD01719,2025-03-28,2025-04-02,,Coffee Maker,Home Appliances,Delhi,East,13,56.89,87.14,DTDC,Standard,Cancelled,112.0,Supplier A,5
+ORD01720,2025-08-07,2025-08-15,2025-08-18,Coffee Maker,Home Appliances,Bengaluru,West,3,109.63,246.94,Delhivery,Standard,Delivered,199.0,Supplier A,11
+ORD01721,2025-02-20,2025-02-21,2025-02-25,Desk,Furniture,Mumbai,South,7,117.12,421.27,Delhivery,Same Day,Delivered,1.0,Supplier E,2
+ORD01722,2025-12-06,2025-12-13,2025-12-14,Mixer Grinder,Home Appliances,Delhi,Central,9,69.15,247.92,Delhivery,Standard,Delivered,72.0,Supplier B,8
+ORD01723,2025-11-05,2025-11-06,2025-11-06,Coffee Maker,Home Appliances,Delhi,East,6,82.3,102.86,Delhivery,Same Day,Delivered,91.0,Supplier D,14
+ORD01724,2025-02-13,2025-02-19,2025-02-22,Storage Rack,Furniture,delhi ,West,13,68.82,179.46,India Post,Standard,Delivered,49.0,Supplier E,14
+ORD01725,2025-10-14,2025-10-21,2025-10-26,Laptop,Electronics,Pune,North,2,604.01,36.68,India Post,Standard,Delivered,243.0,Supplier E,6
+ORD01726,2025-02-12,2025-02-16,2025-02-18,Running Shoes,Apparel,Delhi,East,9,81.27,290.0,Delhivery,Express,Delivered,197.0,Supplier E,3
+ORD01727,2025-09-21,2025-09-24,2025-09-28,Desk,Furniture,Delhi,South,5,237.41,122.28,DTDC,Express,Delivered,91.0,Supplier D,13
+ORD01728,2025-02-02,2025-02-04,2025-02-05,Air Purifier,Home Appliances,Pune,South,12,163.04,336.06,Ecom Express,Express,Delivered,5.0,Supplier D,5
+ORD01729,2025-06-28,2025-07-05,,Office Chair,Furniture,Delhi,West,9,171.05,116.43,Delhivery,Standard,In Transit,109.0,Supplier C,8
+ORD01730,2025-08-29,2025-09-05,2025-09-09,Air Purifier,Home Appliances,Hyderabad,East,1,235.7,183.53,Ecom Express,Standard,Delivered,106.0,Supplier A,7
+ORD01731,2025-09-24,2025-09-30,2025-10-07,Mixer Grinder,Home Appliances,Bengaluru,North,5,67.13,202.67,India Post,Standard,Delivered,40.0,Supplier B,4
+ORD01732,2025-06-02,2025-06-06,2025-06-06,Headphones,Electronics,Hyderabad,East,2,72.08,101.33,BlueDart,Express,Delivered,234.0,Supplier A,9
+ORD01733,2025-12-03,2025-12-07,2025-12-06,Mobile Phone,Electronics,Pune,South,6,373.24,309.89,Delhivery,Express,Delivered,129.0,Supplier B,2
+ORD01734,2025-10-10,2025-10-17,2025-10-17,Air Purifier,Home Appliances,Delhi,Central,8,87.82,99.03,Delhivery,Standard,Delivered,14.0,Supplier A,6
+ORD01735,2025-03-18,2025-03-23,2025-03-23,Headphones,Electronics,Hyderabad,Central,11,45.53,248.47,DTDC,Standard,Delivered,29.0,Supplier B,6
+ORD01736,2025-09-02,2025-09-07,2025-09-07,Office Chair,Furniture,Pune,Central,8,99.83,258.23,India Post,Standard,Delivered,18.0,Supplier C,10
+ORD01737,2025-09-24,2025-09-26,2025-09-30,Storage Rack,Furniture,Pune,West,9,133.69,102.62,DTDC,Express,Delivered,182.0,Supplier A,12
+ORD01738,2025-05-02,2025-05-06,2025-05-06,Headphones,Electronics,Bengaluru,West,11,85.18,122.04,DTDC,Express,Delivered,195.0,Supplier D,5
+ORD01739,2025-09-27,2025-10-01,,Mobile Phone,Electronics,Delhi,South,8,196.6,288.01,Delhivery,Express,Cancelled,37.0,Supplier C,6
+ORD01740,2025-11-24,2025-11-28,2025-11-28,Running Shoes,Apparel,Delhi,West,5,67.19,129.51,DTDC,Standard,Delivered,9.0,Supplier D,2
+ORD01741,2025-10-26,2025-10-29,,Headphones,Electronics,Delhi,West,2,23.95,106.49,BlueDart,Express,In Transit,132.0,Supplier E,2
+ORD01742,2025-10-06,2025-10-14,2025-10-16,Storage Rack,Furniture,Mumbai,West,11,134.12,115.82,India Post,Standard,Delivered,90.0,Supplier A,4
+ORD01743,2025-08-20,2025-08-26,2025-08-28,Laptop,Electronics,Bengaluru,East,8,674.17,211.62,DTDC,Standard,Delivered,2.0,Supplier D,10
+ORD01744,2025-04-09,2025-04-13,2025-04-13,Backpack,Apparel,Delhi,East,9,62.39,212.91,DTDC,Express,Delivered,103.0,Supplier E,12
+ORD01745,2025-10-18,2025-10-26,2025-10-26,Headphones,Electronics,Mumbai,West,4,36.09,169.0,India Post,Standard,Delivered,67.0,Supplier A,10
+ORD01746,2025-05-13,2025-05-18,2025-05-25,Mixer Grinder,Home Appliances,Delhi,East,12,53.63,252.91,DTDC,Standard,Delivered,188.0,Supplier A,10
+ORD01747,2025-07-14,2025-07-18,2025-07-21,Laptop,Electronics,Mumbai,North,12,592.27,250.61,DTDC,Standard,Delivered,181.0,Supplier A,5
+ORD01748,2025-04-25,2025-04-28,2025-05-01,Headphones,Electronics,Delhi,South,5,46.15,273.34,Delhivery,Express,Delivered,148.0,Supplier C,8
+ORD01749,2025-04-25,2025-05-02,2025-05-02,Jacket,Apparel,Pune,South,7,58.37,210.93,Ecom Express,Standard,Delivered,5.0,Supplier A,12
+ORD01750,2025-02-27,2025-03-03,2025-03-10,Office Chair,Furniture,Delhi,Central,13,183.61,142.4,DTDC,Express,Delivered,198.0,Supplier B,12
+ORD01751,2025-12-17,2025-12-25,2025-12-26,Backpack,Apparel,Delhi,Central,7,67.92,197.3,DTDC,Standard,Delivered,44.0,Supplier D,14
+ORD01752,2025-02-23,2025-02-27,2025-02-27,Laptop,Electronics,Hyderabad,West,2,818.13,199.52,DTDC,Standard,Delivered,173.0,Supplier A,4
+ORD01753,2025-02-01,2025-02-05,2025-02-07,Desk,Furniture,Mumbai,Central,9,190.55,214.4,Delhivery,Standard,Delivered,97.0,Supplier A,3
+ORD01754,2025-12-08,2025-12-11,2025-12-11,Office Chair,Furniture,Delhi,North,9,96.65,110.09,Ecom Express,Express,Delivered,96.0,Supplier E,13
+ORD01755,2025-07-22,2025-07-28,2025-07-27,Desk,Furniture,Mumbai,Central,8,200.22,158.63,Delhivery,Standard,Delivered,4.0,Supplier A,12
+ORD01756,2025-06-09,2025-06-13,2025-06-14,Desk,Furniture,Hyderabad,East,14,212.72,245.9,BlueDart,Standard,Delivered,6.0,Supplier A,8
+ORD01757,2025-09-27,2025-10-01,,Coffee Maker,Home Appliances,Bengaluru,East,9,104.44,193.94,Delhivery,Standard,Cancelled,61.0,Supplier A,7
+ORD01758,2025-05-20,2025-05-24,2025-05-24,Running Shoes,Apparel,Bengaluru,North,5,101.92,211.38,Delhivery,Standard,Delivered,236.0,Supplier D,5
+ORD01759,2025-02-16,2025-02-20,2025-02-20,Mixer Grinder,Home Appliances,Bengaluru,South,7,112.13,170.45,India Post,Express,Delivered,65.0,Supplier D,8
+ORD01760,2025-09-24,2025-09-28,,Air Purifier,Home Appliances,Bengaluru,South,12,152.18,180.99,Delhivery,Express,In Transit,187.0,Supplier D,14
+ORD01761,2025-03-06,2025-03-11,2025-03-11,Coffee Maker,Home Appliances,Hyderabad,North,10,106.91,250.66,India Post,Standard,Delivered,4.0,Supplier C,7
+ORD01762,2025-07-21,2025-07-29,2025-07-28,Office Chair,Furniture,Hyderabad,East,2,151.92,46.99,Delhivery,Standard,Delivered,112.0,Supplier C,4
+ORD01763,2025-12-13,2025-12-18,2025-12-25,Headphones,Electronics,Delhi,West,5,71.14,181.37,Ecom Express,Standard,Delivered,154.0,Supplier C,5
+ORD01764,2025-12-08,2025-12-11,2025-12-11,Air Purifier,Home Appliances,Bengaluru,South,9,147.28,324.55,DTDC,Express,Delivered,216.0,Supplier E,7
+ORD01765,2025-05-12,2025-05-20,,Air Purifier,Home Appliances,Pune,East,5,264.18,196.3,Ecom Express,Standard,Cancelled,133.0,Supplier E,9
+ORD01766,2025-10-12,2025-10-15,2025-10-17,Office Chair,Furniture,Mumbai,Central,9,68.99,164.67,India Post,Express,Delivered,45.0,Supplier E,3
+ORD01767,2025-08-12,2025-08-17,2025-08-20,Coffee Maker,Home Appliances,Mumbai,North,15,91.02,231.57,BlueDart,Standard,Delivered,122.0,Supplier C,2
+ORD01768,2025-06-24,2025-06-28,,Jacket,Apparel,Mumbai,Central,2,84.36,255.06,BlueDart,Express,In Transit,74.0,Supplier B,14
+ORD01769,2025-02-21,2025-02-23,2025-02-24,Mobile Phone,Electronics,Delhi,South,6,646.63,323.24,India Post,Express,Delivered,180.0,Supplier B,8
+ORD01770,2025-05-18,2025-05-22,2025-05-21,Headphones,Electronics,Pune,South,1,51.07,316.83,BlueDart,Express,Delivered,72.0,Supplier C,13
+ORD01771,2025-08-26,2025-09-01,2025-09-01,Office Chair,Furniture,Mumbai,West,1,140.92,104.21,DTDC,Standard,Delivered,66.0,Supplier A,7
+ORD01772,2025-12-27,2026-01-04,2026-01-04,Storage Rack,Furniture,Delhi,East,2,120.26,243.85,Delhivery,Standard,Delivered,248.0,Supplier A,2
+ORD01773,2025-01-02,2025-01-05,2025-01-05,Storage Rack,Furniture,Pune,South,14,99.28,156.19,Ecom Express,Express,Delivered,168.0,Supplier A,6
+ORD01774,2025-09-19,2025-09-24,2025-09-25,Jacket,Apparel,Bengaluru,West,10,125.04,189.83,India Post,Standard,Delivered,83.0,Supplier D,8
+ORD01775,2025-11-05,2025-11-10,2025-11-08,Running Shoes,Apparel,Bengaluru,South,4,95.24,153.49,India Post,Standard,Delivered,165.0,Supplier A,9
+ORD01776,2025-12-14,2025-12-18,2025-12-18,Desk,Furniture,Pune,North,4,184.63,253.28,India Post,Standard,Delivered,130.0,Supplier A,8
+ORD01777,2025-06-04,2025-06-08,2025-06-08,Office Chair,Furniture,Mumbai,North,11,112.69,346.22,Ecom Express,Express,Delivered,124.0,Supplier D,8
+ORD01778,2025-02-13,2025-02-15,2025-02-15,Laptop,Electronics,Bengaluru,Central,3,800.23,338.86,India Post,Express,Delivered,87.0,Supplier A,13
+ORD01779,2025-04-09,2025-04-17,2025-04-17,Storage Rack,Furniture,Mumbai,South,10,111.08,129.46,BlueDart,Standard,Delivered,6.0,Supplier C,11
+ORD01780,2025-11-07,2025-11-11,2025-11-11,Mobile Phone,Electronics,Delhi,West,5,287.06,252.54,India Post,Express,Delivered,179.0,Supplier C,5
+ORD01781,2025-11-17,2025-11-23,2025-11-23,Office Chair,Furniture,Mumbai,Central,2,186.54,140.75,Ecom Express,Standard,Delivered,115.0,Supplier A,3
+ORD01782,2025-08-21,2025-08-26,2025-08-29,Office Chair,Furniture,Hyderabad,East,5,126.4,124.39,DTDC,Standard,Delivered,31.0,Supplier E,4
+ORD01783,2025-02-14,2025-02-19,2025-02-17,Backpack,Apparel,Mumbai,South,11,74.86,144.71,DTDC,Standard,Delivered,193.0,Supplier B,2
+ORD01784,2025-02-14,2025-02-20,2025-02-27,Storage Rack,Furniture,Pune,East,7,112.14,171.82,DTDC,Standard,Delivered,164.0,Supplier D,8
+ORD01785,2025-06-24,2025-06-29,2025-06-29,Mobile Phone,Electronics,Bengaluru,South,4,295.28,101.06,DTDC,Standard,Delivered,40.0,Supplier C,14
+ORD01786,2025-08-03,2025-08-09,2025-08-12,Backpack,Apparel,Mumbai,Central,1,32.0,202.66,Ecom Express,Standard,Delivered,95.0,Supplier D,3
+ORD01787,2025-01-12,2025-01-16,2025-01-23,Storage Rack,Furniture,Hyderabad,North,12,59.6,254.98,BlueDart,Standard,Delivered,83.0,Supplier A,10
+ORD01788,2025-09-08,2025-09-12,2025-09-14,Desk,Furniture,Bengaluru,South,15,101.21,288.02,Ecom Express,Express,Delivered,227.0,Supplier D,3
+ORD01789,2025-07-18,2025-07-23,2025-07-25,Headphones,Electronics,Bengaluru,North,11,58.04,41.52,India Post,Standard,Delivered,93.0,Supplier A,9
+ORD01790,2025-01-05,2025-01-11,2025-01-14,Storage Rack,Furniture,Pune,Central,10,108.44,210.04,BlueDart,Standard,Delivered,52.0,Supplier B,9
+ORD01791,2025-02-04,2025-02-12,2025-02-19,Headphones,Electronics,Mumbai,East,7,84.06,68.93,Delhivery,Standard,Delivered,117.0,Supplier D,13
+ORD01792,2025-06-15,2025-06-17,2025-06-19,Storage Rack,Furniture,Bengaluru,Central,1,99.08,60.92,BlueDart,Express,Delivered,11.0,Supplier C,6
+ORD01793,2025-09-21,2025-09-22,2025-09-22,Air Purifier,Home Appliances,Mumbai,South,15,104.95,404.81,India Post,Same Day,Delivered,101.0,Supplier A,3
+ORD01794,2025-10-29,2025-11-02,2025-11-01,Air Purifier,Home Appliances,Mumbai,East,11,104.77,330.97,DTDC,Express,Delivered,23.0,Supplier B,12
+ORD01795,2025-06-07,2025-06-12,2025-06-10,Mixer Grinder,Home Appliances,Hyderabad,East,9,146.87,112.07,Ecom Express,Standard,Delivered,56.0,Supplier D,9
+ORD01796,2025-04-18,2025-04-23,2025-04-28,Mobile Phone,Electronics,Mumbai,East,3,545.03,56.49,BlueDart,Standard,Delivered,70.0,Supplier C,3
+ORD01797,2025-12-20,2025-12-27,2025-12-27,Office Chair,Furniture,Delhi,West,8,140.15,175.37,India Post,Standard,Delivered,94.0,Supplier A,9
+ORD01798,2025-06-17,2025-06-20,2025-06-20,Desk,Furniture,Delhi,Central,7,99.15,48.53,Delhivery,Express,Delivered,50.0,Supplier D,10
+ORD01799,2025-04-26,2025-05-02,,Laptop,Electronics,Bengaluru,North,13,877.28,149.07,Ecom Express,Standard,Cancelled,181.0,Supplier B,10
+ORD01800,2025-06-11,2025-06-12,2025-06-12,Headphones,Electronics,Delhi,South,10,54.63,309.56,BlueDart,Same Day,Delivered,190.0,Supplier A,5
+ORD01801,2025-01-05,2025-01-09,2025-01-11,Desk,Furniture,Delhi,South,12,208.52,341.49,India Post,Express,Delivered,54.0,Supplier C,14
+ORD01802,2025-04-21,2025-04-25,2025-04-25,Laptop,Electronics,Bengaluru,South,3,946.87,142.62,India Post,Standard,Delivered,221.0,Supplier B,12
+ORD01803,2025-07-08,2025-07-13,2025-07-16,Headphones,Electronics,Pune,South,10,76.12,185.65,India Post,Standard,Delivered,215.0,Supplier A,12
+ORD01804,2025-12-02,2025-12-05,2025-12-05,Air Purifier,Home Appliances,Bengaluru,West,10,204.05,196.08,Delhivery,Express,Delivered,175.0,Supplier E,10
+ORD01805,2025-09-27,2025-10-02,2025-10-09,Jacket,Apparel,Bengaluru,South,4,79.18,200.79,DTDC,Standard,Delivered,243.0,Supplier A,2
+ORD01806,2025-10-13,2025-10-17,2025-10-17,Storage Rack,Furniture,Pune,Central,4,84.65,189.95,Delhivery,Standard,Delivered,124.0,Supplier D,4
+ORD01807,2025-07-18,2025-07-24,2025-07-24,Coffee Maker,Home Appliances,Mumbai,South,12,79.19,74.95,BlueDart,Standard,Delivered,237.0,Supplier C,11
+ORD01808,2025-02-10,2025-02-13,2025-02-13,Desk,Furniture,Pune,North,5,149.14,333.44,Ecom Express,Express,Delivered,200.0,Supplier C,10
+ORD01809,2025-05-23,2025-05-29,2025-05-29,Mobile Phone,Electronics,Mumbai,North,4,592.3,40.68,BlueDart,Standard,Delivered,39.0,Supplier B,14
+ORD01810,2025-12-30,2026-01-04,2026-01-04,Headphones,Electronics,Bengaluru,West,10,29.08,39.36,India Post,Standard,Delivered,91.0,Supplier B,14
+ORD01811,2025-01-17,2025-01-20,2025-01-21,Backpack,Apparel,Bengaluru,East,5,74.95,241.17,India Post,Express,Delivered,63.0,Supplier E,10
+ORD01812,2025-11-17,2025-11-18,2025-11-18,Laptop,Electronics,Mumbai,West,14,791.58,93.58,Ecom Express,Same Day,Delivered,19.0,Supplier D,3
+ORD01813,2025-09-07,2025-09-15,2025-09-16,Coffee Maker,Home Appliances,Delhi,South,11,85.04,175.75,Ecom Express,Standard,Delivered,46.0,Supplier C,11
+ORD01814,2025-04-14,2025-04-16,2025-04-16,Mobile Phone,Electronics,Delhi,North,7,618.5,315.94,Delhivery,Express,Delivered,76.0,Supplier E,3
+ORD01815,2025-10-11,2025-10-15,2025-10-15,Mixer Grinder,Home Appliances,Delhi,Central,1,99.51,72.41,BlueDart,Express,Delivered,65.0,Supplier B,9
+ORD01816,2025-11-02,2025-11-03,2025-11-07,Laptop,Electronics,Pune,West,8,628.48,339.82,BlueDart,Same Day,Delivered,246.0,Supplier E,14
+ORD01817,2025-01-16,2025-01-22,2025-01-22,Office Chair,Furniture,Hyderabad,Central,9,130.63,68.24,Delhivery,Standard,Delivered,28.0,Supplier A,10
+ORD01818,2025-02-08,2025-02-12,2025-02-12,Laptop,Electronics,Pune,West,1,830.29,186.88,DTDC,Standard,Delivered,14.0,Supplier C,10
+ORD01819,2025-08-31,2025-09-07,2025-09-10,Coffee Maker,Home Appliances,Pune,South,4,41.44,182.25,Delhivery,Standard,Delivered,179.0,Supplier D,2
+ORD01820,2025-12-31,2026-01-06,2026-01-06,Mobile Phone,Electronics,Delhi,Central,11,209.86,85.52,India Post,Standard,Delivered,202.0,Supplier B,13
+ORD01821,2025-01-09,2025-01-14,2025-01-14,Laptop,Electronics,Hyderabad,South,12,940.1,178.39,Delhivery,Standard,Delivered,121.0,Supplier B,4
+ORD01822,2025-08-31,2025-09-03,2025-09-03,Coffee Maker,Home Appliances,Delhi,Central,9,67.24,102.76,DTDC,Express,Delivered,126.0,Supplier A,8
+ORD01823,2025-02-19,2025-02-27,2025-02-28,Jacket,Apparel,Mumbai,West,15,40.69,133.5,Ecom Express,Standard,Delivered,17.0,Supplier A,9
+ORD01824,2025-08-26,2025-09-02,2025-09-07,Air Purifier,Home Appliances,Mumbai,North,11,221.64,85.57,Delhivery,Standard,Delivered,237.0,Supplier C,10
+ORD01825,2025-08-16,2025-08-17,,Air Purifier,Home Appliances,Bengaluru,East,4,196.39,379.67,Ecom Express,Same Day,In Transit,73.0,Supplier E,11
+ORD01826,2025-02-03,2025-02-07,2025-02-10,Headphones,Electronics,Mumbai,South,2,58.55,108.06,BlueDart,Express,Delivered,212.0,Supplier E,12
+ORD01827,2025-09-06,2025-09-08,2025-09-11,Office Chair,Furniture,Bengaluru,North,13,181.4,167.5,Delhivery,Express,Delivered,189.0,Supplier C,5
+ORD01828,2025-11-24,2025-12-02,2025-12-09,Desk,Furniture,Pune,Central,12,238.03,97.75,DTDC,Standard,Delivered,231.0,Supplier C,8
+ORD01829,2025-11-12,2025-11-18,2025-11-19,Laptop,Electronics,Hyderabad,Central,9,783.72,41.25,India Post,Standard,Delivered,72.0,Supplier D,3
+ORD01830,2025-01-11,2025-01-15,2025-01-14,Mixer Grinder,Home Appliances,Bengaluru,West,13,62.98,270.76,India Post,Express,Delivered,137.0,Supplier B,6
+ORD01831,2025-03-31,2025-04-06,2025-04-06,Mixer Grinder,Home Appliances,Delhi,North,3,152.5,97.95,Delhivery,Standard,Delivered,31.0,Supplier C,11
+ORD01832,2025-03-29,2025-04-01,2025-04-04,Jacket,Apparel,Bengaluru,South,10,122.84,47.77,Delhivery,Express,Delivered,66.0,Supplier D,3
+ORD01833,2025-06-15,2025-06-23,2025-06-30,Jacket,Apparel,Mumbai,North,11,101.64,216.06,Delhivery,Standard,Delivered,62.0,Supplier B,9
+ORD01834,2025-02-22,2025-03-02,2025-03-09,Backpack,Apparel,Delhi,West,6,51.62,40.46,Delhivery,Standard,Delivered,155.0,Supplier B,10
+ORD01835,2025-11-08,2025-11-14,2025-11-15,Office Chair,Furniture,Delhi,Central,9,148.1,236.2,Ecom Express,Standard,Delivered,33.0,Supplier B,14
+ORD01836,2025-10-11,2025-10-19,2025-10-19,Mixer Grinder,Home Appliances,Bengaluru,North,1,101.28,52.21,DTDC,Standard,Delivered,220.0,Supplier C,2
+ORD01837,2025-10-23,2025-10-30,2025-10-30,Laptop,Electronics,Hyderabad,North,7,838.98,54.14,DTDC,Standard,Delivered,186.0,Supplier A,11
+ORD01838,2025-03-14,2025-03-16,2025-03-16,Desk,Furniture,Bengaluru,South,2,228.47,102.24,Delhivery,Express,Delivered,,Supplier D,4
+ORD01839,2025-01-06,2025-01-09,2025-01-09,Mobile Phone,Electronics,Pune,West,4,291.3,83.95,India Post,Express,Delivered,11.0,Supplier C,4
+ORD01840,2025-11-29,2025-12-06,2025-12-05,Headphones,Electronics,Mumbai,East,5,66.35,189.9,Delhivery,Standard,Delivered,56.0,Supplier A,13
+ORD01841,2025-04-16,2025-04-23,2025-04-25,Running Shoes,Apparel,Pune,Central,7,79.63,47.48,Delhivery,Standard,Delivered,43.0,Supplier A,2
+ORD01842,2025-08-28,2025-09-01,2025-09-04,Coffee Maker,Home Appliances,Delhi,West,14,72.63,121.82,India Post,Standard,Delivered,227.0,Supplier C,8
+ORD01843,2025-11-28,2025-12-04,2025-12-04,Mixer Grinder,Home Appliances,Delhi,West,12,138.0,36.95,DTDC,Standard,Delivered,117.0,Supplier A,13
+ORD01844,2025-01-14,2025-01-18,2025-01-18,Running Shoes,Apparel,Delhi,North,4,73.35,300.82,Delhivery,Express,Delivered,94.0,Supplier A,2
+ORD01845,2025-01-02,2025-01-05,2025-01-05,Coffee Maker,Home Appliances,Pune,South,6,92.62,233.33,BlueDart,Express,Delivered,125.0,Supplier A,3
+ORD01846,2025-01-02,2025-01-08,,Jacket,Apparel,Mumbai,Central,14,121.48,72.39,India Post,Standard,In Transit,10.0,Supplier E,12
+ORD01847,2025-02-27,2025-03-06,2025-03-06,Desk,Furniture,Hyderabad,North,4,119.8,114.53,Ecom Express,Standard,Delivered,30.0,Supplier E,10
+ORD01848,2025-01-19,2025-01-24,2025-01-26,Storage Rack,Furniture,Bengaluru,South,13,127.36,164.32,BlueDart,Standard,Delivered,2.0,Supplier D,13
+ORD01849,2025-10-27,2025-10-30,2025-11-01,Desk,Furniture,Delhi,East,10,128.33,108.64,India Post,Express,Delivered,125.0,Supplier D,9
+ORD01850,2025-08-10,2025-08-17,2025-08-17,Laptop,Electronics,Pune,North,12,811.64,235.28,India Post,Standard,Delivered,81.0,Supplier C,5
+ORD01851,2025-12-24,2025-12-30,2026-01-03,Desk,Furniture,Mumbai,West,2,191.12,44.17,BlueDart,Standard,Delivered,242.0,Supplier D,10
+ORD01852,2025-10-20,2025-10-23,2025-10-22,Backpack,Apparel,Mumbai,North,8,29.68,313.85,BlueDart,Express,Delivered,71.0,Supplier A,5
+ORD01853,2025-12-18,2025-12-21,2025-12-21,Backpack,Apparel,Bengaluru,Central,14,35.59,58.02,Ecom Express,Express,Delivered,60.0,Supplier A,10
+ORD01854,2025-03-29,2025-04-04,2025-04-07,Headphones,Electronics,Pune,West,15,56.79,202.53,BlueDart,Standard,Delivered,111.0,Supplier A,6
+ORD01855,2025-04-16,2025-04-22,,Headphones,Electronics,Bengaluru,East,3,22.74,119.02,Ecom Express,Standard,Cancelled,44.0,Supplier A,8
+ORD01856,2025-11-07,2025-11-14,2025-11-14,Mixer Grinder,Home Appliances,Mumbai,West,15,122.17,224.1,Ecom Express,Standard,Delivered,31.0,Supplier C,5
+ORD01857,2025-03-31,2025-04-01,2025-04-01,Backpack,Apparel,Delhi,North,9,64.41,194.93,Delhivery,Same Day,Delivered,72.0,Supplier C,6
+ORD01858,2025-01-21,2025-01-26,2025-01-26,Jacket,Apparel,Mumbai,East,6,76.08,143.2,Delhivery,Standard,Delivered,177.0,Supplier C,4
+ORD01859,2025-09-02,2025-09-06,2025-09-06,Storage Rack,Furniture,Mumbai,South,3,73.7,198.15,BlueDart,Standard,Delivered,10.0,Supplier A,4
+ORD01860,2025-10-20,2025-10-28,2025-10-30,Desk,Furniture,Hyderabad,North,10,118.88,99.07,BlueDart,Standard,Delivered,249.0,Supplier C,4
+ORD01861,2025-12-20,2025-12-21,2025-12-25,Laptop,Electronics,Hyderabad,West,3,865.62,347.11,Ecom Express,Same Day,Delivered,249.0,Supplier C,14
+ORD01862,2025-12-05,2025-12-09,,Desk,Furniture,Pune,East,8,174.91,236.72,BlueDart,Express,Cancelled,83.0,Supplier D,8
+ORD01863,2025-02-13,2025-02-20,,Backpack,Apparel,Hyderabad,South,15,19.33,190.32,India Post,Standard,Cancelled,209.0,Supplier C,4
+ORD01864,2025-10-09,2025-10-13,2025-10-20,Jacket,Apparel,Pune,South,12,124.41,50.82,Ecom Express,Standard,Delivered,231.0,Supplier A,7
+ORD01865,2025-11-05,2025-11-13,2025-11-13,Office Chair,Furniture,Bengaluru,East,2,165.02,73.07,Delhivery,Standard,Delivered,139.0,Supplier C,4
+ORD01866,2025-09-12,2025-09-15,2025-09-15,Laptop,Electronics,Delhi,East,8,821.67,293.06,India Post,Express,Delivered,207.0,Supplier D,4
+ORD01867,2025-10-27,2025-10-31,2025-10-31,Headphones,Electronics,Hyderabad,Central,2,70.21,58.25,India Post,Express,Delivered,34.0,Supplier B,5
+ORD01868,2025-11-02,2025-11-05,2025-11-08,Storage Rack,Furniture,Delhi,Central,15,74.42,334.98,Delhivery,Express,Delivered,89.0,Supplier B,6
+ORD01869,2025-06-12,2025-06-17,2025-06-15,Storage Rack,Furniture,Delhi,North,13,93.84,136.35,BlueDart,Standard,Delivered,18.0,Supplier C,4
+ORD01870,2025-01-15,2025-01-19,,Office Chair,Furniture,Pune,North,3,183.77,62.86,India Post,Standard,Cancelled,219.0,Supplier D,3
+ORD01871,2025-06-16,2025-06-18,2025-06-18,Storage Rack,Furniture,Hyderabad,West,9,77.6,61.31,Delhivery,Express,Delivered,206.0,Supplier D,6
+ORD01872,2025-03-15,2025-03-19,2025-03-17,Mixer Grinder,Home Appliances,Bengaluru,Central,14,118.38,142.12,Delhivery,Standard,Delivered,11.0,Supplier A,6
+ORD01873,2025-02-11,2025-02-16,2025-02-18,Storage Rack,Furniture,Pune,North,8,58.18,161.16,DTDC,Standard,Delivered,134.0,Supplier A,3
+ORD01874,2025-02-15,2025-02-18,2025-02-22,Coffee Maker,Home Appliances,Hyderabad,West,13,60.2,316.79,Delhivery,Express,Delivered,54.0,Supplier D,10
+ORD01875,2025-09-12,2025-09-15,2025-09-16,Desk,Furniture,Pune,West,5,126.16,62.18,Ecom Express,Express,Delivered,22.0,Supplier D,9
+ORD01876,2025-07-04,2025-07-09,2025-07-14,Air Purifier,Home Appliances,Pune,Central,4,176.94,35.1,Delhivery,Standard,Delivered,24.0,Supplier C,10
+ORD01877,2025-07-17,2025-07-21,2025-07-23,Air Purifier,Home Appliances,Mumbai,South,10,221.82,219.91,DTDC,Express,Delivered,51.0,Supplier E,5
+ORD01878,2025-09-29,2025-10-04,2025-10-02,Laptop,Electronics,Delhi,West,7,778.59,191.04,Delhivery,Standard,Delivered,14.0,Supplier A,11
+ORD01879,2025-07-20,2025-07-23,2025-07-24,Storage Rack,Furniture,Delhi,West,10,111.42,69.73,BlueDart,Express,Delivered,90.0,Supplier C,8
+ORD01880,2025-08-18,2025-08-25,2025-08-27,Mixer Grinder,Home Appliances,Bengaluru,South,5,62.02,115.88,India Post,Standard,Delivered,74.0,Supplier B,2
+ORD01881,2025-02-01,2025-02-06,2025-02-08,Headphones,Electronics,Mumbai,East,5,24.74,244.4,BlueDart,Standard,Delivered,245.0,Supplier D,13
+ORD01882,2025-11-07,2025-11-09,2025-11-13,Mixer Grinder,Home Appliances,Mumbai,Central,5,145.29,301.41,BlueDart,Express,Delivered,16.0,Supplier A,5
+ORD01883,2025-06-13,2025-06-18,2025-06-18,Mixer Grinder,Home Appliances,hyderabad ,East,8,120.71,226.65,Delhivery,Standard,Delivered,88.0,Supplier C,4
+ORD01884,2025-02-26,2025-02-28,2025-02-27,Office Chair,Furniture,Bengaluru,Central,8,170.52,180.35,Ecom Express,Express,Delivered,49.0,Supplier B,4
+ORD01885,2025-10-24,2025-10-26,2025-10-26,Office Chair,Furniture,Hyderabad,West,8,170.75,152.85,DTDC,Express,Delivered,166.0,Supplier C,11
+ORD01886,2025-09-26,2025-09-30,2025-09-30,Mixer Grinder,Home Appliances,Delhi,East,15,104.05,311.25,BlueDart,Express,Delivered,126.0,Supplier C,3
+ORD01887,2025-01-20,2025-01-27,2025-01-27,Headphones,Electronics,Pune,North,1,74.0,225.93,BlueDart,Standard,Delivered,127.0,Supplier B,14
+ORD01888,2025-03-12,2025-03-16,2025-03-16,Headphones,Electronics,Pune,West,8,22.22,118.9,DTDC,Express,Delivered,92.0,Supplier A,13
+ORD01889,2025-01-06,2025-01-10,2025-01-08,Coffee Maker,Home Appliances,Mumbai,North,9,87.4,329.6,Delhivery,Express,Delivered,179.0,Supplier C,12
+ORD01890,2025-04-09,2025-04-17,2025-04-17,Storage Rack,Furniture,Pune,Central,15,95.82,115.86,DTDC,Standard,Delivered,66.0,Supplier B,8
+ORD01891,2025-02-06,2025-02-08,2025-02-09,Office Chair,Furniture,Delhi,Central,8,149.27,262.74,DTDC,Express,Delivered,135.0,Supplier E,4
+ORD01892,2025-09-17,2025-09-24,2025-09-26,Coffee Maker,Home Appliances,Hyderabad,West,4,123.8,87.91,DTDC,Standard,Delivered,27.0,Supplier A,5
+ORD01893,2025-07-10,2025-07-14,,Office Chair,Furniture,Hyderabad,West,9,150.23,233.84,India Post,Express,In Transit,204.0,Supplier C,11
+ORD01894,2025-12-24,2025-12-28,2025-12-28,Laptop,Electronics,Delhi,South,10,949.43,222.3,Ecom Express,Express,Delivered,161.0,Supplier C,7
+ORD01895,2025-10-01,2025-10-05,2025-10-08,Headphones,Electronics,Mumbai,North,14,58.93,166.56,BlueDart,Standard,Delivered,50.0,Supplier A,12
+ORD01896,2025-08-12,2025-08-15,,Storage Rack,Furniture,Pune,North,5,56.7,204.67,Ecom Express,Express,Cancelled,241.0,Supplier E,8
+ORD01897,2025-07-05,2025-07-09,2025-07-09,Backpack,Apparel,Delhi,South,11,33.05,173.73,DTDC,Standard,Delivered,27.0,Supplier D,12
+ORD01898,2025-01-20,2025-01-22,2025-01-23,Storage Rack,Furniture,Pune,North,1,71.79,349.86,Delhivery,Express,Delivered,228.0,Supplier C,13
+ORD01899,2025-01-26,2025-02-01,2025-02-08,Air Purifier,Home Appliances,Hyderabad,West,6,92.0,225.76,Delhivery,Standard,Delivered,11.0,Supplier E,5
+ORD01900,2025-08-13,2025-08-15,2025-08-15,Running Shoes,Apparel,Hyderabad,North,12,71.22,100.25,Ecom Express,Express,Delivered,156.0,Supplier E,14
+ORD01901,2025-01-02,2025-01-09,2025-01-09,Backpack,Apparel,bengaluru ,North,11,29.38,140.29,Ecom Express,Standard,Delivered,58.0,Supplier B,9
+ORD01902,2025-01-16,2025-01-18,2025-01-17,Laptop,Electronics,Mumbai,Central,6,610.61,319.45,Delhivery,Express,Delivered,12.0,Supplier B,12
+ORD01903,2025-03-21,2025-03-28,2025-03-28,Mixer Grinder,Home Appliances,Bengaluru,South,10,113.91,91.98,Delhivery,Standard,Delivered,237.0,Supplier D,7
+ORD01904,2025-11-19,2025-11-21,2025-11-22,Coffee Maker,Home Appliances,Hyderabad,West,6,64.76,63.12,Ecom Express,Express,Delivered,154.0,Supplier E,12
+ORD01905,2025-06-17,2025-06-21,2025-06-19,Running Shoes,Apparel,Mumbai,South,2,92.18,96.7,DTDC,Express,Delivered,229.0,Supplier C,4
+ORD01906,2025-09-16,2025-09-18,2025-09-23,Backpack,Apparel,Pune,Central,9,19.09,193.17,Delhivery,Express,Delivered,108.0,Supplier D,14
+ORD01907,2025-05-31,2025-06-07,2025-06-08,Mixer Grinder,Home Appliances,Hyderabad,North,8,123.03,70.34,BlueDart,Standard,Delivered,172.0,Supplier B,12
+ORD01908,2025-03-05,2025-03-06,2025-03-06,Laptop,Electronics,Pune,South,14,631.84,393.11,BlueDart,Same Day,Delivered,98.0,Supplier A,9
+ORD01909,2025-05-16,2025-05-17,,Running Shoes,Apparel,Pune,North,4,91.07,423.37,DTDC,Same Day,Cancelled,18.0,Supplier E,12
+ORD01910,2025-02-03,2025-02-11,2025-02-14,Mobile Phone,Electronics,Bengaluru,Central,8,382.4,74.24,India Post,Standard,Delivered,81.0,Supplier B,14
+ORD01911,2025-10-09,2025-10-15,2025-10-15,Storage Rack,Furniture,Mumbai,North,7,114.63,129.74,Ecom Express,Standard,Delivered,21.0,Supplier B,12
+ORD01912,2025-03-08,2025-03-14,2025-03-14,Mixer Grinder,Home Appliances,Hyderabad,South,8,151.84,66.25,Ecom Express,Standard,Delivered,15.0,Supplier A,12
+ORD01913,2025-05-18,2025-05-25,2025-05-25,Storage Rack,Furniture,Pune,East,13,51.37,237.02,DTDC,Standard,Delivered,190.0,Supplier B,13
+ORD01914,2025-12-24,2025-12-31,2025-12-31,Desk,Furniture,Hyderabad,West,2,220.54,81.0,BlueDart,Standard,Delivered,219.0,Supplier A,3
+ORD01915,2025-08-05,2025-08-11,2025-08-12,Running Shoes,Apparel,Delhi,Central,5,67.87,134.16,DTDC,Standard,Delivered,144.0,Supplier E,8
+ORD01916,2025-06-17,2025-06-24,2025-06-27,Headphones,Electronics,Pune,East,1,43.76,257.74,BlueDart,Standard,Delivered,159.0,Supplier C,2
+ORD01917,2025-07-18,2025-07-22,2025-07-22,Backpack,Apparel,Delhi,East,9,62.81,344.03,BlueDart,Express,Delivered,80.0,Supplier E,8
+ORD01918,2025-10-14,2025-10-22,2025-10-24,Running Shoes,Apparel,Hyderabad,North,4,39.78,110.53,India Post,Standard,Delivered,174.0,Supplier A,11
+ORD01919,2025-04-03,2025-04-09,2025-04-10,Backpack,Apparel,Delhi,North,2,30.72,175.2,India Post,Standard,Delivered,7.0,Supplier A,4
+ORD01920,2025-08-21,2025-08-25,2025-08-25,Jacket,Apparel,Mumbai,East,12,98.17,144.22,Ecom Express,Standard,Delivered,24.0,Supplier C,7
+ORD01921,2025-11-15,2025-11-18,2025-11-21,Backpack,Apparel,Bengaluru,South,13,65.19,312.51,Delhivery,Express,Delivered,246.0,Supplier D,13
+ORD01922,2025-07-28,2025-08-03,2025-08-05,Jacket,Apparel,Mumbai,Central,4,101.53,232.63,BlueDart,Standard,Delivered,191.0,Supplier D,7
+ORD01923,2025-06-12,2025-06-16,2025-06-16,Office Chair,Furniture,Mumbai,Central,3,145.69,253.06,India Post,Express,Delivered,108.0,Supplier C,8
+ORD01924,2025-02-22,2025-02-26,,Coffee Maker,Home Appliances,Delhi,North,5,83.57,99.93,Ecom Express,Express,In Transit,8.0,Supplier E,4
+ORD01925,2025-04-01,2025-04-02,2025-04-02,Storage Rack,Furniture,Pune,East,11,91.74,75.14,India Post,Same Day,Delivered,246.0,Supplier C,5
+ORD01926,2025-12-12,2025-12-18,2025-12-20,Storage Rack,Furniture,Delhi,Central,6,116.07,41.22,India Post,Standard,Delivered,193.0,Supplier E,8
+ORD01927,2025-07-17,2025-07-21,2025-07-21,Mobile Phone,Electronics,Hyderabad,East,7,500.1,101.58,DTDC,Express,Delivered,116.0,Supplier C,12
+ORD01928,2025-04-20,2025-04-21,2025-04-21,Backpack,Apparel,Mumbai,North,14,64.93,311.57,DTDC,Same Day,Delivered,62.0,Supplier C,7
+ORD01929,2025-06-02,2025-06-04,2025-06-04,Running Shoes,Apparel,Bengaluru,Central,1,40.26,149.09,BlueDart,Express,Delivered,119.0,Supplier B,11
+ORD01930,2025-07-30,2025-08-05,2025-08-05,Headphones,Electronics,Mumbai,West,10,85.44,200.99,BlueDart,Standard,Delivered,7.0,Supplier E,4
+ORD01931,2025-07-16,2025-07-20,2025-07-27,Laptop,Electronics,Pune,Central,8,604.28,140.33,Delhivery,Express,Delivered,217.0,Supplier A,3
+ORD01932,2025-09-13,2025-09-15,2025-09-15,Coffee Maker,Home Appliances,Bengaluru,Central,1,57.85,116.83,Ecom Express,Express,Delivered,97.0,Supplier C,9
+ORD01933,2025-04-04,2025-04-07,2025-04-06,Backpack,Apparel,Hyderabad,Central,2,33.11,155.1,India Post,Express,Delivered,26.0,Supplier A,4
+ORD01934,2025-08-25,2025-08-31,2025-09-01,Jacket,Apparel,Delhi,West,10,82.68,206.09,BlueDart,Standard,Delivered,78.0,Supplier A,10
+ORD01935,2025-06-11,2025-06-16,2025-06-17,Jacket,Apparel,Mumbai,North,6,120.3,177.94,Ecom Express,Standard,Delivered,201.0,Supplier A,4
+ORD01936,2025-12-10,2025-12-13,2025-12-15,Jacket,Apparel,Pune,East,1,81.26,231.51,DTDC,Express,Delivered,223.0,Supplier B,5
+ORD01937,2025-02-27,2025-03-03,2025-03-03,Headphones,Electronics,Delhi,South,11,43.9,110.45,Ecom Express,Express,Delivered,66.0,Supplier B,2
+ORD01938,2025-02-24,2025-02-28,2025-02-28,Mobile Phone,Electronics,Pune,South,15,302.87,349.67,BlueDart,Express,Delivered,58.0,Supplier D,8
+ORD01939,2025-06-18,2025-06-22,2025-06-25,Headphones,Electronics,Mumbai,South,2,87.33,117.05,Ecom Express,Express,Delivered,212.0,Supplier A,6
+ORD01940,2025-07-05,2025-07-09,2025-07-13,Coffee Maker,Home Appliances,Pune,East,4,121.4,102.32,DTDC,Standard,Delivered,5.0,Supplier E,3
+ORD01941,2025-09-10,2025-09-14,2025-09-14,Air Purifier,Home Appliances,Bengaluru,Central,7,217.12,40.32,India Post,Standard,Delivered,232.0,Supplier B,11
+ORD01942,2025-05-28,2025-06-01,2025-06-06,Desk,Furniture,Mumbai,West,10,194.9,291.1,Delhivery,Express,Delivered,131.0,Supplier E,10
+ORD01943,2025-11-30,2025-12-07,2025-12-07,Mobile Phone,Electronics,Mumbai,North,5,601.11,115.99,Ecom Express,Standard,Delivered,197.0,Supplier D,11
+ORD01944,2025-06-23,2025-06-29,2025-07-01,Mobile Phone,Electronics,Pune,Central,2,611.83,183.43,India Post,Standard,Delivered,118.0,Supplier C,7
+ORD01945,2025-02-17,2025-02-18,2025-02-21,Storage Rack,Furniture,Bengaluru,North,15,79.51,430.7,DTDC,Same Day,Delivered,189.0,Supplier A,13
+ORD01946,2025-02-13,2025-02-14,2025-02-14,Mixer Grinder,Home Appliances,Pune,East,9,63.19,440.5,Ecom Express,Same Day,Delivered,134.0,Supplier D,3
+ORD01947,2025-12-22,2025-12-23,2025-12-23,Running Shoes,Apparel,Delhi,East,10,102.85,218.78,DTDC,Same Day,Delivered,69.0,Supplier D,7
+ORD01948,2025-02-18,2025-02-23,2025-02-23,Air Purifier,Home Appliances,Hyderabad,North,9,112.21,195.08,Delhivery,Standard,Delivered,29.0,Supplier C,14
+ORD01949,2025-12-12,2025-12-15,2025-12-16,Office Chair,Furniture,Delhi,North,10,170.88,298.75,BlueDart,Express,Delivered,190.0,Supplier A,9
+ORD01950,2025-04-12,2025-04-15,2025-04-19,Mobile Phone,Electronics,Delhi,East,1,236.36,292.49,Ecom Express,Express,Delivered,84.0,Supplier A,13
+ORD01951,2025-02-04,2025-02-08,2025-02-08,Jacket,Apparel,Pune,West,11,91.84,169.82,India Post,Express,Delivered,171.0,Supplier C,7
+ORD01952,2025-04-22,2025-04-23,,Desk,Furniture,Mumbai,Central,12,230.49,255.61,Delhivery,Same Day,In Transit,94.0,Supplier C,5
+ORD01953,2025-08-13,2025-08-21,2025-08-25,Jacket,Apparel,Delhi,Central,13,95.82,225.74,Delhivery,Standard,Delivered,82.0,Supplier A,11
+ORD01954,2025-06-06,2025-06-09,2025-06-13,Laptop,Electronics,Mumbai,North,13,636.59,87.78,Delhivery,Express,Delivered,217.0,Supplier B,7
+ORD01955,2025-10-14,2025-10-16,2025-10-16,Desk,Furniture,Mumbai,North,4,160.49,222.44,DTDC,Express,Delivered,70.0,Supplier B,4
+ORD01956,2025-08-12,2025-08-16,2025-08-16,Laptop,Electronics,Delhi,North,7,573.96,312.08,Ecom Express,Express,Delivered,239.0,Supplier C,6
+ORD01957,2025-05-27,2025-05-31,2025-06-02,Mixer Grinder,Home Appliances,Mumbai,North,4,63.86,194.44,India Post,Standard,Delivered,249.0,Supplier A,11
+ORD01958,2025-08-20,2025-08-23,2025-08-23,Running Shoes,Apparel,Hyderabad,Central,9,58.72,60.34,Delhivery,Express,Delivered,12.0,Supplier D,10
+ORD01959,2025-12-21,2025-12-25,2025-12-24,Running Shoes,Apparel,Mumbai,East,13,99.14,73.87,Delhivery,Standard,Delivered,112.0,Supplier D,7
+ORD01960,2025-05-31,2025-06-05,2025-06-05,Laptop,Electronics,Hyderabad,North,8,749.17,72.31,BlueDart,Standard,Delivered,110.0,Supplier E,10
+ORD01961,2025-02-26,2025-03-06,2025-03-05,Jacket,Apparel,Mumbai,West,11,73.97,85.14,India Post,Standard,Delivered,197.0,Supplier E,5
+ORD01962,2025-05-30,2025-06-04,2025-06-06,Office Chair,Furniture,Mumbai,West,15,178.29,142.78,Ecom Express,Standard,Delivered,81.0,Supplier A,5
+ORD01963,2025-11-03,2025-11-10,2025-11-11,Desk,Furniture,Bengaluru,West,3,108.57,190.4,Delhivery,Standard,Delivered,36.0,Supplier B,4
+ORD01964,2025-03-21,2025-03-28,2025-04-01,Backpack,Apparel,Mumbai,East,1,33.12,77.43,Delhivery,Standard,Delivered,62.0,Supplier E,14
+ORD01965,2025-12-13,2025-12-17,2025-12-21,Running Shoes,Apparel,Hyderabad,Central,1,33.89,262.48,India Post,Express,Delivered,239.0,Supplier E,9
+ORD01966,2025-08-03,2025-08-09,2025-08-14,Desk,Furniture,Pune,Central,11,92.99,174.3,DTDC,Standard,Delivered,16.0,Supplier B,7
+ORD01967,2025-08-08,2025-08-16,2025-08-16,Headphones,Electronics,Pune,East,4,70.24,168.24,BlueDart,Standard,Delivered,152.0,Supplier A,2
+ORD01968,2025-04-26,2025-04-30,2025-05-02,Office Chair,Furniture,Delhi,West,2,87.3,61.62,BlueDart,Standard,Delivered,127.0,Supplier E,10
+ORD01969,2025-12-02,2025-12-10,2025-12-12,Coffee Maker,Home Appliances,Pune,Central,10,44.81,55.6,India Post,Standard,Delivered,94.0,Supplier C,8
+ORD01970,2025-01-14,2025-01-21,2025-01-20,Coffee Maker,Home Appliances,Hyderabad,East,10,53.59,101.0,Delhivery,Standard,Delivered,168.0,Supplier C,11
+ORD01971,2025-04-20,2025-04-21,2025-04-24,Headphones,Electronics,Bengaluru,East,1,54.04,359.37,Ecom Express,Same Day,Delivered,34.0,Supplier A,12
+ORD01972,2025-06-02,2025-06-06,2025-06-09,Mixer Grinder,Home Appliances,Hyderabad,South,10,97.44,91.3,DTDC,Standard,Delivered,115.0,Supplier A,12
+ORD01973,2025-06-24,2025-06-29,2025-06-28,Office Chair,Furniture,Bengaluru,South,8,125.95,95.62,Ecom Express,Standard,Delivered,219.0,Supplier C,9
+ORD01974,2025-06-23,2025-06-28,2025-06-28,Laptop,Electronics,Bengaluru,North,3,605.35,106.79,BlueDart,Standard,Delivered,239.0,Supplier A,4
+ORD01975,2025-02-23,2025-02-27,2025-02-27,Desk,Furniture,Delhi,South,3,105.59,170.97,Ecom Express,Standard,Delivered,19.0,Supplier D,13
+ORD01976,2025-03-24,2025-03-25,2025-03-25,Coffee Maker,Home Appliances,bengaluru ,South,14,64.32,125.65,India Post,Same Day,Delivered,122.0,Supplier C,13
+ORD01977,2025-02-04,2025-02-08,2025-02-09,Air Purifier,Home Appliances,Mumbai,East,12,272.04,305.09,Delhivery,Express,Delivered,144.0,Supplier C,5
+ORD01978,2025-07-28,2025-08-05,2025-08-05,Air Purifier,Home Appliances,Hyderabad,North,4,119.28,58.58,BlueDart,Standard,Delivered,87.0,Supplier A,2
+ORD01979,2025-05-09,2025-05-16,2025-05-16,Headphones,Electronics,Mumbai,East,6,32.91,111.66,DTDC,Standard,Delivered,11.0,Supplier C,12
+ORD01980,2025-07-26,2025-07-30,2025-07-30,Mixer Grinder,Home Appliances,Delhi,South,15,46.01,121.52,DTDC,Express,Delivered,126.0,Supplier E,4
+ORD01981,2025-08-04,2025-08-11,2025-08-11,Storage Rack,Furniture,Delhi,South,5,111.25,47.88,Delhivery,Standard,Delivered,241.0,Supplier A,2
+ORD01982,2025-09-14,2025-09-20,2025-09-20,Jacket,Apparel,Bengaluru,West,3,136.5,80.09,India Post,Standard,Delivered,206.0,Supplier E,7
+ORD01983,2025-07-19,2025-07-27,2025-08-01,Jacket,Apparel,Pune,West,10,104.47,217.91,Ecom Express,Standard,Delivered,108.0,Supplier E,3
+ORD01984,2025-08-25,2025-09-02,2025-09-06,Office Chair,Furniture,Delhi,West,1,100.93,180.97,DTDC,Standard,Delivered,114.0,Supplier B,8
+ORD01985,2025-08-03,2025-08-08,2025-08-09,Office Chair,Furniture,Bengaluru,East,3,107.11,137.23,India Post,Standard,Delivered,106.0,Supplier E,13
+ORD01986,2025-08-27,2025-08-29,2025-08-29,Running Shoes,Apparel,Pune,West,11,74.96,97.44,India Post,Express,Delivered,153.0,Supplier E,7
+ORD01987,2025-08-14,2025-08-21,2025-08-21,Desk,Furniture,Mumbai,Central,8,229.34,159.96,Delhivery,Standard,Delivered,187.0,Supplier D,11
+ORD01988,2025-04-26,2025-04-29,2025-05-01,Jacket,Apparel,Pune,East,15,48.25,70.71,Delhivery,Express,Delivered,208.0,Supplier E,4
+ORD01989,2025-03-31,2025-04-03,2025-04-01,Office Chair,Furniture,Delhi,North,2,129.31,211.25,DTDC,Express,Delivered,59.0,Supplier B,11
+ORD01990,2025-10-15,2025-10-23,2025-10-23,Mixer Grinder,Home Appliances,Hyderabad,North,5,44.9,212.39,DTDC,Standard,Delivered,172.0,Supplier C,9
+ORD01991,2025-05-06,2025-05-07,,Desk,Furniture,Mumbai,Central,6,127.9,82.22,Ecom Express,Same Day,In Transit,1.0,Supplier A,8
+ORD01992,2025-07-20,2025-07-23,2025-07-27,Backpack,Apparel,Pune,East,5,38.41,295.08,Delhivery,Express,Delivered,99.0,Supplier D,6
+ORD01993,2025-03-13,2025-03-17,2025-03-15,Coffee Maker,Home Appliances,Delhi,East,1,105.83,225.25,DTDC,Standard,Delivered,156.0,Supplier B,3
+ORD01994,2025-06-07,2025-06-14,2025-06-19,Air Purifier,Home Appliances,Bengaluru,West,8,228.65,58.42,Ecom Express,Standard,Delivered,7.0,Supplier E,4
+ORD01995,2025-07-13,2025-07-20,2025-07-27,Desk,Furniture,Hyderabad,South,1,178.2,151.99,Ecom Express,Standard,Delivered,153.0,Supplier E,13
+ORD01996,2025-08-17,2025-08-22,2025-08-25,Headphones,Electronics,Mumbai,West,1,94.82,166.49,India Post,Standard,Delivered,66.0,Supplier D,6
+ORD01997,2025-07-12,2025-07-20,2025-07-20,Storage Rack,Furniture,Delhi,Central,4,122.48,38.53,BlueDart,Standard,Delivered,197.0,Supplier E,2
+ORD01998,2025-05-12,2025-05-15,2025-05-15,Headphones,Electronics,Pune,North,10,75.09,79.32,DTDC,Express,Delivered,124.0,Supplier B,4
+ORD01999,2025-12-18,2025-12-22,2025-12-21,Jacket,Apparel,Bengaluru,South,13,74.95,258.61,Ecom Express,Express,Delivered,86.0,Supplier B,5
+ORD02000,2025-07-07,2025-07-14,2025-07-14,Office Chair,Furniture,Pune,Central,13,118.89,80.92,Delhivery,Standard,Delivered,179.0,Supplier E,9
+ORD02001,2025-10-23,2025-10-31,2025-10-31,Office Chair,Furniture,Mumbai,South,7,122.0,200.0,Ecom Express,Standard,Delivered,148.0,Supplier B,12
+ORD02002,2025-09-26,2025-10-04,2025-10-07,Headphones,Electronics,Delhi,South,14,37.99,184.49,Delhivery,Standard,Delivered,123.0,Supplier E,11
+ORD02003,2025-07-23,2025-07-28,2025-08-04,Air Purifier,Home Appliances,Bengaluru,South,13,106.97,82.07,Delhivery,Standard,Delivered,59.0,Supplier B,13
+ORD02004,2025-11-20,2025-11-27,2025-11-27,Coffee Maker,Home Appliances,Hyderabad,West,5,38.49,225.99,India Post,Standard,Delivered,65.0,Supplier E,14
+ORD02005,2025-02-16,2025-02-20,,Jacket,Apparel,Pune,North,10,43.71,152.62,India Post,Standard,In Transit,194.0,Supplier A,13
+ORD02006,2025-12-03,2025-12-07,2025-12-07,Storage Rack,Furniture,Hyderabad,East,3,76.09,146.5,BlueDart,Standard,Delivered,205.0,Supplier A,5
+ORD02007,2025-11-07,2025-11-08,2025-11-09,Storage Rack,Furniture,Mumbai,South,5,65.56,116.95,Ecom Express,Same Day,Delivered,127.0,Supplier A,12
+ORD02008,2025-07-03,2025-07-05,2025-07-07,Desk,Furniture,Pune,West,15,193.5,226.52,Delhivery,Express,Delivered,145.0,Supplier B,6
+ORD02009,2025-09-25,2025-09-28,2025-09-28,Desk,Furniture,Hyderabad,North,7,126.23,229.33,DTDC,Express,Delivered,163.0,Supplier D,3
+ORD02010,2025-07-09,2025-07-11,2025-07-11,Desk,Furniture,Bengaluru,Central,7,201.42,260.51,Delhivery,Express,Delivered,114.0,Supplier C,10
+ORD02011,2025-04-09,2025-04-11,,Storage Rack,Furniture,Mumbai,Central,8,64.41,137.29,Delhivery,Express,Cancelled,126.0,Supplier E,6
+ORD02012,2025-10-19,2025-10-25,2025-11-01,Air Purifier,Home Appliances,Pune,South,14,123.81,95.45,DTDC,Standard,Delivered,164.0,Supplier D,4
+ORD02013,2025-03-31,2025-04-07,2025-04-07,Laptop,Electronics,Pune,Central,4,764.12,219.44,India Post,Standard,Delivered,97.0,Supplier D,12
+ORD02014,2025-04-25,2025-04-30,2025-04-30,Coffee Maker,Home Appliances,Mumbai,East,2,73.95,181.63,India Post,Standard,Delivered,13.0,Supplier E,3
+ORD02015,2025-07-09,2025-07-13,2025-07-13,Jacket,Apparel,Mumbai,South,14,143.18,76.0,DTDC,Express,Delivered,148.0,Supplier B,5
+ORD02016,2025-11-02,2025-11-06,2025-11-07,Storage Rack,Furniture,Pune,Central,7,122.22,119.86,DTDC,Standard,Delivered,29.0,Supplier B,12
+ORD02017,2025-05-21,2025-05-23,2025-05-23,Mixer Grinder,Home Appliances,Delhi,North,13,89.97,348.91,India Post,Express,Delivered,103.0,Supplier A,13
+ORD02018,2025-06-30,2025-07-05,2025-07-07,Air Purifier,Home Appliances,Delhi,East,5,206.23,162.64,Ecom Express,Standard,Delivered,167.0,Supplier B,14
+ORD02019,2025-01-16,2025-01-21,2025-01-21,Office Chair,Furniture,Delhi,West,9,83.53,245.46,DTDC,Standard,Delivered,147.0,Supplier A,11
+ORD02020,2025-02-12,2025-02-16,2025-02-16,Backpack,Apparel,Hyderabad,West,6,30.9,40.73,Ecom Express,Standard,Delivered,86.0,Supplier D,6
+ORD02021,2025-01-21,2025-01-29,2025-01-29,Laptop,Electronics,Bengaluru,North,8,523.74,177.17,BlueDart,Standard,Delivered,193.0,Supplier A,4
+ORD02022,2025-01-27,2025-01-31,2025-01-31,Storage Rack,Furniture,Bengaluru,West,10,89.05,150.64,DTDC,Express,Delivered,72.0,Supplier C,11
+ORD02023,2025-11-14,2025-11-18,2025-11-19,Mixer Grinder,Home Appliances,Bengaluru,Central,12,100.58,107.34,DTDC,Express,Delivered,241.0,Supplier E,8
+ORD02024,2025-11-04,2025-11-05,2025-11-07,Mixer Grinder,Home Appliances,Mumbai,East,8,47.32,239.76,BlueDart,Same Day,Delivered,81.0,Supplier B,12
+ORD02025,2025-10-27,2025-10-31,2025-10-31,Desk,Furniture,Hyderabad,North,5,105.27,85.76,India Post,Express,Delivered,145.0,Supplier A,7
+ORD02026,2025-01-21,2025-01-25,,Storage Rack,Furniture,Hyderabad,East,8,127.21,307.7,Ecom Express,Express,In Transit,133.0,Supplier C,7
+ORD02027,2025-01-29,2025-02-01,2025-02-01,Running Shoes,Apparel,Bengaluru,Central,8,48.62,158.95,,Express,Delivered,59.0,Supplier C,6
+ORD02028,2025-04-13,2025-04-18,2025-04-18,Coffee Maker,Home Appliances,Bengaluru,North,10,109.55,216.19,Ecom Express,Standard,Delivered,144.0,Supplier E,6
+ORD02029,2025-07-26,2025-08-02,2025-07-31,Backpack,Apparel,Delhi,North,4,18.19,149.93,India Post,Standard,Delivered,198.0,Supplier A,2
+ORD02030,2025-05-02,2025-05-05,2025-05-08,Headphones,Electronics,Bengaluru,Central,9,44.95,168.12,India Post,Express,Delivered,26.0,Supplier B,12
+ORD02031,2025-06-27,2025-07-01,,Mobile Phone,Electronics,Bengaluru,North,3,256.97,112.09,India Post,Standard,In Transit,95.0,Supplier E,14
+ORD02032,2025-03-05,2025-03-09,2025-03-09,Running Shoes,Apparel,Mumbai,South,7,78.66,217.89,BlueDart,Standard,Delivered,151.0,Supplier B,13
+ORD02033,2025-09-24,2025-09-25,2025-10-02,Headphones,Electronics,Delhi,South,5,70.73,448.41,Ecom Express,Same Day,Delivered,185.0,Supplier E,11
+ORD02034,2025-04-25,2025-04-29,2025-04-29,Air Purifier,Home Appliances,Delhi,East,3,224.67,300.38,Delhivery,Express,Delivered,149.0,Supplier C,3
+ORD02035,2025-01-25,2025-01-28,2025-02-01,Storage Rack,Furniture,Bengaluru,South,10,110.1,211.26,Delhivery,Express,Delivered,59.0,Supplier C,5
+ORD02036,2025-09-29,2025-10-02,2025-10-02,Office Chair,Furniture,Pune,West,3,171.87,181.86,,Express,Delivered,248.0,Supplier B,12
+ORD02037,2025-11-26,2025-11-28,2025-11-30,Coffee Maker,Home Appliances,Bengaluru,North,2,46.91,276.21,DTDC,Express,Delivered,63.0,Supplier C,3
+ORD02038,2025-01-06,2025-01-13,2025-01-13,Air Purifier,Home Appliances,Mumbai,West,8,268.46,107.3,India Post,Standard,Delivered,60.0,Supplier A,2
+ORD02039,2025-06-09,2025-06-15,2025-06-15,Air Purifier,Home Appliances,Delhi,North,14,123.22,75.21,Delhivery,Standard,Delivered,27.0,Supplier C,4
+ORD02040,2025-10-29,2025-11-02,2025-11-02,Jacket,Apparel,Delhi,West,14,50.86,291.68,India Post,Express,Delivered,101.0,Supplier B,12
+ORD02041,2025-09-15,2025-09-22,2025-09-21,Desk,Furniture,Pune,Central,6,133.4,88.08,BlueDart,Standard,Delivered,190.0,Supplier A,7
+ORD02042,2025-11-09,2025-11-17,2025-11-16,Backpack,Apparel,Delhi,South,14,74.94,240.74,India Post,Standard,Delivered,54.0,Supplier E,5
+ORD02043,2025-06-01,2025-06-07,2025-06-08,Desk,Furniture,Hyderabad,South,1,171.07,112.56,DTDC,Standard,Delivered,48.0,Supplier C,10
+ORD02044,2025-05-16,2025-05-23,2025-05-26,Storage Rack,Furniture,Pune,West,5,110.02,165.03,Ecom Express,Standard,Delivered,200.0,Supplier C,13
+ORD02045,2025-09-16,2025-09-20,2025-09-20,Office Chair,Furniture,Delhi,West,11,152.92,148.51,Delhivery,Standard,Delivered,22.0,Supplier A,7
+ORD02046,2025-02-26,2025-03-06,2025-03-10,Air Purifier,Home Appliances,Pune,East,6,107.72,200.92,Delhivery,Standard,Delivered,,Supplier A,6
+ORD02047,2025-03-29,2025-04-04,2025-04-03,Headphones,Electronics,Hyderabad,West,15,33.51,117.2,BlueDart,Standard,Delivered,139.0,Supplier E,14
+ORD02048,2025-08-08,2025-08-09,2025-08-09,Jacket,Apparel,Hyderabad,Central,2,70.6,328.45,BlueDart,Same Day,Delivered,191.0,Supplier A,10
+ORD02049,2025-09-01,2025-09-05,2025-09-05,Backpack,Apparel,pune ,North,10,40.35,146.49,Ecom Express,Standard,Delivered,96.0,Supplier D,3
+ORD02050,2025-02-13,2025-02-17,2025-02-17,Mobile Phone,Electronics,Mumbai,East,3,466.17,243.24,BlueDart,Express,Delivered,25.0,Supplier B,5
+ORD02051,2025-07-05,2025-07-09,2025-07-11,Laptop,Electronics,Pune,East,7,661.08,120.93,Ecom Express,Standard,Delivered,17.0,Supplier C,6
+ORD02052,2025-05-14,2025-05-16,2025-05-21,Jacket,Apparel,Hyderabad,West,3,67.97,248.9,Ecom Express,Express,Delivered,217.0,Supplier A,8
+ORD02053,2025-07-03,2025-07-07,2025-07-11,Laptop,Electronics,Bengaluru,East,13,865.34,220.89,DTDC,Standard,Delivered,96.0,Supplier C,10
+ORD02054,2025-12-16,2025-12-24,2025-12-23,Air Purifier,Home Appliances,Delhi,West,6,123.42,156.92,DTDC,Standard,Delivered,224.0,Supplier A,12
+ORD02055,2025-01-28,2025-01-31,2025-02-03,Storage Rack,Furniture,Mumbai,East,2,133.26,54.09,India Post,Express,Delivered,42.0,Supplier D,11
+ORD02056,2025-12-30,2026-01-03,2026-01-10,Headphones,Electronics,Mumbai,North,7,59.86,224.48,Delhivery,Standard,Delivered,138.0,Supplier A,14
+ORD02057,2025-06-14,2025-06-19,2025-06-19,Air Purifier,Home Appliances,Mumbai,East,14,242.86,244.34,DTDC,Standard,Delivered,155.0,Supplier E,7
+ORD02058,2025-10-09,2025-10-13,2025-10-13,Mobile Phone,Electronics,Delhi,North,3,220.25,121.08,Delhivery,Standard,Delivered,36.0,Supplier C,3
+ORD02059,2025-06-04,2025-06-09,2025-06-12,Backpack,Apparel,Mumbai,East,12,69.73,151.94,BlueDart,Standard,Delivered,102.0,Supplier A,6
+ORD02060,2025-04-24,2025-04-29,2025-04-28,Storage Rack,Furniture,Bengaluru,South,12,89.77,50.8,DTDC,Standard,Delivered,85.0,Supplier B,14
+ORD02061,2025-10-09,2025-10-12,2025-10-13,Coffee Maker,Home Appliances,Bengaluru,South,8,51.15,51.19,Delhivery,Express,Delivered,218.0,Supplier D,9
+ORD02062,2025-09-08,2025-09-09,2025-09-08,Mobile Phone,Electronics,Hyderabad,Central,3,501.0,158.1,BlueDart,Same Day,Delivered,191.0,Supplier C,10
+ORD02063,2025-02-22,2025-02-27,2025-03-02,Running Shoes,Apparel,Bengaluru,South,13,85.21,153.86,DTDC,Standard,Delivered,21.0,Supplier E,3
+ORD02064,2025-09-15,2025-09-22,,Mixer Grinder,Home Appliances,Bengaluru,South,1,77.26,206.75,Ecom Express,Standard,In Transit,117.0,Supplier D,7
+ORD02065,2025-10-02,2025-10-06,2025-10-06,Desk,Furniture,Delhi,West,2,114.35,311.31,India Post,Express,Delivered,69.0,Supplier A,3
+ORD02066,2025-05-22,2025-05-29,2025-05-30,Desk,Furniture,Bengaluru,Central,15,96.87,248.9,DTDC,Standard,Delivered,69.0,Supplier D,10
+ORD02067,2025-12-04,2025-12-09,2025-12-14,Mobile Phone,Electronics,Hyderabad,East,12,516.72,84.76,BlueDart,Standard,Delivered,163.0,Supplier C,11
+ORD02068,2025-08-22,2025-08-30,2025-08-30,Storage Rack,Furniture,Bengaluru,East,4,124.07,135.96,BlueDart,Standard,Delivered,94.0,Supplier E,6
+ORD02069,2025-05-02,2025-05-05,2025-05-09,Laptop,Electronics,Hyderabad,North,6,742.28,252.19,BlueDart,Express,Delivered,210.0,Supplier D,8
+ORD02070,2025-01-04,2025-01-07,2025-01-07,Laptop,Electronics,Mumbai,South,7,702.64,102.11,India Post,Express,Delivered,35.0,Supplier C,4
+ORD02071,2025-09-04,2025-09-10,2025-09-11,Backpack,Apparel,Hyderabad,South,10,45.9,55.9,Ecom Express,Standard,Delivered,181.0,Supplier A,10
+ORD02072,2025-03-18,2025-03-19,2025-03-23,Mixer Grinder,Home Appliances,Bengaluru,Central,2,59.27,122.62,India Post,Same Day,Delivered,58.0,Supplier D,13
+ORD02073,2025-10-04,2025-10-10,2025-10-10,Mixer Grinder,Home Appliances,Pune,Central,10,68.92,242.36,Delhivery,Standard,Delivered,12.0,Supplier B,8
+ORD02074,2025-07-11,2025-07-14,2025-07-18,Laptop,Electronics,Pune,Central,15,769.47,118.58,Ecom Express,Express,Delivered,47.0,Supplier D,4
+ORD02075,2025-06-20,2025-06-24,2025-06-23,Storage Rack,Furniture,Mumbai,South,3,67.9,211.23,BlueDart,Standard,Delivered,193.0,Supplier E,6
+ORD02076,2025-03-01,2025-03-07,2025-03-07,Office Chair,Furniture,Pune,East,3,109.54,151.71,BlueDart,Standard,Delivered,13.0,Supplier C,2
+ORD02077,2025-09-17,2025-09-22,2025-09-21,Headphones,Electronics,Pune,North,6,79.8,181.37,Ecom Express,Standard,Delivered,233.0,Supplier E,11
+ORD02078,2025-03-02,2025-03-08,2025-03-08,Running Shoes,Apparel,Mumbai,East,10,103.03,248.54,India Post,Standard,Delivered,241.0,Supplier C,13
+ORD02079,2025-06-02,2025-06-05,2025-06-05,Mixer Grinder,Home Appliances,Bengaluru,West,3,43.23,118.87,India Post,Express,Delivered,162.0,Supplier B,13
+ORD02080,2025-11-02,2025-11-10,2025-11-13,Office Chair,Furniture,Hyderabad,West,4,154.35,148.39,Ecom Express,Standard,Delivered,4.0,Supplier E,9
+ORD02081,2025-12-02,2025-12-04,2025-12-04,Mixer Grinder,Home Appliances,Delhi,East,10,60.42,249.86,DTDC,Express,Delivered,202.0,Supplier E,7
+ORD02082,2025-12-28,2025-12-31,2026-01-01,Storage Rack,Furniture,Pune,East,11,65.5,169.26,Ecom Express,Express,Delivered,33.0,Supplier A,12
+ORD02083,2025-12-16,2025-12-21,2025-12-24,Coffee Maker,Home Appliances,Bengaluru,North,2,41.05,90.63,BlueDart,Standard,Delivered,183.0,Supplier C,4
+ORD02084,2025-07-22,2025-07-27,2025-07-28,Backpack,Apparel,Delhi,Central,9,73.07,141.37,India Post,Standard,Delivered,161.0,Supplier E,3
+ORD02085,2025-03-15,2025-03-19,2025-03-19,Coffee Maker,Home Appliances,Hyderabad,North,10,50.47,47.29,Ecom Express,Express,Delivered,121.0,Supplier E,12
+ORD02086,2025-11-03,2025-11-05,2025-11-05,Coffee Maker,Home Appliances,Mumbai,North,7,99.93,71.66,DTDC,Express,Delivered,221.0,Supplier A,9
+ORD02087,2025-10-20,2025-10-24,,Desk,Furniture,Mumbai,East,8,124.98,125.61,DTDC,Express,In Transit,127.0,Supplier C,11
+ORD02088,2025-12-28,2026-01-03,2026-01-03,Air Purifier,Home Appliances,Pune,East,2,268.03,88.94,BlueDart,Standard,Delivered,38.0,Supplier A,11
+ORD02089,2025-08-26,2025-08-30,2025-08-30,Storage Rack,Furniture,Delhi,Central,3,87.42,141.07,Delhivery,Express,Delivered,72.0,Supplier A,9
+ORD02090,2025-02-21,2025-02-23,2025-02-23,Headphones,Electronics,Delhi,Central,5,53.49,277.47,Delhivery,Express,Delivered,49.0,Supplier C,3
+ORD02091,2025-07-03,2025-07-08,2025-07-09,Backpack,Apparel,Pune,North,6,41.34,53.56,Ecom Express,Standard,Delivered,151.0,Supplier C,5
+ORD02092,2025-06-13,2025-06-18,2025-06-23,Running Shoes,Apparel,Pune,Central,12,62.49,114.16,India Post,Standard,Delivered,115.0,Supplier A,10
+ORD02093,2025-11-04,2025-11-06,2025-11-06,Backpack,Apparel,Mumbai,South,4,73.82,131.87,India Post,Express,Delivered,39.0,Supplier B,4
+ORD02094,2025-05-24,2025-05-27,2025-05-27,Mobile Phone,Electronics,Mumbai,East,10,417.01,281.34,India Post,Express,Delivered,217.0,Supplier B,12
+ORD02095,2025-04-30,2025-05-04,2025-05-09,Coffee Maker,Home Appliances,Hyderabad,Central,12,67.3,271.37,BlueDart,Express,Delivered,229.0,Supplier D,4
+ORD02096,2025-01-30,2025-02-02,2025-02-06,Laptop,Electronics,Hyderabad,West,10,834.54,106.62,Ecom Express,Express,Delivered,175.0,Supplier E,4
+ORD02097,2025-11-01,2025-11-08,2025-11-08,Air Purifier,Home Appliances,Pune,South,8,236.72,207.96,Delhivery,Standard,Delivered,234.0,Supplier D,9
+ORD02098,2025-10-03,2025-10-09,2025-10-11,Storage Rack,Furniture,Pune,West,5,130.74,133.84,DTDC,Standard,Delivered,166.0,Supplier D,2
+ORD02099,2025-01-16,2025-01-23,2025-01-23,Backpack,Apparel,Bengaluru,Central,8,34.05,128.44,Ecom Express,Standard,Delivered,33.0,Supplier D,6
+ORD02100,2025-06-08,2025-06-12,2025-06-14,Laptop,Electronics,Mumbai,West,3,643.15,141.24,BlueDart,Standard,Delivered,182.0,Supplier C,14
+ORD02101,2025-06-25,2025-06-26,2025-06-26,Desk,Furniture,Delhi,East,5,165.61,87.96,Delhivery,Same Day,Delivered,104.0,Supplier B,13
+ORD02102,2025-06-21,2025-06-22,2025-06-22,Coffee Maker,Home Appliances,Hyderabad,North,3,38.92,319.41,DTDC,Same Day,Delivered,143.0,Supplier D,14
+ORD02103,2025-12-02,2025-12-07,2025-12-07,Mixer Grinder,Home Appliances,Bengaluru,East,3,75.5,67.81,Delhivery,Standard,Delivered,75.0,Supplier E,9
+ORD02104,2025-02-24,2025-03-04,2025-03-07,Headphones,Electronics,Mumbai,South,8,78.4,156.48,DTDC,Standard,Delivered,179.0,Supplier B,11
+ORD02105,2025-04-22,2025-04-29,2025-04-29,Storage Rack,Furniture,Delhi,North,13,67.84,184.22,India Post,Standard,Delivered,164.0,Supplier C,8
+ORD02106,2025-03-08,2025-03-12,2025-03-14,Jacket,Apparel,Bengaluru,West,8,67.46,56.4,India Post,Standard,Delivered,243.0,Supplier A,3
+ORD02107,2025-03-31,2025-04-02,2025-04-02,Air Purifier,Home Appliances,Bengaluru,Central,10,104.38,121.28,BlueDart,Express,Delivered,195.0,Supplier E,14
+ORD02108,2025-11-28,2025-11-29,2025-11-30,Jacket,Apparel,Hyderabad,Central,6,57.62,290.0,India Post,Same Day,Delivered,19.0,Supplier D,13
+ORD02109,2025-12-10,2025-12-15,2025-12-19,Air Purifier,Home Appliances,Mumbai,East,6,113.88,243.93,BlueDart,Standard,Delivered,58.0,Supplier E,5
+ORD02110,2025-01-17,2025-01-22,2025-01-22,Running Shoes,Apparel,Mumbai,West,13,65.54,63.85,Ecom Express,Standard,Delivered,81.0,Supplier B,9
+ORD02111,2025-08-19,2025-08-23,,Desk,Furniture,Hyderabad,North,5,169.73,46.76,Delhivery,Standard,Cancelled,3.0,Supplier B,8
+ORD02112,2025-03-26,2025-04-02,2025-04-02,Jacket,Apparel,Hyderabad,East,12,71.95,194.83,Ecom Express,Standard,Delivered,194.0,Supplier A,5
+ORD02113,2025-03-12,2025-03-19,2025-03-17,Headphones,Electronics,Delhi,South,8,85.83,46.03,Delhivery,Standard,Delivered,159.0,Supplier B,14
+ORD02114,2025-04-17,2025-04-24,2025-04-25,Headphones,Electronics,Hyderabad,North,3,89.21,248.45,DTDC,Standard,Delivered,179.0,Supplier A,10
+ORD02115,2025-03-12,2025-03-16,2025-03-16,Storage Rack,Furniture,Pune,West,4,71.41,154.26,Ecom Express,Standard,Delivered,69.0,Supplier D,2
+ORD02116,2025-06-28,2025-07-02,2025-07-06,Jacket,Apparel,Bengaluru,South,13,49.82,160.77,BlueDart,Express,Delivered,12.0,Supplier B,4
+ORD02117,2025-12-30,2026-01-04,2026-01-04,Mixer Grinder,Home Appliances,Delhi,Central,15,106.03,127.59,Ecom Express,Standard,Delivered,55.0,Supplier C,4
+ORD02118,2025-08-03,2025-08-09,2025-08-08,Storage Rack,Furniture,Pune,North,12,132.47,67.8,India Post,Standard,Delivered,233.0,Supplier B,10
+ORD02119,2025-09-21,2025-09-25,2025-09-25,Headphones,Electronics,Mumbai,East,12,39.6,71.1,Ecom Express,Standard,Delivered,220.0,Supplier A,5
+ORD02120,2025-06-30,2025-07-07,,Backpack,Apparel,Pune,North,3,62.17,116.56,India Post,Standard,In Transit,199.0,Supplier B,4
+ORD02121,2025-01-06,2025-01-13,2025-01-14,Running Shoes,Apparel,Mumbai,North,2,103.36,226.04,DTDC,Standard,Delivered,59.0,Supplier E,13
+ORD02122,2025-01-31,2025-02-03,2025-02-03,Running Shoes,Apparel,Mumbai,South,13,76.4,129.32,BlueDart,Express,Delivered,197.0,Supplier C,6
+ORD02123,2025-04-09,2025-04-12,2025-04-17,Laptop,Electronics,Pune,North,12,871.95,260.45,DTDC,Express,Delivered,5.0,Supplier B,8
+ORD02124,2025-03-30,2025-04-04,2025-04-04,Headphones,Electronics,Delhi,East,14,83.19,98.81,India Post,Standard,Delivered,139.0,Supplier A,14
+ORD02125,2025-11-03,2025-11-07,2025-11-06,Running Shoes,Apparel,Delhi,South,15,34.31,169.36,Delhivery,Standard,Delivered,143.0,Supplier B,8
+ORD02126,2025-11-04,2025-11-05,2025-11-05,Backpack,Apparel,Mumbai,South,5,37.84,327.72,,Same Day,Delivered,151.0,Supplier A,12
+ORD02127,2025-11-08,2025-11-14,2025-11-14,Office Chair,Furniture,Delhi,North,5,113.61,64.05,India Post,Standard,Delivered,133.0,Supplier B,13
+ORD02128,2025-08-21,2025-08-26,2025-09-02,Coffee Maker,Home Appliances,Mumbai,East,7,88.31,213.17,India Post,Standard,Delivered,122.0,,11
+ORD02129,2025-07-23,2025-07-29,2025-07-29,Mixer Grinder,Home Appliances,Hyderabad,West,1,135.66,224.97,India Post,Standard,Delivered,17.0,Supplier E,10
+ORD02130,2025-08-25,2025-08-31,2025-08-31,Coffee Maker,Home Appliances,Pune,East,13,87.77,123.75,BlueDart,Standard,Delivered,227.0,Supplier D,2
+ORD02131,2025-05-29,2025-06-05,2025-06-05,Headphones,Electronics,Hyderabad,Central,8,80.59,120.39,Delhivery,Standard,Delivered,88.0,Supplier C,12
+ORD02132,2025-09-02,2025-09-08,2025-09-10,Backpack,Apparel,Pune,South,11,50.91,166.66,Delhivery,Standard,Delivered,189.0,Supplier D,7
+ORD02133,2025-10-17,2025-10-21,2025-10-21,Coffee Maker,Home Appliances,Bengaluru,North,15,95.5,183.66,Delhivery,Express,Delivered,51.0,Supplier A,13
+ORD02134,2025-10-06,2025-10-09,2025-10-09,Backpack,Apparel,Hyderabad,North,2,44.95,121.54,DTDC,Express,Delivered,1.0,Supplier B,6
+ORD02135,2025-08-13,2025-08-17,2025-08-18,Backpack,Apparel,Pune,Central,1,23.48,257.67,DTDC,Standard,Delivered,117.0,Supplier B,3
+ORD02136,2025-01-22,2025-01-23,2025-01-24,Mixer Grinder,Home Appliances,Pune,Central,12,50.26,120.14,BlueDart,Same Day,Delivered,36.0,Supplier A,6
+ORD02137,2025-09-22,2025-09-27,2025-09-27,Jacket,Apparel,Pune,South,1,68.5,246.83,DTDC,Standard,Delivered,240.0,Supplier E,6
+ORD02138,2025-05-14,2025-05-18,2025-05-17,Laptop,Electronics,Hyderabad,North,13,587.04,215.08,Delhivery,Express,Delivered,4.0,Supplier D,13
+ORD02139,2025-09-29,2025-10-03,2025-10-10,Laptop,Electronics,Mumbai,South,11,649.61,237.14,BlueDart,Express,Delivered,182.0,Supplier C,6
+ORD02140,2025-07-16,2025-07-18,2025-07-18,Laptop,Electronics,Delhi,South,13,870.05,165.75,BlueDart,Express,Delivered,14.0,Supplier D,4
+ORD02141,2025-11-18,2025-11-25,2025-11-25,Running Shoes,Apparel,Delhi,Central,1,57.81,202.67,DTDC,Standard,Delivered,85.0,Supplier B,12
+ORD02142,2025-05-04,2025-05-08,2025-05-07,Jacket,Apparel,Mumbai,Central,2,126.93,157.33,Delhivery,Standard,Delivered,134.0,Supplier E,10
+ORD02143,2025-12-06,2025-12-10,2025-12-15,Backpack,Apparel,Mumbai,South,6,53.35,178.59,Ecom Express,Standard,Delivered,31.0,Supplier C,10
+ORD02144,2025-11-05,2025-11-12,2025-11-12,Storage Rack,Furniture,Bengaluru,Central,8,63.75,102.16,Delhivery,Standard,Delivered,175.0,Supplier E,2
+ORD02145,2025-05-01,2025-05-05,2025-05-03,Mixer Grinder,Home Appliances,Mumbai,East,7,99.68,122.68,Delhivery,Express,Delivered,194.0,Supplier C,7
+ORD02146,2025-06-26,2025-06-29,2025-06-29,Headphones,Electronics,Bengaluru,North,13,24.51,54.18,Delhivery,Express,Delivered,206.0,Supplier A,3
+ORD02147,2025-07-13,2025-07-17,2025-07-17,Laptop,Electronics,Pune,Central,3,976.51,96.9,BlueDart,Express,Delivered,117.0,Supplier C,3
+ORD02148,2025-10-08,2025-10-12,2025-10-12,Laptop,Electronics,Bengaluru,West,6,947.25,71.9,BlueDart,Standard,Delivered,149.0,Supplier A,5
+ORD02149,2025-09-09,2025-09-13,2025-09-15,Jacket,Apparel,Bengaluru,North,2,55.14,114.75,India Post,Standard,Delivered,125.0,Supplier E,13
+ORD02150,2025-11-07,2025-11-15,,Storage Rack,Furniture,Hyderabad,South,7,93.03,93.38,Delhivery,Standard,Cancelled,105.0,Supplier E,7
+ORD02151,2025-05-16,2025-05-24,2025-05-26,Running Shoes,Apparel,Pune,West,14,59.97,221.43,India Post,Standard,Delivered,234.0,Supplier D,9
+ORD02152,2025-07-04,2025-07-11,2025-07-12,Desk,Furniture,Hyderabad,East,9,189.01,114.79,India Post,Standard,Delivered,136.0,Supplier A,4
+ORD02153,2025-06-07,2025-06-14,2025-06-15,Mobile Phone,Electronics,Pune,East,9,277.17,59.84,Delhivery,Standard,Delivered,58.0,Supplier B,3
+ORD02154,2025-11-28,2025-12-02,2025-12-02,Jacket,Apparel,Delhi,Central,15,140.96,86.49,DTDC,Standard,Delivered,34.0,Supplier B,11
+ORD02155,2025-04-22,2025-04-26,,Running Shoes,Apparel,Mumbai,West,4,66.12,191.76,Ecom Express,Standard,Cancelled,224.0,Supplier A,6
+ORD02156,2025-08-03,2025-08-07,2025-08-07,Jacket,Apparel,Hyderabad,East,6,82.68,131.08,Ecom Express,Standard,Delivered,75.0,Supplier C,10
+ORD02157,2025-02-13,2025-02-21,2025-02-26,Jacket,Apparel,Pune,North,10,69.11,161.97,BlueDart,Standard,Delivered,0.0,Supplier C,14
+ORD02158,2025-11-07,2025-11-08,2025-11-12,Office Chair,Furniture,Delhi,South,10,189.96,363.39,Delhivery,Same Day,Delivered,163.0,Supplier B,4
+ORD02159,2025-05-21,2025-05-25,2025-05-25,Office Chair,Furniture,Hyderabad,Central,7,146.97,236.1,BlueDart,Standard,Delivered,222.0,Supplier A,10
+ORD02160,2025-05-05,2025-05-06,2025-05-06,Jacket,Apparel,Delhi,East,3,109.96,66.48,DTDC,Same Day,Delivered,43.0,Supplier A,5
+ORD02161,2025-08-01,2025-08-06,,Coffee Maker,Home Appliances,Pune,East,12,103.94,256.34,BlueDart,Standard,In Transit,147.0,Supplier A,13
+ORD02162,2025-07-02,2025-07-07,2025-07-07,Desk,Furniture,Delhi,North,8,144.2,144.42,India Post,Standard,Delivered,28.0,Supplier E,13
+ORD02163,2025-11-06,2025-11-13,2025-11-12,Laptop,Electronics,Bengaluru,Central,2,592.27,225.77,Delhivery,Standard,Delivered,195.0,Supplier B,9
+ORD02164,2025-07-13,2025-07-17,2025-07-19,Air Purifier,Home Appliances,Pune,West,14,193.49,111.96,DTDC,Express,Delivered,104.0,Supplier C,3
+ORD02165,2025-07-08,2025-07-12,2025-07-19,Jacket,Apparel,Mumbai,East,5,79.38,102.8,DTDC,Standard,Delivered,158.0,Supplier D,2
+ORD02166,2025-02-08,2025-02-14,2025-02-19,Mixer Grinder,Home Appliances,Delhi,Central,11,125.92,213.44,BlueDart,Standard,Delivered,64.0,Supplier B,7
+ORD02167,2025-01-09,2025-01-14,2025-01-14,Jacket,Apparel,Bengaluru,East,10,89.52,258.8,BlueDart,Standard,Delivered,217.0,Supplier C,12
+ORD02168,2025-05-26,2025-05-30,2025-05-30,Coffee Maker,Home Appliances,Mumbai,South,14,50.13,85.69,BlueDart,Standard,Delivered,90.0,Supplier A,10
+ORD02169,2025-12-31,2026-01-04,2026-01-04,Storage Rack,Furniture,Mumbai,East,3,117.35,87.91,India Post,Standard,Delivered,68.0,Supplier D,5
+ORD02170,2025-12-01,2025-12-05,2025-12-05,Air Purifier,Home Appliances,Mumbai,South,6,239.09,348.1,DTDC,Express,Delivered,112.0,Supplier A,6
+ORD02171,2025-08-18,2025-08-26,2025-09-02,Laptop,Electronics,Delhi,Central,3,680.17,188.1,BlueDart,Standard,Delivered,124.0,Supplier D,6
+ORD02172,2025-08-19,2025-08-24,2025-08-26,Mixer Grinder,Home Appliances,Pune,North,2,136.35,125.92,BlueDart,Standard,Delivered,237.0,Supplier E,3
+ORD02173,2025-05-23,2025-05-31,2025-06-01,Headphones,Electronics,Delhi,West,7,36.89,163.03,BlueDart,Standard,Delivered,199.0,Supplier E,9
+ORD02174,2025-03-06,2025-03-12,2025-03-12,Laptop,Electronics,Mumbai,East,8,555.31,81.96,DTDC,Standard,Delivered,36.0,Supplier E,5
+ORD02175,2025-01-04,2025-01-08,2025-01-08,Backpack,Apparel,Delhi,East,1,43.87,243.8,BlueDart,Express,Delivered,237.0,Supplier B,6
+ORD02176,2025-05-04,2025-05-08,2025-05-08,Running Shoes,Apparel,Mumbai,Central,3,40.2,152.59,India Post,Standard,Delivered,47.0,Supplier A,12
+ORD02177,2025-04-26,2025-05-04,2025-05-04,Running Shoes,Apparel,Hyderabad,Central,10,35.81,194.07,Ecom Express,Standard,Delivered,76.0,Supplier D,9
+ORD02178,2025-03-11,2025-03-16,2025-03-16,Air Purifier,Home Appliances,Bengaluru,North,10,244.61,117.91,Delhivery,Standard,Delivered,187.0,Supplier B,8
+ORD02179,2025-04-05,2025-04-07,2025-04-07,Jacket,Apparel,Mumbai,South,6,102.09,301.07,DTDC,Express,Delivered,55.0,Supplier E,5
+ORD02180,2025-01-10,2025-01-13,2025-01-13,Mixer Grinder,Home Appliances,Hyderabad,Central,2,50.43,108.88,BlueDart,Express,Delivered,143.0,Supplier A,7
+ORD02181,2025-08-10,2025-08-12,2025-08-16,Mobile Phone,Electronics,Bengaluru,West,4,257.48,128.12,Ecom Express,Express,Delivered,200.0,Supplier A,14
+ORD02182,2025-12-05,2025-12-10,2025-12-10,Air Purifier,Home Appliances,Hyderabad,West,5,273.72,243.65,DTDC,Standard,Delivered,132.0,Supplier A,14
+ORD02183,2025-09-10,2025-09-12,2025-09-11,Jacket,Apparel,Pune,South,1,108.53,271.78,BlueDart,Express,Delivered,35.0,Supplier B,7
+ORD02184,2025-06-13,2025-06-21,2025-06-26,Air Purifier,Home Appliances,Mumbai,Central,1,246.68,127.51,India Post,Standard,Delivered,214.0,Supplier C,5
+ORD02185,2025-06-03,2025-06-08,2025-06-09,Headphones,Electronics,Hyderabad,East,10,56.48,211.34,Delhivery,Standard,Delivered,129.0,Supplier D,2
+ORD02186,2025-04-23,2025-04-27,2025-04-29,Jacket,Apparel,Delhi,East,2,125.64,151.55,India Post,Express,Delivered,154.0,Supplier A,2
+ORD02187,2025-02-21,2025-02-27,,Air Purifier,Home Appliances,Bengaluru,North,3,273.97,123.96,India Post,Standard,Cancelled,229.0,Supplier B,8
+ORD02188,2025-08-07,2025-08-11,2025-08-11,Headphones,Electronics,Pune,East,14,22.65,262.36,Ecom Express,Express,Delivered,138.0,Supplier E,12
+ORD02189,2025-07-26,2025-08-03,2025-08-04,Office Chair,Furniture,Pune,Central,10,122.12,72.01,Delhivery,Standard,Delivered,235.0,Supplier E,3
+ORD02190,2025-01-03,2025-01-10,2025-01-10,Storage Rack,Furniture,Mumbai,South,1,56.76,201.29,DTDC,Standard,Delivered,37.0,Supplier A,4
+ORD02191,2025-06-01,2025-06-05,2025-06-04,Mobile Phone,Electronics,Mumbai,North,12,304.92,98.64,Ecom Express,Express,Delivered,83.0,Supplier C,4
+ORD02192,2025-04-12,2025-04-20,2025-04-20,Jacket,Apparel,Hyderabad,East,10,137.51,127.77,DTDC,Standard,Delivered,76.0,Supplier D,9
+ORD02193,2025-03-04,2025-03-06,2025-03-10,Running Shoes,Apparel,Hyderabad,Central,11,44.06,214.46,Ecom Express,Express,Delivered,122.0,Supplier D,6
+ORD02194,2025-09-14,2025-09-20,,Headphones,Electronics,Hyderabad,West,3,74.72,108.23,India Post,Standard,Cancelled,128.0,Supplier D,6
+ORD02195,2025-07-11,2025-07-16,2025-07-17,Office Chair,Furniture,Pune,West,1,88.79,109.56,Ecom Express,Standard,Delivered,86.0,Supplier C,5
+ORD02196,2025-08-20,2025-08-22,2025-08-21,Mobile Phone,Electronics,Delhi,South,5,543.35,65.95,India Post,Express,Delivered,235.0,Supplier C,4
+ORD02197,2025-09-18,2025-09-21,2025-09-21,Backpack,Apparel,Pune,East,15,54.56,124.0,BlueDart,Express,Delivered,22.0,Supplier D,8
+ORD02198,2025-12-25,2025-12-28,2025-12-31,Laptop,Electronics,Mumbai,Central,12,828.47,52.85,Ecom Express,Express,Delivered,153.0,Supplier B,7
+ORD02199,2025-10-21,2025-10-24,2025-10-27,Desk,Furniture,Hyderabad,South,13,250.74,239.89,Ecom Express,Express,Delivered,149.0,Supplier C,10
+ORD02200,2025-08-15,2025-08-22,2025-08-25,Mixer Grinder,Home Appliances,Delhi,South,14,107.16,174.67,DTDC,Standard,Delivered,222.0,Supplier D,3
+ORD01018,2025-02-16,2025-02-24,2025-02-24,Backpack,Apparel,Hyderabad,West,12,36.11,52.57,Ecom Express,Standard,Delivered,86.0,Supplier B,2
