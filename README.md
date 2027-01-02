@@ -1,4 +1,3 @@
-![Prathamesh Data Analytics Banner](./Prathamesh%20Desai%20Data%20Analytics%20Banner.png)
 # Supply Chain Analysis Dashboard
 
 ## Project Overview
